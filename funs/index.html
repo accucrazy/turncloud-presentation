@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>給芳茲的 The Pocket Company × Accucrazy 介紹</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&amp;display=swap">
+<style>
+html, body { margin: 0; height: 100%; background: #070c0f; overflow: hidden; -webkit-text-size-adjust: 100%; }
+#dk-stage { position: fixed; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; background: #0e161b; }
+#dk-stage * { box-sizing: border-box; }
+
+/* one slide = one 1920x1080 section; only the current one is shown */
+#dk-stage > section { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden;
+  overflow-wrap: break-word; visibility: hidden; opacity: 0; transition: opacity .28s ease, visibility 0s linear .28s; }
+#dk-stage > section.on { visibility: visible; opacity: 1; transition: opacity .28s ease; }
+#dk-stage > section:not([style*="display"]) { display: flex; flex-direction: column; }
+/* The slide format paints children in source order, so text written after a pinned backdrop sits on top of it.
+   Plain CSS would paint the pinned backdrop over the text; making the flow children positioned restores source order. */
+:where(#dk-stage > section > :not([style*="position"])) { position: relative; }
+
+/* reset, as in the verified preview */
+#dk-stage :where(h1, h2, h3, p, ul, ol, table, hr) { margin: 0; }
+#dk-stage :where(ul, ol) { padding-left: 1.15em; }
+#dk-stage img { display: block; flex: none; max-width: none; }
+:where(#dk-stage *) { margin: 0; padding: 0; }
+:where(#dk-stage ul) { padding-left: 40px; }
+#dk-stage aside { display: none; }
+#dk-stage x-shape { display: block; flex: none; }
+#dk-stage x-shape[kind="ellipse"] { border-radius: 50%; }
+#dk-stage x-shape[kind="diamond"] { clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+#dk-stage x-shape[kind="arrow-right"] { clip-path: polygon(0 28%, 60% 28%, 60% 0, 100% 50%, 60% 100%, 60% 72%, 0 72%); }
+#dk-stage x-shape[kind="arrow-left"] { clip-path: polygon(100% 28%, 40% 28%, 40% 0, 0 50%, 40% 100%, 40% 72%, 100% 72%); }
+#dk-stage x-shape[kind="arrow-down"] { clip-path: polygon(28% 0, 72% 0, 72% 60%, 100% 60%, 50% 100%, 0 60%, 28% 60%); }
+#dk-stage x-shape[kind="arrow-up"] { clip-path: polygon(28% 100%, 72% 100%, 72% 40%, 100% 40%, 50% 0, 0 40%, 28% 40%); }
+#dk-stage svg.x-icon { display: block; flex: none; }
+
+/* viewer controls: shown on pointer movement, hidden while presenting */
+#dk-bar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; align-items: center; gap: 2px;
+  padding: 5px 6px; border-radius: 999px; background: rgba(14, 22, 27, .9); border: 1px solid rgba(255, 255, 255, .16);
+  font: 500 14px/1 system-ui, -apple-system, "Noto Sans TC", sans-serif; color: #d9e2e6;
+  opacity: 0; pointer-events: none; transition: opacity .25s; white-space: nowrap; }
+body.ui #dk-bar { opacity: 1; pointer-events: auto; }
+#dk-bar button, #dk-bar a { all: unset; cursor: pointer; padding: 9px 13px; border-radius: 999px; color: #d9e2e6; }
+#dk-bar button:hover, #dk-bar a:hover { background: rgba(255, 255, 255, .13); }
+#dk-bar button:focus-visible, #dk-bar a:focus-visible { outline: 2px solid #f2a33a; }
+#dk-bar a { color: #f2a33a; }
+#dk-num { min-width: 62px; text-align: center; font-variant-numeric: tabular-nums; }
+#dk-notes { position: fixed; left: 0; right: 0; bottom: 0; max-height: 36vh; overflow: auto; display: none;
+  padding: 16px 22px 70px; background: rgba(7, 12, 15, .95); border-top: 1px solid rgba(255, 255, 255, .16);
+  font: 400 17px/1.75 system-ui, -apple-system, "Noto Sans TC", sans-serif; color: #e8eef1; }
+body.notes #dk-notes { display: block; }
+@media (prefers-reduced-motion: reduce) { #dk-stage > section, #dk-stage > section.on, #dk-bar { transition: none; } }
+/* An embedded player (a video slide): the frame is made when its slide opens and removed when it closes. */
+#dk-stage [data-embed] { display: block; flex: none; background: #000; overflow: hidden; }
+#dk-stage [data-embed] iframe { position: absolute; left: 0; top: 0; width: 100%; height: 100%; border: 0; display: block; }
+
+html, body { background: #0F172A; }
+#dk-stage { background: #F3F7FC; }
+/* restart the entrance animations each time a slide opens */
+#dk-stage > section .rise, #dk-stage > section .fade, #dk-stage > section .bar-fill { animation: none; }
+/* The Pocket Company look (turncloud-presentation): blue-white ground, white cards, navy ink, cyan/violet accents, Noto Sans TC + JetBrains Mono labels */
+:root {
+  --bg: #F3F7FC;
+  --deep: #EEF4FB;
+  --card: #FDFEFF;
+  --line: #DDE6F2;
+  --ink: #0F172A;
+  --soft: #334155;
+  --dim: #475569;
+  --cyan: #06B6D4;
+  --cyan-ink: #0E7490;
+  --cyan-bg: #E3F7FB;
+  --violet: #A855F7;
+  --violet-ink: #7E22CE;
+  --orange: #F59E0B;
+  --orange-ink: #B45309;
+  --track: #E2E9F3;
+  --night: #0F172A;
+  --night-ink: #E8EEF7;
+  --night-cyan: #67E8F9;
+}
+
+#dk-stage > section {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Noto Sans TC', Arial, sans-serif;
+  padding: 128px 128px 160px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  counter-increment: page;
+}
+#dk-stage > section.deep { background: var(--deep); }
+#dk-stage > section.night { background: var(--night); color: var(--night-ink); }
+#dk-stage > section.cover { padding: 128px; }
+
+.eyebrow { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 24px; font-weight: 700; letter-spacing: 4px; color: var(--cyan-ink); }
+.night .eyebrow { color: var(--night-cyan); }
+
+h1 { font-size: 72px; font-weight: 900; line-height: 1.15; color: var(--ink); }
+h2 { font-size: 72px; font-weight: 900; line-height: 1.15; color: var(--ink); }
+.night h2 { color: var(--night-ink); }
+h3 { font-size: 32px; font-weight: 700; line-height: 1.3; color: var(--ink); }
+
+.lead { font-size: 44px; line-height: 1.35; font-weight: 500; color: var(--soft); }
+.night .lead { color: var(--night-ink); }
+.body { font-size: 32px; line-height: 1.45; color: var(--soft); }
+.small { font-size: 24px; line-height: 1.5; color: var(--dim); }
+.src { font-size: 24px; line-height: 1.4; color: var(--dim); }
+.night .src { color: #A9B6C8; }
+
+.big { font-size: 120px; font-weight: 900; line-height: 1; color: var(--cyan-ink); }
+.night .big { color: var(--night-cyan); }
+.mid { font-size: 72px; font-weight: 900; line-height: 1; color: var(--violet-ink); }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  padding: 36px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05), 0 10px 30px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.card .tag { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 24px; font-weight: 700; letter-spacing: 2px; color: var(--violet-ink); }
+.card .note { font-size: 24px; line-height: 1.5; color: var(--dim); }
+.card .num { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 44px; font-weight: 700; color: var(--cyan-ink); line-height: 1; }
+
+.year { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 32px; font-weight: 700; color: var(--cyan-ink); line-height: 1; }
+
+.chip {font-size: 24px; font-weight: 700; color: var(--cyan-ink); background: var(--cyan-bg); padding: 10px 24px; border-radius: 999px; }
+
+/* horizontal bars: label, track with fill, value */
+.bar-row { display: flex; align-items: center; gap: 24px; }
+.bar-label { width: 260px; font-size: 28px; font-weight: 700; color: var(--ink); }
+.bar-track { flex: 1; height: 36px; background: var(--track); border-radius: 18px; overflow: hidden; }
+.bar-fill { height: 36px; border-radius: 18px; background: linear-gradient(90deg, #06B6D4, #A855F7); }
+.bar-fill.mute { background: #9FB3CC; }
+.bar-val { width: 130px; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 28px; font-weight: 700; color: var(--ink); text-align: right; }
+
+.qline { border-left: 8px solid var(--cyan); padding-left: 32px; display: flex; flex-direction: column; gap: 12px; }
+.qline .q { font-size: 44px; line-height: 1.4; font-weight: 700; color: var(--ink); }
+.qline .who { font-size: 24px; color: var(--dim); }
+
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; display: flex; justify-content: space-between; }
+.foot p { font-size: 24px; color: var(--dim); }
+.night .foot p { color: #A9B6C8; }
+
+
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+#dk-stage > section.on .rise { animation: rise 600ms cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(var(--i, 0) * 110ms); }
+@keyframes grow { from { transform: scaleX(0.02); } }
+#dk-stage > section.on .bar-fill { transform-origin: left center; animation: grow 900ms cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(var(--i, 0) * 90ms + 200ms); }
+@keyframes fadein { from { opacity: 0; } }
+#dk-stage > section.on .fade { animation: fadein 700ms ease-out both; }
+
+#dk-stage > section { counter-increment: none; }
+#dk-stage > section.on ~ section { counter-increment: none; }
+</style>
+</head>
+<body>
+<main id="dk-stage" aria-live="polite">
+<section id="cover" class="cover deep" data-transition="fade">
+<img class="fade" data-src="img/07_workforce.jpg" alt="The Pocket Company 的 AI Agent 團隊：Stacey、Moana、Pandora、Banana 等角色站在未來城市的玻璃穹頂下" style="position:absolute; left:960px; top:250px; width:832px; height:466px; object-fit:cover; border-radius:32px;">
+<div style="width:780px; display:flex; flex-direction:column; gap:32px; justify-content:center; flex:1;">
+<p class="eyebrow rise" style="--i:0">FOR 芳茲 FUN-S · 2026.12</p>
+<h1 class="rise" style="--i:1">The Pocket Company<br>× Accucrazy</h1>
+<p class="body rise" style="--i:2">AI Agent 工作團隊：從聽懂市場，到做出內容</p>
+<div class="rise" style="--i:3; display:flex; align-items:center; gap:40px;">
+<img data-src="img/accucrazy-logo-dark.png" alt="Accucrazy" style="width:256px; height:64px; object-fit:contain;">
+<img data-src="img/turncloud-logo-trim.png" alt="TurnCloud 騰雲" style="width:186px; height:64px; object-fit:contain;">
+</div>
+<p class="small rise" style="--i:3">TurnCloud 騰雲（TWSE:6870）一員</p>
+</div>
+<aside>給芳茲的公司介紹。前半介紹 Accucrazy／The Pocket Company 與四位 AI Agent，後半是我們用 Pandora 先替芳茲聽了一年的社群資料。</aside>
+</section>
+
+<section id="about">
+<p class="eyebrow">ABOUT ACCUCRAZY · THE POCKET COMPANY</p>
+<h2>從跨境電商，一路走到 Enterprise AI OS</h2>
+<div class="rise" style="--i:0; display:grid; grid-template-columns:repeat(8, 1fr); gap:16px; border-top:4px solid #DDE6F2; padding-top:28px;">
+<div style="display:flex; flex-direction:column; gap:10px;"><p class="year">2017</p><p class="small">成立於台北</p></div>
+<div style="display:flex; flex-direction:column; gap:10px;"><p class="year">2018</p><p class="small">美圖秀秀海外推廣</p></div>
+<div style="display:flex; flex-direction:column; gap:10px;"><p class="year">2019</p><p class="small">泰國辦公室，協助台灣品牌出海</p></div>
+<div style="display:flex; flex-direction:column; gap:10px;"><p class="year">2022</p><p class="small">元宇宙區塊鏈，種子輪投資</p></div>
+<div style="display:flex; flex-direction:column; gap:10px;"><p class="year">2023</p><p class="small">Moana 誕生</p></div>
+<div style="display:flex; flex-direction:column; gap:10px;"><p class="year">2024</p><p class="small">AI 模型訓練、AI DX</p></div>
+<div style="display:flex; flex-direction:column; gap:10px;"><p class="year">2025</p><p class="small">Pandora 輿情監聽</p></div>
+<div style="display:flex; flex-direction:column; gap:10px;"><p class="year">2026</p><p class="small">加入騰雲集團，打造 Enterprise AI OS</p></div>
+</div>
+<div style="flex:1"></div>
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px;">
+<div class="card rise" style="--i:1;"><p class="mid">300+</p><p class="note">品牌，早就跑在我們的服務上</p></div>
+<div class="card rise" style="--i:2;"><p class="mid">6870</p><p class="note">騰雲 TurnCloud（TWSE:6870）一員</p></div>
+<div class="card rise" style="--i:3;"><h3>NVIDIA · AWS · 中華電信</h3><p class="note">三方認可；Google Cloud Startup · Taipei</p></div>
+</div>
+<div class="foot"><p>The Pocket Company × Accucrazy｜給芳茲的介紹</p><p class="pg"></p></div>
+<aside>創辦人 Ian Wu：談成 Musical.ly（現 TikTok）在美第一筆合作；曾任美圖全球業務開發副總、獵豹移動策略合作負責人、華碩與 HTC 產品經理。</aside>
+</section>
+
+<section id="clients" class="deep">
+<p class="eyebrow">300+ BRANDS</p>
+<h2>這些品牌，早就跑在我們的服務上</h2>
+<div class="card fade" style="align-items:center; padding:28px;">
+<img data-src="img/clients-logos-v2.jpg" alt="合作品牌標誌牆：NVIDIA、新光三越、GAP、LEXUS、全家、foodpanda、LG、DR.WU、CLARINS、dentsu、PUMA、全國電子、OPPO、桂格、MSI 等" style="width:1480px; height:562px; object-fit:contain;">
+</div>
+<div class="foot"><p>The Pocket Company × Accucrazy｜給芳茲的介紹</p><p class="pg"></p></div>
+<aside>標誌牆與官方簡報相同。保健與食品相關可以點名桂格、DR.WU 等，零售通路有全家、全國電子、新光三越。</aside>
+</section>
+
+<section id="agents">
+<p class="eyebrow">AI AGENT 工作團隊</p>
+<h2>四位 AI 員工，從聽市場到出素材</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:24px;">
+<div class="card rise" style="--i:0; padding:0; overflow:hidden; gap:0;">
+<img data-src="img/08_pandora.jpg" alt="Pandora：銀灰短髮、灰色西裝的 3D 女性角色，手捧發光的資訊泡泡" style="width:398px; height:224px; object-fit:cover;">
+<div style="padding:28px 32px 32px; display:flex; flex-direction:column; gap:10px;"><p class="tag">AGENT 01</p><h3>Pandora</h3><p class="note">看見市場的 AI：AI 原生情緒判斷，從量化走進質化</p></div>
+</div>
+<div class="card rise" style="--i:1; padding:0; overflow:hidden; gap:0;">
+<img data-src="img/09_moana.jpg" alt="Moana：拿著擴音器的 3D 女孩，身旁飛出社群貼文卡片" style="width:398px; height:224px; object-fit:cover;">
+<div style="padding:28px 32px 32px; display:flex; flex-direction:column; gap:10px;"><p class="tag">AGENT 02</p><h3>Moana</h3><p class="note">Culture Listening：讀懂產業、品牌、KOL 與時下的梗，寫出對味的內容</p></div>
+</div>
+<div class="card rise" style="--i:2; padding:0; overflow:hidden; gap:0;">
+<img data-src="img/10_banana.jpg" alt="Banana：戴眼鏡打領結的香蕉角色，站在畫架前，周圍飄著設計稿" style="width:398px; height:224px; object-fit:cover;">
+<div style="padding:28px 32px 32px; display:flex; flex-direction:column; gap:10px;"><p class="tag">AGENT 03</p><h3>Banana</h3><p class="note">視覺即時生成：情境圖、社群素材、廣告版型，秒級產出</p></div>
+</div>
+<div class="card rise" style="--i:3; padding:0; overflow:hidden; gap:0;">
+<img data-src="img/12_stacey.jpg" alt="Stacey：深色西裝的 3D 女性，指揮身邊的其他 Agent" style="width:398px; height:224px; object-fit:cover;">
+<div style="padding:28px 32px 32px; display:flex; flex-direction:column; gap:10px;"><p class="tag">AGENT 04</p><h3>Stacey</h3><p class="note">把 Agent 變成團隊：拆解需求、調度合適的 Agent、整理成完整答案</p></div>
+</div>
+</div>
+<p class="body rise" style="--i:4">Pandora 已上線案例：全家便利商店 × 全國電子，每日輿情與議題追蹤。</p>
+<div class="foot"><p>The Pocket Company × Accucrazy｜給芳茲的介紹</p><p class="pg"></p></div>
+<aside>單一 Agent 是工具；多個 Agent 是團隊。後面幾頁就是 Pandora 先替芳茲跑過的結果。</aside>
+</section>
+
+<section id="listen" class="night" data-transition="fade">
+<p class="eyebrow rise" style="--i:0">PANDORA · 先聽一年</p>
+<h2 class="rise" style="--i:1; width:1500px;">見面之前，我們先用 Pandora<br>聽了芳茲一年</h2>
+<p class="lead rise" style="--i:2">2025-12-02 至 2026-12-02｜Threads、Instagram、Facebook、PTT、Dcard</p>
+<div style="flex:1"></div>
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:48px;">
+<div class="rise" style="--i:3; display:flex; flex-direction:column; gap:12px;"><p class="big">331</p><p class="lead">篇提到芳茲</p></div>
+<div class="rise" style="--i:4; display:flex; flex-direction:column; gap:12px;"><p class="big">1,231</p><p class="lead">篇聊滴雞精</p></div>
+<div class="rise" style="--i:5; display:flex; flex-direction:column; gap:12px;"><p class="big">144</p><p class="lead">篇聊滴魚精、轉大人</p></div>
+</div>
+<div class="foot"><p>The Pocket Company × Accucrazy｜給芳茲的介紹</p><p class="pg"></p></div>
+<aside>以下幾頁都是 Pandora 社群資料庫的真實貼文與計數：關鍵字比對後，再人工判讀是不是在講芳茲或滴雞精。</aside>
+</section>
+
+<section id="sov">
+<p class="eyebrow">SHARE OF VOICE · 滴雞精</p>
+<h2>芳茲是滴雞精聲量第一的品牌</h2>
+<div style="display:grid; grid-template-columns:1080px 1fr; gap:64px; flex:1; align-items:center;">
+<div style="display:flex; flex-direction:column; gap:28px;">
+<div class="bar-row"><p class="bar-label">芳茲</p><div class="bar-track"><div class="bar-fill" style="--i:0; width:100%;"></div></div><p class="bar-val">226</p></div>
+<div class="bar-row"><p class="bar-label">娘家</p><div class="bar-track"><div class="bar-fill mute" style="--i:1; width:27%;"></div></div><p class="bar-val">61</p></div>
+<div class="bar-row"><p class="bar-label">老協珍</p><div class="bar-track"><div class="bar-fill mute" style="--i:2; width:15%;"></div></div><p class="bar-val">34</p></div>
+<div class="bar-row"><p class="bar-label">農純鄉</p><div class="bar-track"><div class="bar-fill mute" style="--i:3; width:14%;"></div></div><p class="bar-val">32</p></div>
+<div class="bar-row"><p class="bar-label">享溫馨</p><div class="bar-track"><div class="bar-fill mute" style="--i:4; width:14%;"></div></div><p class="bar-val">32</p></div>
+<div class="bar-row"><p class="bar-label">桂格</p><div class="bar-track"><div class="bar-fill mute" style="--i:5; width:14%;"></div></div><p class="bar-val">31</p></div>
+</div>
+<div class="card rise" style="--i:2;">
+<p class="big">18%</p>
+<p class="body">一年 1,231 篇滴雞精貼文中，226 篇提到芳茲，是第二名的 3.7 倍。</p>
+</div>
+</div>
+<p class="src">篇數＝同時提到「滴雞精」與該品牌的貼文；資料：Accucrazy Pandora，2025-12-02 至 2026-12-02</p>
+<div class="foot"><p>The Pocket Company × Accucrazy｜給芳茲的介紹</p><p class="pg"></p></div>
+<aside>只算有寫出品牌名的貼文；「黑羽」「烏骨雞」這類品種詞不算品牌。</aside>
+</section>
+
+<section id="kol" class="deep">
+<p class="eyebrow">WHO IS TALKING</p>
+<h2>聲量靠 KOL，官方帳號很安靜</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:32px;">
+<div class="card rise" style="--i:0;"><p class="big">81%</p><p class="body">芳茲貼文的讚，來自帶 fun-s.cc 追蹤連結的 KOL 合作貼文（172 篇、60,052 讚）</p></div>
+<div class="card rise" style="--i:1;"><p class="big" style="color:#7E22CE">9 讚</p><p class="body">官方 IG 一年發 101 篇，平均每篇 9 個讚（全年共 915 讚）</p></div>
+</div>
+<div class="rise" style="--i:2; display:flex; gap:16px; align-items:center; flex-wrap:wrap;">
+<p class="small">KOL 最常用的情境：</p>
+<p class="chip">上班、疲勞 147 篇</p><p class="chip">送禮 132 篇</p><p class="chip">轉大人 110 篇</p><p class="chip">孕產 108 篇</p>
+</div>
+<div style="flex:1"></div>
+<p class="lead rise" style="--i:3; width:1640px;">Pandora 追每位 KOL、每個情境的成效；<br>Moana 讓官方帳號也說消費者的話。</p>
+<div class="foot"><p>The Pocket Company × Accucrazy｜給芳茲的介紹</p><p class="pg"></p></div>
+<aside>331 篇提到芳茲的貼文：172 篇帶 fun-s.cc 連結，占全部讚數 81%；官方帳號 fangzih.tw 101 篇共 915 讚；其餘 142 篇多是團購、抽獎與 Dcard 文章。</aside>
+</section>
+
+<section id="category">
+<p class="eyebrow">WHAT CONSUMERS CARE · 滴雞精</p>
+<h2>消費者最常聊的前兩件事，正是芳茲的強項</h2>
+<div style="display:grid; grid-template-columns:1100px 1fr; gap:56px; flex:1; align-items:center;">
+<div style="display:flex; flex-direction:column; gap:22px;">
+<div class="bar-row"><p class="bar-label">口感、腥味</p><div class="bar-track"><div class="bar-fill" style="--i:0; width:100%;"></div></div><p class="bar-val">501</p></div>
+<div class="bar-row"><p class="bar-label">常溫、冷凍、加熱</p><div class="bar-track"><div class="bar-fill" style="--i:1; width:95%;"></div></div><p class="bar-val">474</p></div>
+<div class="bar-row"><p class="bar-label">團購、優惠</p><div class="bar-track"><div class="bar-fill mute" style="--i:2; width:89%;"></div></div><p class="bar-val">447</p></div>
+<div class="bar-row"><p class="bar-label">送禮、節日</p><div class="bar-track"><div class="bar-fill mute" style="--i:3; width:79%;"></div></div><p class="bar-val">396</p></div>
+<div class="bar-row"><p class="bar-label">上班、疲勞</p><div class="bar-track"><div class="bar-fill mute" style="--i:4; width:75%;"></div></div><p class="bar-val">376</p></div>
+<div class="bar-row"><p class="bar-label">孕產、坐月子</p><div class="bar-track"><div class="bar-fill mute" style="--i:5; width:59%;"></div></div><p class="bar-val">295</p></div>
+<div class="bar-row"><p class="bar-label">長輩</p><div class="bar-track"><div class="bar-fill mute" style="--i:6; width:56%;"></div></div><p class="bar-val">281</p></div>
+</div>
+<div class="card rise" style="--i:3;">
+<p class="tag">芳茲官網的說法</p>
+<p class="lead" style="color:#0F172A;">「無腥味、零添加，常溫也好喝」</p>
+<p class="note">前兩名話題（口感與腥味、保存與加熱）各占滴雞精貼文約四成</p>
+</div>
+</div>
+<p class="src">1,231 篇滴雞精貼文的主題關鍵字計數，一篇可算進多個主題；資料：Accucrazy Pandora，2025-12-02 至 2026-12-02</p>
+<div class="foot"><p>The Pocket Company × Accucrazy｜給芳茲的介紹</p><p class="pg"></p></div>
+<aside>口感與腥味 501 篇（41%）、常溫冷凍與加熱 474 篇（39%）。芳茲常溫保存、主打無腥味，剛好卡在討論最多的兩個點上。</aside>
+</section>
+
+<section id="trend" class="deep">
+<p class="eyebrow">RIDE THE TREND</p>
+<h2>已經有 KOL 借熱門話題帶出芳茲</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start;">
+<div class="rise" style="--i:0; display:flex; flex-direction:column; gap:28px;">
+<div class="qline">
+<p class="q">「不適者，休息。<br>#不適者最適合用芳茲滴雞精養身體！（鬼轉進廣告）」</p>
+<p class="who">Instagram・2026-11-12・819 讚・借黃仁勳辭職的熱門新聞</p>
+</div>
+<p class="body">這就是每天跟風的玩法：先看大家在聊什麼，再把產品自然帶進去。</p>
+</div>
+<div class="card rise" style="--i:1;">
+<p class="tag">我們的內容飛輪 · 好肖嗎頻道</p>
+<p class="small">01 Pandora 每小時看趨勢　02 篩題目：品牌安全 × 相關度<br>03 Moana 寫腳本　04 Banana 出素材，上架、收成效</p>
+<p class="big">299,881</p>
+<p class="body">次觀看，53 天，YouTube＋IG＋Threads</p>
+<p class="note">截至 2026-12-03；全部由一台地端電腦生成</p>
+</div>
+</div>
+<div class="foot"><p>The Pocket Company × Accucrazy｜給芳茲的介紹</p><p class="pg"></p></div>
+<aside>好肖嗎的數字：YouTube 438 支 117,767 次、Instagram 188 支 127,792 次（339 粉絲）、Threads 428 篇 54,322 次（2026-12-03 抓取；頻道 2026-10-12 開播）。人只做一件事：選。</aside>
+</section>
+
+<section id="onprem">
+<p class="eyebrow">ON-PREM · BANANARTX</p>
+<h2>保健品素材，產線可以搬回自己的機器</h2>
+<div style="display:flex; gap:56px; flex:1;">
+<div style="flex:1; display:flex; flex-direction:column; gap:24px;">
+<p class="body rise" style="--i:0">雲端影片生成常擋下內衣、醫美、保健、金融類素材：正當商品在別人的機器上，也可能被當成違規內容。</p>
+<div class="card rise" style="--i:1; flex-direction:row; align-items:center; gap:28px; padding:28px 36px;"><p class="num" style="width:80px;">01</p><div><h3>素材不出門</h3><p class="note">商品照、客戶名單、原始資料不離開機房</p></div></div>
+<div class="card rise" style="--i:2; flex-direction:row; align-items:center; gap:28px; padding:28px 36px;"><p class="num" style="width:80px;">02</p><div><h3>產出不限量</h3><p class="note">授權綁主機，多一支片幾乎零成本</p></div></div>
+<div class="card rise" style="--i:3; flex-direction:row; align-items:center; gap:28px; padding:28px 36px;"><p class="num" style="width:80px;">03</p><div><h3>用語有規則</h3><p class="note">健康食品只講認證過的功效（芳茲：抗疲勞），紅線寫進 Moana</p></div></div>
+</div>
+<img class="fade" data-src="img/onprem_team.jpg" alt="AI Agent 團隊圍著一台金色 DGX Spark 主機工作" style="width:520px; height:540px; object-fit:cover; border-radius:32px;">
+</div>
+<div class="foot"><p>The Pocket Company × Accucrazy｜給芳茲的介紹</p><p class="pg"></p></div>
+<aside>BananaRTX：Banana 當手 × Turncloud VIN 當腦，跑在 NVIDIA DGX Spark（GB10、128GB 統一記憶體）上。能過審的走雲端出成品，敏感與要控的走地端。</aside>
+</section>
+
+<section id="plans" class="deep">
+<p class="eyebrow">GET STARTED</p>
+<h2>給芳茲的三種起步方式</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px;">
+<div class="card rise" style="--i:0;"><p class="tag">方案 A · 素材產線</p><h3>BananaRTX ＋ DGX Spark</h3><p class="note">商品情境圖、KOL 素材改版、短影音成片；授權綁主機，產出不限量</p></div>
+<div class="card rise" style="--i:1;"><p class="tag">方案 B · 輿情大腦</p><h3>Pandora ＋ Moana</h3><p class="note">滴雞精、滴魚精、轉大人每日輿情；KOL 成效與競品追蹤；三個月走期起步</p></div>
+<div class="card rise" style="--i:2;"><p class="tag">方案 C · 同機兩個 Agent</p><h3>Pandora ＋ BananaRTX</h3><p class="note">同一台 DGX Spark 一起跑，從聽市場到出素材一條龍；機器不用多買</p></div>
+</div>
+<div style="flex:1"></div>
+<div class="rise" style="--i:3; display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px;">
+<div style="display:flex; gap:20px; align-items:flex-start;"><p class="year">01</p><div><h3>盤點需求</h3><p class="small">挑 3 條最痛的工作流</p></div></div>
+<div style="display:flex; gap:20px; align-items:flex-start;"><p class="year">02</p><div><h3>四週上線</h3><p class="small">部署、調校、72 小時產線壓測</p></div></div>
+<div style="display:flex; gap:20px; align-items:flex-start;"><p class="year">03</p><div><h3>搭配政府 AI 轉型補助</h3><p class="small">現在導入，還能一起申請</p></div></div>
+</div>
+<div class="foot"><p>The Pocket Company × Accucrazy｜給芳茲的介紹</p><p class="pg"></p></div>
+<aside>方案內容沿用 The Pocket Company 官方導入方式，B 方案換成芳茲的產品線：滴雞精、滴魚精、轉大人；競品可先從娘家、老協珍、農純鄉開始。</aside>
+</section>
+
+<section id="closing" class="night">
+<img class="fade" data-src="img/07_workforce.jpg" alt="The Pocket Company 的 AI Agent 團隊站在未來城市的玻璃穹頂下" style="position:absolute; left:1000px; top:128px; width:792px; height:444px; object-fit:cover; border-radius:32px;">
+<p class="eyebrow rise" style="--i:0">THANK YOU</p>
+<h2 class="rise" style="--i:1; width:820px;">期待跟芳茲<br>一起長大</h2>
+<div style="flex:1"></div>
+<div class="rise" style="--i:2; display:flex; flex-direction:column; gap:12px;">
+<h3 style="color:#E8EEF7;">Ian Wu｜Founder &amp; CEO, Accucrazy</h3>
+<p class="body" style="color:#C9D4E3;">The Pocket Company · TurnCloud 騰雲（TWSE:6870）一員</p>
+</div>
+<p class="src rise" style="--i:3; width:1640px;">輿情數據：Accucrazy Pandora 社群資料庫（Threads、IG、FB、PTT、Dcard），2025-12-02 至 2026-12-02，關鍵字比對後人工判讀。</p>
+<div class="foot"><p>The Pocket Company × Accucrazy｜給芳茲的介紹</p><p class="pg"></p></div>
+<aside>「一起長大」沿用 The Pocket Company 官方簡報開場那句：我們想要一起長大的生態系。</aside>
+</section>
+
+</main>
+<nav id="dk-bar" aria-label="簡報控制">
+  <button type="button" id="dk-prev" aria-label="上一頁">‹</button>
+  <span id="dk-num"></span>
+  <button type="button" id="dk-next" aria-label="下一頁">›</button>
+  <button type="button" id="dk-notesBtn" aria-pressed="false">講稿</button>
+  <button type="button" id="dk-fs">全螢幕</button>
+</nav>
+<div id="dk-notes"></div>
+<script>
+// assetKey: the AES-GCM key of a locked copy, or null when the pictures are plain files
+function startDeck(assetKey) {
+  var stage = document.getElementById('dk-stage');
+  var slides = Array.prototype.filter.call(stage.children, function (e) { return e.tagName === 'SECTION'; });
+  var n = slides.length, cur = -1;
+  var num = document.getElementById('dk-num'), notes = document.getElementById('dk-notes');
+  var notesBtn = document.getElementById('dk-notesBtn'), bar = document.getElementById('dk-bar');
+
+  function fit() {
+    var s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    stage.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
+  }
+  // Images load only for the current slide and its neighbours, so opening the deck does not pull every picture at once.
+  var opened = {};
+  function openSealed(url, mime) {  // a sealed picture: 12 bytes of IV, then the AES-GCM ciphertext
+    if (!opened[url]) opened[url] = fetch(url)
+      .then(function (r) { if (!r.ok) throw new Error(url + ' ' + r.status); return r.arrayBuffer(); })
+      .then(function (buf) { var u = new Uint8Array(buf);
+        return crypto.subtle.decrypt({ name: 'AES-GCM', iv: u.subarray(0, 12) }, assetKey, u.subarray(12)); })
+      .then(function (plain) { return URL.createObjectURL(new Blob([plain], { type: mime })); });
+    return opened[url];
+  }
+  function load(i) {
+    if (i < 0 || i >= n) return;
+    Array.prototype.forEach.call(slides[i].querySelectorAll('img[data-src], img[data-sealed]'), function (im) {
+      var sealed = im.getAttribute('data-sealed');
+      if (sealed) {
+        im.removeAttribute('data-sealed');
+        openSealed(sealed, im.getAttribute('data-mime')).then(function (u) { im.src = u; })
+          .catch(function (e) { console.error('picture not opened', e); });
+      } else { im.src = im.getAttribute('data-src'); im.removeAttribute('data-src'); }
+    });
+  }
+  // An embedded player exists only while its slide is showing, so a video stops when the reader moves on.
+  // The frame is added and removed (never re-pointed), which keeps it out of the browser's Back history.
+  function embeds(i, on) {
+    Array.prototype.forEach.call(slides[i].querySelectorAll('[data-embed]'), function (box) {
+      box.textContent = '';
+      if (!on) return;
+      var f = document.createElement('iframe');
+      f.src = box.getAttribute('data-embed');
+      f.title = box.getAttribute('data-title') || '';
+      f.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'no-referrer';
+      box.appendChild(f);
+    });
+  }
+  function go(i) {
+    i = Math.max(0, Math.min(n - 1, i));
+    if (i === cur) return;
+    if (cur >= 0) { slides[cur].classList.remove('on'); embeds(cur, false); }
+    cur = i;
+    load(i); load(i + 1); load(i + 2); load(i - 1);
+    slides[i].classList.add('on'); embeds(i, true);
+    num.textContent = (i + 1) + ' / ' + n;
+    if (notes) {
+      var a = slides[i].querySelector('aside');
+      notes.textContent = a ? a.textContent : '（這一頁沒有講稿）';
+    }
+    var h = '#slide-' + (i + 1);
+    if (location.hash !== h) history.replaceState(null, '', h);
+  }
+  function fromHash() {
+    var h = decodeURIComponent(location.hash.slice(1)), m = /^slide-(\d+)$/.exec(h);
+    if (m) return parseInt(m[1], 10) - 1;
+    for (var i = 0; i < n; i++) if (slides[i].id === h) return i;
+    return 0;
+  }
+  function toggleNotes() {
+    if (!notes) return;
+    var on = document.body.classList.toggle('notes');
+    notesBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+  function fullscreen() {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen();
+  }
+  var hideTimer = 0;
+  function showUi() {
+    document.body.classList.add('ui');
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(function () { if (!bar.matches(':hover') && !bar.contains(document.activeElement)) document.body.classList.remove('ui'); }, 2600);
+  }
+
+  document.getElementById('dk-prev').addEventListener('click', function () { go(cur - 1); });
+  document.getElementById('dk-next').addEventListener('click', function () { go(cur + 1); });
+  if (notesBtn) notesBtn.addEventListener('click', toggleNotes);
+  document.getElementById('dk-fs').addEventListener('click', fullscreen);
+  document.addEventListener('keydown', function (e) {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowDown' || k === 'PageDown' || k === ' ' || k === 'Enter') { go(cur + 1); e.preventDefault(); }
+    else if (k === 'ArrowLeft' || k === 'ArrowUp' || k === 'PageUp' || k === 'Backspace') { go(cur - 1); e.preventDefault(); }
+    else if (k === 'Home') go(0);
+    else if (k === 'End') go(n - 1);
+    else if (k === 'n' || k === 'N') toggleNotes();
+    else if (k === 'f' || k === 'F') fullscreen();
+  });
+  stage.addEventListener('click', function (e) {
+    if (e.target.closest('a')) return;
+    go(cur + (e.clientX < window.innerWidth * 0.3 ? -1 : 1));
+  });
+  var tx = null;
+  document.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; showUi(); }, { passive: true });
+  document.addEventListener('touchend', function (e) {
+    if (tx === null) return;
+    var dx = e.changedTouches[0].clientX - tx; tx = null;
+    if (Math.abs(dx) > 50) { go(cur + (dx < 0 ? 1 : -1)); }
+  }, { passive: true });
+  document.addEventListener('mousemove', showUi);
+  window.addEventListener('resize', fit);
+  window.addEventListener('hashchange', function () { go(fromHash()); });
+  fit(); go(fromHash()); showUi();
+}
+
+// page numbers: the CSS counter would count hidden slides too, so set them here
+(function () {
+  var secs = document.querySelectorAll('#dk-stage > section');
+  for (var i = 0; i < secs.length; i++) { var pg = secs[i].querySelector('.pg'); if (pg) pg.textContent = i + 1; }
+  startDeck(null);
+})();
+</script>
+</body>
+</html>
