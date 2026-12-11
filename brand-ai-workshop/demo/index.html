@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>山嵐茶研所｜一包冷泡，一整個下午</title>
+<meta name="description" content="Vibe Coding 示範頁：虛構品牌「山嵐茶研所」的一頁式網站，由一段 prompt 生成。">
+<style>
+:root{
+  --mist:#e8efe9; --leaf:#2f6b4f; --leaf-d:#1f4a37; --tea:#c98b3c; --tea-l:#f3dfbf;
+  --cream:#fbf8f2; --ink:#1d2a24; --dim:#5b6b63; --line:#dfe7e1; --cta:#e8742a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:rgba(251,248,242,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px;color:var(--leaf-d)}
+.logo i{width:28px;height:28px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#7fb79a,var(--leaf));display:block;position:relative}
+.logo i::after{content:"";position:absolute;left:7px;right:7px;bottom:8px;height:3px;border-radius:3px;background:#fff;opacity:.85;box-shadow:0 -5px 0 #fff}
+header a.btn{font-size:14px;padding:8px 16px}
+.btn{display:inline-block;background:var(--cta);color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 28px;box-shadow:0 8px 20px rgba(232,116,42,.28);transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--leaf-d);box-shadow:none;border:2px solid var(--leaf)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#dfe9e2 0%,#eef3ee 55%,var(--cream) 100%);padding:56px 0 40px}
+.mtn{position:absolute;left:-10%;right:-10%;bottom:0;height:46%;pointer-events:none}
+.mtn span{position:absolute;bottom:0;border-radius:50% 50% 0 0}
+.mtn .m1{left:0;width:60%;height:70%;background:#c5d8cb}
+.mtn .m2{left:35%;width:70%;height:100%;background:#b2cbb9}
+.mtn .m3{left:-5%;width:55%;height:45%;background:#a3c0ab}
+.fog{position:absolute;left:-20%;right:-20%;height:60px;background:radial-gradient(ellipse at center,rgba(255,255,255,.85),rgba(255,255,255,0) 70%);animation:drift 14s ease-in-out infinite alternate}
+.fog.f1{bottom:34%}.fog.f2{bottom:12%;animation-duration:19s;opacity:.7}
+@keyframes drift{from{transform:translateX(-6%)}to{transform:translateX(6%)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:4px;color:var(--leaf);font-weight:800}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.2;font-weight:900;margin:12px 0 16px;letter-spacing:1px}
+h1 em{font-style:normal;color:var(--leaf)}
+.lede{font-size:17px;color:var(--dim);max-width:30em}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.facts{display:flex;gap:22px;margin-top:26px;flex-wrap:wrap}
+.facts b{display:block;font-size:22px;color:var(--leaf-d)}
+.facts small{color:var(--dim);font-size:13px}
+/* bottle */
+.bottle-stage{display:flex;justify-content:center;align-items:flex-end;min-height:330px}
+.bottle{position:relative;width:132px;height:300px}
+.bottle .cap{position:absolute;left:38px;top:0;width:56px;height:34px;border-radius:8px;background:var(--leaf-d)}
+.bottle .neck{position:absolute;left:44px;top:30px;width:44px;height:30px;background:rgba(255,255,255,.7);border:2px solid #d7e2da;border-bottom:0}
+.bottle .body{position:absolute;left:0;top:56px;width:132px;height:244px;border-radius:38px 38px 26px 26px;background:rgba(255,255,255,.55);border:2px solid #d7e2da;overflow:hidden;box-shadow:0 30px 50px rgba(31,74,55,.18)}
+.bottle .liquid{position:absolute;left:0;right:0;bottom:0;height:78%;background:linear-gradient(180deg,#e9c48d,#c98b3c);animation:steep 6s ease-in-out infinite alternate}
+@keyframes steep{from{filter:saturate(.75) brightness(1.08)}to{filter:saturate(1.1) brightness(.96)}}
+.bottle .label{position:absolute;left:18px;right:18px;top:96px;background:var(--cream);border-radius:10px;padding:10px 6px;text-align:center;font-weight:900;color:var(--leaf-d);font-size:15px;letter-spacing:2px}
+.bottle .label small{display:block;font-size:10px;letter-spacing:0;white-space:nowrap;color:var(--dim);font-weight:500}
+.bottle .shine{position:absolute;left:16px;top:20px;width:10px;height:170px;border-radius:10px;background:rgba(255,255,255,.55)}
+.leaf{position:absolute;width:44px;height:22px;border-radius:0 100% 0 100%;background:#6aa584;opacity:.9}
+.leaf.l1{right:-30px;top:120px;transform:rotate(-20deg)}.leaf.l2{left:-34px;top:200px;transform:rotate(30deg);background:#4e8b6a}
+
+section{padding:64px 0}
+.sec-title{font-size:clamp(26px,4vw,36px);font-weight:900;line-height:1.3;margin-bottom:10px}
+.sec-sub{color:var(--dim);margin-bottom:30px}
+/* pain */
+.pain{background:#fff}
+.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pain-card{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--cream)}
+.pain-card .q{font-size:30px}
+.pain-card b{display:block;font-size:18px;margin:6px 0 4px}
+.pain-card p{color:var(--dim);font-size:15px}
+/* features */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feat{border-radius:22px;padding:26px 22px;background:var(--mist);position:relative;overflow:hidden}
+.feat .n{font-size:13px;letter-spacing:3px;color:var(--leaf);font-weight:900}
+.feat b{display:block;font-size:21px;margin:8px 0 6px}
+.feat p{color:var(--dim);font-size:15px}
+.feat .big{position:absolute;right:14px;bottom:-14px;font-size:84px;font-weight:900;color:rgba(47,107,79,.10)}
+/* steps */
+.how{background:var(--leaf-d);color:#fff}
+.how .sec-sub{color:#cfe1d6}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:24px}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font-size:34px;font-weight:900;color:var(--tea-l)}
+.step b{display:block;font-size:19px;margin:4px 0}
+.step p{color:#cfe1d6;font-size:15px}
+/* faq */
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{font-weight:800;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+.faq summary::after{content:"+";color:var(--leaf);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--dim);margin-top:8px}
+/* cta */
+.cta{background:linear-gradient(135deg,var(--tea-l),#fff1e4);text-align:center}
+.cta .sec-title{margin-bottom:8px}
+.cta .btn{font-size:18px;padding:16px 34px;margin-top:18px}
+.cta small{display:block;margin-top:14px;color:var(--dim)}
+footer{padding:26px 0 40px;text-align:center;color:var(--dim);font-size:13px}
+footer .demo{display:inline-block;margin-top:6px;background:#fff;border:1px dashed #c9d6cd;border-radius:999px;padding:4px 12px}
+
+@media (max-width:760px){
+  .hero{padding:34px 0 10px}
+  .hero .wrap{grid-template-columns:1fr}
+  .bottle-stage{min-height:300px}
+  .pain-grid,.feat-grid,.steps{grid-template-columns:1fr}
+  section{padding:48px 0}
+  header a.btn{display:none}
+  .eyebrow{letter-spacing:2px;font-size:11px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo"><i></i>山嵐茶研所</div>
+    <a class="btn" href="#line">加 LINE 領試喝</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="mtn"><span class="m1"></span><span class="m2"></span><span class="m3"></span></div>
+  <div class="fog f1"></div><div class="fog f2"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">TAIWAN HIGH-MOUNTAIN · COLD BREW</div>
+      <h1>一包冷泡，<br>撐過<em>一整個下午</em></h1>
+      <p class="lede">下午三點想喝點什麼，又不想再一杯全糖？把一包高山茶丟進水瓶，搖一搖，放進包包。回到座位時，它已經泡好了。</p>
+      <div class="ctas">
+        <a class="btn" href="#line">加 LINE 領試喝包</a>
+        <a class="btn ghost" href="#how">怎麼泡？</a>
+      </div>
+      <div class="facts">
+        <div><b>0 糖</b><small>只有茶的甜</small></div>
+        <div><b>1 包 = 1 瓶</b><small>600ml 剛剛好</small></div>
+        <div><b>30 分鐘</b><small>常溫就能喝</small></div>
+      </div>
+    </div>
+    <div class="bottle-stage">
+      <div class="bottle">
+        <div class="cap"></div><div class="neck"></div>
+        <div class="body"><div class="liquid"></div><div class="shine"></div>
+          <div class="label">山嵐<small>高山烏龍 · 冷泡</small></div></div>
+        <div class="leaf l1"></div><div class="leaf l2"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pain">
+  <div class="wrap">
+    <h2 class="sec-title">你的下午，是不是也這樣？</h2>
+    <p class="sec-sub">我們問了 30 位上班族，最常聽到這三句。</p>
+    <div class="pain-grid">
+      <div class="pain-card"><div class="q">🧋</div><b>「又買了一杯手搖」</b><p>一週五杯，錢包跟腰圍都在抗議。</p></div>
+      <div class="pain-card"><div class="q">😪</div><b>「三點一到就想睡」</b><p>需要提神，但咖啡已經喝第二杯了。</p></div>
+      <div class="pain-card"><div class="q">🫗</div><b>「水真的喝不下」</b><p>知道要多喝水，但白開水太無聊。</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec-title">為什麼是山嵐？</h2>
+    <p class="sec-sub">把高山茶做成上班族帶得走的樣子。</p>
+    <div class="feat-grid">
+      <div class="feat"><div class="n">01 · 產地</div><b>海拔 1,600 公尺</b><p>雲霧多、日照短，茶葉長得慢，冷泡出來不苦不澀。</p><div class="big">1600</div></div>
+      <div class="feat"><div class="n">02 · 方便</div><b>丟進水瓶就好</b><p>立體茶包不卡瓶口，任何 600ml 水瓶都能用。</p><div class="big">600</div></div>
+      <div class="feat"><div class="n">03 · 好入口</div><b>帶一點花果香</b><p>不加糖也有回甘，喝完嘴巴是乾淨的。</p><div class="big">0</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <h2 class="sec-title">三步驟，比排手搖還快</h2>
+    <p class="sec-sub">出門前 10 秒，回座位就能喝。</p>
+    <div class="steps">
+      <div class="step"><b>丟一包</b><p>茶包放進 600ml 水瓶，常溫水或冰水都可以。</p></div>
+      <div class="step"><b>搖十下</b><p>讓茶葉散開，之後就不用管它。</p></div>
+      <div class="step"><b>等 30 分鐘</b><p>放冰箱泡 4 小時更順口，隔天早上也好喝。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2 class="sec-title">常見問題</h2>
+    <details open><summary>一包可以回沖嗎？</summary><p>可以回沖一次，第二泡建議泡久一點，味道會比較淡。</p></details>
+    <details><summary>咖啡因多嗎？</summary><p>冷泡的咖啡因比熱泡低，但對咖啡因敏感的人，建議下午四點前喝完。</p></details>
+    <details><summary>可以放多久？</summary><p>泡好後冷藏 24 小時內喝完最好喝。</p></details>
+  </div>
+</section>
+
+<section class="cta" id="line">
+  <div class="wrap">
+    <h2 class="sec-title">先喝喝看，再決定</h2>
+    <p>加入 LINE 好友，免費寄三包試喝包給你。</p>
+    <a class="btn" href="#line">加 LINE 領試喝包 →</a>
+    <small>每人限領一次，寄完為止</small>
+  </div>
+</section>
+
+<footer>
+  © 山嵐茶研所<br>
+  <span class="demo">示範用虛構品牌 · 本頁由一段 prompt 以 Claude 生成，用於《品牌的 AI 內容力》講座</span>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,572 @@
+<!-- New slides for 品牌的 AI 內容力 (2026-12-12). One block per slide, keyed by "@slide <key>".
+     Paths: ../img/ = repo-shared assets, img/ = this folder. {{PG}} is filled in by build.py. -->
+
+<!-- @slide cover -->
+<div class="slide cover active" data-slide="cover">
+    <div class="cover-bg"></div>
+    <div class="cover-split">
+        <div class="cover-text">
+            <div class="cover-logos">
+                <img src="../img/accucrazy-logo.webp" alt="Accucrazy" class="cover-logo cover-logo-accucrazy">
+                <span class="cover-logo-x" aria-hidden="true">×</span>
+                <img src="../img/turncloud-logo.png" alt="TurnCloud" class="cover-logo cover-logo-turncloud">
+            </div>
+            <div class="pre">2026.12.12（六）14:30–16:30 · 品牌 AI 實戰講座</div>
+            <h1><span class="c">品牌的 AI 內容力</span><br>社群、短影音與<strong>一頁式網站</strong>速成</h1>
+            <p class="lede">從一句話開始，現場做出 <strong>一組文案</strong>、<strong>一張社群圖</strong>、<strong>一份短影音企劃</strong>，和 <strong>一個手機打得開的品牌網站</strong>。</p>
+            <div class="signature">
+                <div class="sig-block"><strong>Ian Wu</strong>Founder &amp; CEO · Accucrazy / The Pocket Company</div>
+                <div class="sig-block"><strong>Blake</strong>安心用 AI · metabiz</div>
+            </div>
+        </div>
+        <div class="cover-image-wrap">
+            <div class="cover-image-glow"></div>
+            <img src="../img/cover_hero_santamonica.jpg" alt="" class="cover-image-square">
+        </div>
+    </div>
+</div>
+
+<!-- @slide agenda -->
+<div class="slide op" data-slide="agenda">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-cyan">今日流程 · AGENDA</div>
+            <h2 class="op-title">兩小時，帶走<span class="c">三個成品</span></h2>
+        </div>
+        <div class="ws-agenda">
+            <div class="op-card ws-timeline op-anim op-d2">
+                <div class="ws-row"><span>14:00</span><div>報到</div></div>
+                <div class="ws-row ws-row-guest"><span>14:30</span><div><b>安心用 AI：企業 AI 使用規範</b><small>講師 Blake · metabiz</small></div></div>
+                <div class="ws-row"><span>15:00</span><div><b>開場：品牌行銷的 AI 趨勢與痛點</b><small>講者 Ian Wu</small></div></div>
+                <div class="ws-row ws-c1"><span>15:20</span><div><b>實踐 ① 用生成式 AI 寫行銷文案</b></div></div>
+                <div class="ws-row ws-c2"><span>15:40</span><div><b>實踐 ② AI 視覺：社群圖＋短影音企劃</b></div></div>
+                <div class="ws-row ws-c3"><span>16:00</span><div><b>實踐 ③ 一頁式網站 × Vibe Coding</b></div></div>
+                <div class="ws-row"><span>16:20</span><div><b>Q&amp;A · 大合照</b></div></div>
+            </div>
+            <div class="ws-take op-anim op-d3">
+                <div class="op-label">今天結束時，你手上會有</div>
+                <div class="op-card ws-take-card ws-c1"><em>①</em><div><b>一組能直接發的貼文</b><small>3 版文案，全場投票選一版</small></div></div>
+                <div class="op-card ws-take-card ws-c2"><em>②</em><div><b>一張社群圖＋一份 15 秒企劃</b><small>三幕分鏡，分組現場完成</small></div></div>
+                <div class="op-card ws-take-card ws-c3"><em>③</em><div><b>一個手機打得開的網站</b><small>現場用 Claude 做，掃 QR 就能看</small></div></div>
+                <div class="ws-bring">📱 請準備：手機，和一個你想推的產品</div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力｜社群、短影音與一頁式網站速成 · 2026.12.12</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide blake -->
+<div class="slide fc-slide" data-slide="blake">
+    <div class="fc-stage">
+        <div class="fc-eyebrow op-anim op-d1">14:30 · 安心用 AI</div>
+        <h2 class="fc-title op-anim op-d2">企業 AI<br><span>使用規範</span></h2>
+        <div class="fc-bar op-anim op-d3"></div>
+        <div class="ws-fc-sub op-anim op-d3">講師 <b>Blake</b> · metabiz</div>
+    </div>
+    <div class="meta fc-meta">
+        <span>品牌的 AI 內容力 · 安心用 AI — Blake · metabiz</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide warmup -->
+<div class="slide op ws-poll" data-slide="warmup">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-orange">互動 · 先舉個手 ✋</div>
+            <h2 class="op-title">你現在用 AI 做行銷，<span class="o">走到哪一步了？</span></h2>
+        </div>
+        <div class="ws-opts">
+            <div class="ws-opt op-anim op-d2"><b>A</b><div class="ws-emo">🌱</div><strong>還沒開始</strong><small>今天是第一次</small></div>
+            <div class="ws-opt op-anim op-d2"><b>B</b><div class="ws-emo">💬</div><strong>偶爾問 ChatGPT</strong><small>寫文案、想標題</small></div>
+            <div class="ws-opt op-anim op-d3"><b>C</b><div class="ws-emo">🎨</div><strong>每週都在用</strong><small>圖也自己生</small></div>
+            <div class="ws-opt op-anim op-d3"><b>D</b><div class="ws-emo">⚙️</div><strong>已經串進流程</strong><small>團隊每天在用</small></div>
+        </div>
+        <div class="ws-hint op-anim op-d4">喊到你的那一個，把手舉高 ✋</div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 2026.12.12 · 互動暖身</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide pain -->
+<div class="slide op" data-slide="pain">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-violet">開場 · 趨勢與痛點</div>
+            <h2 class="op-title">行銷人的三個痛點，正好是<span class="c">今天的三個實踐</span></h2>
+        </div>
+        <div class="ws-pain">
+            <div class="op-card ws-pain-col ws-c1 op-anim op-d2">
+                <div class="ws-ico">🗓️</div>
+                <div class="ws-q">「每天都要發，<br>題目從哪來？」</div>
+                <div class="ws-ba"><span>以前</span>一個小編，一天一篇，靠靈感</div>
+                <div class="ws-ba ws-after"><span>AI 之後</span>先看這週大家在聊什麼，一次寫 3–5 版，人只負責選</div>
+                <div class="ws-go">→ 實踐 ① 行銷文案</div>
+            </div>
+            <div class="op-card ws-pain-col ws-c2 op-anim op-d3">
+                <div class="ws-ico">🎬</div>
+                <div class="ws-q">「圖跟影片，<br>做不完也做不起」</div>
+                <div class="ws-ba"><span>以前</span>拍攝、修圖、剪輯，一支片做一週</div>
+                <div class="ws-ba ws-after"><span>AI 之後</span>一句話出圖；好肖嗎實測，一天上架 2–9 支短影音</div>
+                <div class="ws-go">→ 實踐 ② 社群圖＋短影音企劃</div>
+            </div>
+            <div class="op-card ws-pain-col ws-c3 op-anim op-d4">
+                <div class="ws-ico">🌐</div>
+                <div class="ws-q">「活動頁，<br>要等工程排期」</div>
+                <div class="ws-ba"><span>以前</span>brief → 設計 → 前端，常常要兩到四週</div>
+                <div class="ws-ba ws-after"><span>AI 之後</span>把需求講清楚，20 分鐘就有一頁能分享的網站</div>
+                <div class="ws-go">→ 實踐 ③ 一頁式網站</div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 開場：品牌行銷的 AI 趨勢與痛點</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide safe -->
+<div class="slide op" data-slide="safe">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">安心用 AI · 接續 Blake</div>
+            <h2 class="op-title">動手之前，先記住<span class="g">四條安心守則</span></h2>
+        </div>
+        <div class="ws-safe">
+            <div class="op-card op-anim op-d2"><div class="ws-ico">🔒</div><div class="op-name">資料不亂貼</div><div class="op-body">客戶個資、未公開數字、合約，<strong>不貼進個人帳號的 AI</strong>，用公司核准的工具。</div></div>
+            <div class="op-card op-anim op-d2"><div class="ws-ico">🖼️</div><div class="op-name">圖像不踩線</div><div class="op-body">不指名真人、不模仿別家 logo 和角色；<strong>商用前看清楚工具的授權條款</strong>。</div></div>
+            <div class="op-card op-anim op-d3"><div class="ws-ico">🔍</div><div class="op-name">數字要查證</div><div class="op-body">AI 會很有自信地講錯。價格、成分、法規、數據，<strong>上線前人工確認</strong>。</div></div>
+            <div class="op-card op-anim op-d3"><div class="ws-ico">✅</div><div class="op-name">發布前人把關</div><div class="op-body">最後按下發布的是人，並<strong>依平台規定標示 AI 生成內容</strong>。</div></div>
+        </div>
+        <div class="op-tagline op-anim op-d4">細節以 Blake 的規範和公司政策為準 ── 今天的示範，只用<strong>公開資訊和虛構品牌</strong>。</div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 安心用 AI：企業 AI 使用規範</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide ch_copy -->
+<div class="slide fc-slide" data-slide="ch_copy">
+    <div class="fc-stage">
+        <div class="fc-eyebrow op-anim op-d1">PART 02 · 實踐 ① · 15:20</div>
+        <h2 class="fc-title op-anim op-d2">用生成式 AI<br><span>寫行銷文案</span></h2>
+        <div class="fc-bar op-anim op-d3"></div>
+        <div class="ws-fc-sub op-anim op-d3">先聽懂受眾在聊什麼，再請 AI 寫</div>
+    </div>
+    <div class="meta fc-meta">
+        <span>品牌的 AI 內容力 · 實踐 ①</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide copy_formula -->
+<div class="slide op" data-slide="copy_formula">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-orange">實踐 ① · 文案公式</div>
+            <h2 class="op-title">好文案 prompt ＝<span class="o">五個零件</span></h2>
+        </div>
+        <div class="ws-formula">
+            <div class="ws-parts op-anim op-d2">
+                <div class="ws-part"><b>角色</b><small>你是誰的小編</small></div>
+                <div class="ws-part"><b>受眾</b><small>寫給誰看</small></div>
+                <div class="ws-part"><b>情境・梗</b><small>他們這週在聊什麼</small></div>
+                <div class="ws-part"><b>格式</b><small>平台、長度、寫幾版</small></div>
+                <div class="ws-part"><b>限制</b><small>不要什麼</small></div>
+            </div>
+            <div class="ws-compare">
+                <div class="op-card ws-bad op-anim op-d3">
+                    <div class="op-label">✕ 只給一句話</div>
+                    <div class="ws-code ws-code-light">幫我寫一篇冷泡茶的貼文</div>
+                    <div class="op-body">→ 拿到一篇誰都能發的<strong>廣告腔</strong></div>
+                </div>
+                <div class="op-card ws-good op-anim op-d4">
+                    <div class="op-label">✓ 五個零件都給</div>
+<pre class="ws-code">你是<mark>山嵐茶研所</mark>的社群小編。
+受眾：<mark>25–35 歲上班族</mark>
+他們這週在聊：<mark>「下午三點的第三杯手搖」</mark>
+請寫 3 版 <mark>Threads</mark> 貼文：
+・第一行就要讓人停下來
+・每版 5 行以內，像朋友聊天，不要廣告腔
+・自然帶到產品，結尾不要硬推銷
+・最後告訴我，你為什麼選這個切角</pre>
+                </div>
+            </div>
+        </div>
+        <div class="ws-tip op-anim op-d5">寫完別急著用 ──「第二版再好笑一點」「改成 PTT 口吻」「給我 5 個標題」，<strong>改兩三輪才是重點</strong>。</div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 實踐 ① 用生成式 AI 寫行銷文案</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide copy_live -->
+<div class="slide op ws-poll" data-slide="copy_live">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-orange">互動 · 現場出題</div>
+            <h2 class="op-title">你出題，AI 現場寫，<span class="o">全場舉手選一版</span></h2>
+        </div>
+        <div class="ws-steps op-anim op-d2">
+            <div class="ws-step"><em>1</em><div>喊出你的<b>商品</b></div></div>
+            <div class="ws-step"><em>2</em><div>喊出這週的<b>梗</b><small>或從 Threads 熱門話題挑一個</small></div></div>
+            <div class="ws-step"><em>3</em><div>Claude 現場寫 <b>3 版</b></div></div>
+            <div class="ws-step"><em>4</em><div>全場<b>舉手投票</b></div></div>
+        </div>
+        <div class="ws-opts ws-opts-3">
+            <div class="ws-opt op-anim op-d3"><b>A</b><div class="ws-emo">🥹</div><strong>走心版</strong><small>說中他的日常</small></div>
+            <div class="ws-opt op-anim op-d3"><b>B</b><div class="ws-emo">🤣</div><strong>搞笑版</strong><small>用梗讓人想轉發</small></div>
+            <div class="ws-opt op-anim op-d4"><b>C</b><div class="ws-emo">📌</div><strong>乾貨版</strong><small>讓人想收藏</small></div>
+        </div>
+        <div class="ws-hint op-anim op-d5">最高票的那一版，就是今天的第一個成品 ✋</div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 2026.12.12 · 實踐 ① 現場互動</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide ch_visual -->
+<div class="slide fc-slide" data-slide="ch_visual">
+    <div class="fc-stage">
+        <div class="fc-eyebrow op-anim op-d1">PART 03 · 實踐 ② · AI 視覺生成 · 15:40</div>
+        <h2 class="fc-title op-anim op-d2">社群圖<br><span>× 短影音企劃</span></h2>
+        <div class="fc-bar op-anim op-d3"></div>
+        <div class="ws-fc-sub op-anim op-d3">一句話出圖，三幕寫完一支 15 秒</div>
+    </div>
+    <div class="meta fc-meta">
+        <span>品牌的 AI 內容力 · 實踐 ②</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide image_formula -->
+<div class="slide op" data-slide="image_formula">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-gold">實踐 ② · 社群圖公式</div>
+            <h2 class="op-title">社群圖 prompt：<span class="gd">先講畫面，再講風格</span></h2>
+        </div>
+        <div class="ws-two">
+            <div class="op-card ws-rows op-anim op-d2">
+                <div class="ws-r"><b>主體</b><span>畫面裡最重要的東西</span></div>
+                <div class="ws-r"><b>場景</b><span>時間、地點、旁邊有什麼</span></div>
+                <div class="ws-r"><b>風格</b><span>攝影、插畫、3D、日系雜誌⋯⋯</span></div>
+                <div class="ws-r"><b>構圖</b><span>4:5 直式？哪裡留白放標題？</span></div>
+                <div class="ws-r"><b>不要</b><span>文字、logo、多餘的人</span></div>
+            </div>
+            <div class="ws-col">
+                <div class="op-card op-anim op-d3">
+                    <div class="op-label">範例 · 直接貼進生圖工具</div>
+<pre class="ws-code">主體：<mark>一瓶冷泡茶放在辦公桌上</mark>
+場景：<mark>下午三點，窗邊陽光，旁邊有筆電和便利貼</mark>
+風格：<mark>日系雜誌攝影，自然光，柔和色調</mark>
+構圖：<mark>4:5 直式，主體在下方三分之一，上方留白</mark>
+不要：畫面中不要出現文字和 logo</pre>
+                </div>
+                <div class="op-card ws-tips op-anim op-d4">
+                    <div class="op-label">三個小訣竅</div>
+                    <ul>
+                        <li><b>標題字交給 Canva 後製</b>，AI 生的中文字常會寫錯</li>
+                        <li><b>一次出 4 張</b>，挑一張再改</li>
+                        <li><b>風格句固定下來</b>，整個月的圖才像同一個品牌</li>
+                    </ul>
+                    <div class="op-chips"><span class="op-chip">ChatGPT</span><span class="op-chip">Gemini</span><span class="op-chip">Canva AI</span><span class="op-chip">Banana</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 實踐 ② 用 AI 視覺生成做社群圖</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide video_card -->
+<div class="slide op" data-slide="video_card">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-violet">實踐 ② · 短影音企劃</div>
+            <h2 class="op-title">15 秒短影音：<span class="v">三幕就夠</span></h2>
+        </div>
+        <div class="ws-board">
+            <div class="op-card ws-scene op-anim op-d2">
+                <div class="ws-sec">0–3 秒</div>
+                <b>第 1 幕 · 鉤子</b>
+                <p>讓人停下來的畫面，或一句話</p>
+                <div class="ws-frame"><span class="ws-rec">● REC 0:01</span><div class="ws-emo">🧋🧋🧋</div><div class="ws-cap">下午三點，你第幾杯了？</div></div>
+                <div class="ws-eg"><span>畫面</span>辦公桌上排著三杯手搖</div>
+            </div>
+            <div class="ws-arrow">→</div>
+            <div class="op-card ws-scene op-anim op-d3">
+                <div class="ws-sec">3–10 秒</div>
+                <b>第 2 幕 · 痛點轉折</b>
+                <p>他的煩惱，和你的產品出現</p>
+                <div class="ws-frame"><span class="ws-rec">● REC 0:06</span><div class="ws-emo">🫗🍃</div><div class="ws-cap">0 糖，30 分鐘泡好</div></div>
+                <div class="ws-eg"><span>畫面</span>丟一包茶進水瓶，搖十下</div>
+            </div>
+            <div class="ws-arrow">→</div>
+            <div class="op-card ws-scene op-anim op-d4">
+                <div class="ws-sec">10–15 秒</div>
+                <b>第 3 幕 · 收尾行動</b>
+                <p>只給一個動作</p>
+                <div class="ws-frame"><span class="ws-rec">● REC 0:13</span><div class="ws-emo">📱💬</div><div class="ws-cap">加 LINE 領三包試喝</div></div>
+                <div class="ws-eg"><span>畫面</span>瓶子入鏡，手比向 LINE 圖示</div>
+            </div>
+        </div>
+        <div class="op-card ws-fields op-anim op-d5">每一幕都寫：<b>畫面</b>｜<b>字卡</b>｜<b>旁白或音效</b> ── 寫完丟給 AI：「幫我把這三幕寫成分鏡表」</div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 實踐 ② 完成短影音企劃</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide video_group -->
+<div class="slide op ws-poll" data-slide="video_group">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-violet">互動 · 分組 5 分鐘</div>
+            <h2 class="op-title">跟旁邊的人一組，<span class="v">填一張企劃卡</span></h2>
+        </div>
+        <div class="ws-group">
+            <div class="op-card ws-task op-anim op-d2">
+                <div class="op-label">任務</div>
+                <ol>
+                    <li>挑一個商品：<b>剛剛投票選出的文案</b>，或你自己的產品</li>
+                    <li>用三幕寫一支 <b>15 秒</b>短影音：鉤子 → 痛點轉折 → 收尾行動</li>
+                    <li>每一幕寫下 <b>畫面＋字卡</b>，寫在紙上或手機都可以</li>
+                    <li>時間到，請 <b>兩組上台</b>分享 🎤</li>
+                </ol>
+            </div>
+            <div class="ws-timer-wrap op-anim op-d3">
+                <div class="ws-timer" data-sec="300" title="點一下暫停／繼續，雙擊重來">05:00</div>
+                <small>點一下暫停／繼續 · 雙擊重來</small>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 2026.12.12 · 實踐 ② 分組練習</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide ch_web -->
+<div class="slide fc-slide" data-slide="ch_web">
+    <div class="fc-stage">
+        <div class="fc-eyebrow op-anim op-d1">PART 04 · 實踐 ③ · 16:00</div>
+        <h2 class="fc-title op-anim op-d2">一頁式網站<br><span>× Vibe Coding</span></h2>
+        <div class="fc-bar op-anim op-d3"></div>
+        <div class="ws-fc-sub op-anim op-d3">用說的，把網站做出來</div>
+    </div>
+    <div class="meta fc-meta">
+        <span>品牌的 AI 內容力 · 實踐 ③</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide vibe -->
+<div class="slide op" data-slide="vibe">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-cyan">實踐 ③ · VIBE CODING</div>
+            <h2 class="op-title">Vibe Coding：<span class="c">用說的，把網站做出來</span></h2>
+        </div>
+        <div class="ws-vs">
+            <div class="op-card op-anim op-d2">
+                <div class="op-label">以前</div>
+                <div class="ws-flow"><span>寫 brief</span><i>→</i><span>設計稿</span><i>→</i><span>工程排期</span><i>→</i><span>上線</span></div>
+                <div class="ws-big">常常 2–4 週</div>
+            </div>
+            <div class="op-card ws-now op-anim op-d3">
+                <div class="op-label">現在</div>
+                <div class="ws-flow"><span>把需求講清楚</span><i>→</i><span>Claude 生成</span><i>→</i><span>一句話修改</span><i>→</i><span>分享連結</span></div>
+                <div class="ws-big c">20 分鐘</div>
+            </div>
+        </div>
+        <div class="ws-fit op-anim op-d4">
+            <div class="op-card"><div class="op-label">✓ 適合自己做</div>活動頁、新品預購、講座報名、品牌介紹、提案用的 demo</div>
+            <div class="op-card"><div class="op-label">✕ 先交給工程師</div>會員登入、金流、要串資料庫或後台的網站</div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 實踐 ③ 一頁式網站 × Vibe Coding</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide web_prompt -->
+<div class="slide op" data-slide="web_prompt">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-cyan">實踐 ③ · 網站 prompt</div>
+            <h2 class="op-title">一頁式網站 prompt：<span class="c">六個段落講清楚</span></h2>
+        </div>
+        <div class="ws-two ws-two-r">
+            <div class="op-card op-anim op-d2">
+                <div class="op-label">今天示範用的 prompt · 虛構品牌「山嵐茶研所」</div>
+<pre class="ws-code">幫我做一個一頁式品牌網站（單一 HTML 檔，手機優先，繁體中文）。
+品牌：<mark>山嵐茶研所</mark>，<mark>台灣高山冷泡茶，一包泡一瓶</mark>
+受眾：<mark>25–35 歲上班族</mark>，他們的煩惱是<mark>下午想喝飲料又怕糖</mark>
+段落：① 主視覺＋一句話標語 ② 痛點 ③ 三個賣點 ④ 三步驟喝法 ⑤ 常見問題 ⑥ 加 LINE 領試喝包
+風格：<mark>清爽、留白多、山霧綠＋米白</mark>，字要大、手機好讀
+限制：不用外部圖片，用 CSS 做出茶湯與山的意象</pre>
+            </div>
+            <div class="ws-col">
+                <div class="op-card ws-six op-anim op-d3">
+                    <div class="op-label">一頁式網站的六個段落</div>
+                    <ol><li>主視覺＋一句話標語</li><li>痛點：他現在的煩惱</li><li>三個賣點</li><li>怎麼用（三步驟）</li><li>常見問題</li><li>一個行動按鈕</li></ol>
+                </div>
+                <div class="op-card op-anim op-d4">
+                    <div class="op-label">接著，用一句話改</div>
+                    <div class="ws-bubbles"><span>標語再口語一點</span><span>按鈕改成橘色、放大</span><span>加一段客人評價</span><span>做一個英文版</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 實踐 ③ 一頁式網站 prompt</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide claude_steps -->
+<div class="slide op" data-slide="claude_steps">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-cyan">實踐 ③ · 在 Claude 裡做</div>
+            <h2 class="op-title">在 Claude 裡，<span class="c">五步驟上線</span></h2>
+        </div>
+        <div class="ws-steps-shot">
+            <ol class="ws-five op-anim op-d2">
+                <li><em>1</em><div><b>打開 claude.ai</b><small>開一個新對話</small></div></li>
+                <li><em>2</em><div><b>貼上 prompt</b><small>六個段落講清楚</small></div></li>
+                <li><em>3</em><div><b>右邊直接看到網頁</b><small>Claude 會開一個預覽視窗（Artifact）</small></div></li>
+                <li><em>4</em><div><b>用一句話修改</b><small>改到滿意為止</small></div></li>
+                <li><em>5</em><div><b>按 Publish，拿公開連結</b><small>貼到 LINE、IG，或轉成 QR code</small></div></li>
+            </ol>
+            <div class="ws-shot op-anim op-d3">
+                <div class="ws-browser"><div class="ws-bar"><i></i><i></i><i></i><span>山嵐茶研所｜一包冷泡，一整個下午</span></div><img src="img/demo-desktop.png" alt="範例網站桌機版"></div>
+                <div class="ws-phone"><img src="img/demo-mobile.png" alt="範例網站手機版"></div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 實踐 ③ 用 Claude 做一頁式網站</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide web_live -->
+<div class="slide op ws-poll" data-slide="web_live">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-cyan">互動 · 現場蓋一個網站</div>
+            <h2 class="op-title">請一位同學上台，<span class="c">10 分鐘蓋出你的品牌網站</span></h2>
+        </div>
+        <div class="ws-steps op-anim op-d2">
+            <div class="ws-step"><em>1</em><div>說出<b>品牌名</b>和<b>一句話賣點</b></div></div>
+            <div class="ws-step"><em>2</em><div>Claude 現場生成<b>第一版</b></div></div>
+            <div class="ws-step"><em>3</em><div>全場幫忙下<b>修改指令</b><small>「顏色換掉」「標語更好笑」</small></div></div>
+            <div class="ws-step"><em>4</em><div>Publish → <b>全場掃 QR</b>，用手機打開</div></div>
+        </div>
+        <div class="ws-live">
+            <div class="op-card ws-live-card op-anim op-d3"><div class="ws-emo">🎤</div><b>上台的同學</b><span>網站做好，直接帶走</span></div>
+            <div class="op-card ws-live-card op-anim op-d4"><div class="ws-emo">📱</div><b>台下的大家</b><span>手機準備好，等一下一起掃</span></div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 2026.12.12 · 實踐 ③ 現場互動</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide web_demo -->
+<div class="slide op" data-slide="web_demo">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-cyan">範例成品 · 用前面那段 prompt 做的</div>
+            <h2 class="op-title">山嵐茶研所：<span class="c">一段 prompt 做出來的網站</span></h2>
+        </div>
+        <div class="ws-demo">
+            <div class="ws-browser op-anim op-d2"><div class="ws-bar"><i></i><i></i><i></i><span>山嵐茶研所｜一包冷泡，一整個下午</span></div><img src="img/demo-desktop.png" alt="範例網站桌機版"></div>
+            <div class="ws-phone op-anim op-d3"><img src="img/demo-mobile.png" alt="範例網站手機版"></div>
+            <div class="op-card ws-qr op-anim op-d4"><img src="img/qr-demo.png" alt="範例網站 QR code"><b>手機掃一下</b><small>打開看看真的網站</small></div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 實踐 ③ 範例：虛構品牌「山嵐茶研所」</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide recap -->
+<div class="slide op" data-slide="recap">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">今天帶回家</div>
+            <h2 class="op-title">三組 prompt，<span class="g">明天上班就能用</span></h2>
+        </div>
+        <div class="ws-recap">
+            <div class="op-card ws-c1 op-anim op-d2"><em>①</em><div class="op-name">文案：五個零件</div><div class="op-body">給齊零件，<strong>改兩三輪</strong>再發。</div><div class="ws-code">你是【品牌】的社群小編
+受眾：【寫給誰】
+他們這週在聊：【梗】
+請寫 3 版【平台】貼文
+不要：廣告腔、硬推銷</div></div>
+            <div class="op-card ws-c2 op-anim op-d2"><em>②</em><div class="op-name">社群圖＋短影音</div><div class="op-body"><strong>先講畫面，再講風格</strong>；片子寫三幕。</div><div class="ws-code">主體｜場景｜風格｜構圖｜不要
+
+0–3 秒　鉤子
+3–10 秒　痛點轉折
+10–15 秒　收尾行動</div></div>
+            <div class="op-card ws-c3 op-anim op-d3"><em>③</em><div class="op-name">一頁式網站</div><div class="op-body"><strong>六個段落講清楚</strong>，Publish 就能分享。</div><div class="ws-code">① 主視覺＋標語
+② 痛點
+③ 三個賣點
+④ 三步驟用法
+⑤ 常見問題
+⑥ 行動按鈕</div></div>
+            <div class="op-card ws-qr op-anim op-d4"><img src="img/qr-prompts.png" alt="今天的 prompt 合集 QR code"><b>掃描帶走全部 prompt</b><small>打開就能一鍵複製</small></div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力｜社群、短影音與一頁式網站速成 · 2026.12.12</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide thanks -->
+<div class="slide op ws-thanks" data-slide="thanks">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage ws-thanks-stage">
+        <div class="tag tag-cyan op-anim op-d1">Q&amp;A · 大合照 📸</div>
+        <h2 class="ws-thanks-title op-anim op-d2">謝謝大家！<br><span>來張大合照</span></h2>
+        <div class="ws-thanks-course op-anim op-d3">品牌的 AI 內容力｜社群、短影音與一頁式網站速成</div>
+        <div class="ws-thanks-meta op-anim op-d3">2026.12.12（六）· 講者 Ian Wu · Accucrazy / The Pocket Company · 安心用 AI 講師 Blake · metabiz</div>
+        <div class="ws-thanks-ig op-anim op-d4"><img src="img/ig-qr.png" alt="Instagram @accucrazy.eth QR code"><div><b>@accucrazy.eth</b><small>追蹤 Ian 的 Instagram</small></div></div>
+    </div>
+    <div class="meta op-meta">
+        <span>品牌的 AI 內容力 · 2026.12.12 · Thank you</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
