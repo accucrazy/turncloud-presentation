@@ -76,6 +76,13 @@ def main() -> None:
             b = re.sub(r"""(["'(])img/""", r"\1../img/", b)       # shared assets live at repo root
             if key == 5:
                 b = b.replace("PART 01 · BEFORE AI AGENTS", "PART 01 · 開場：品牌行銷的 AI 趨勢與痛點")
+            if key == 3:   # logo wall: v2 adds NVIDIA, MSI and 特力屋 (same file as meet-taipei/ and funs/)
+                old = "../img/clients_logos.jpg"
+                assert old in b, "company slide logo wall moved"
+                b = b.replace(old, "img/clients-logos-v2.jpg")
+            if key == 4:   # Jeff Fisher met us at the RTX Spark launch, not DGX Spark
+                assert b.count("DGX Spark") == 2, "nvidia_wall wording changed"
+                b = b.replace("DGX Spark", "RTX Spark")
             b = re.sub(r'<span class="pg">\d+ / \d+</span>', '<span class="pg">{{PG}}</span>', b)
         else:
             b = news[key]
