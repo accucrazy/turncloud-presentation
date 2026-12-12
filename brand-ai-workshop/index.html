@@ -4244,6 +4244,24 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
 .ws-take-card small { font-size: 2.2cqh; }
 .ws-take .op-label { font-size: 1.8cqh; }
 .ws-bring { margin-top: 0; font-size: 2.5cqh; }
+
+/* ─── 好肖嗎 latest results (replaces the first-week slide) ─── */
+.ws-yt { --pc: #ff0033; } .ws-ig { --pc: #d62976; } .ws-th { --pc: #1f2937; }
+.ws-pf { border-top: 0.55cqh solid var(--pc); }
+.ws-pf .op-label { color: var(--pc) !important; }
+.ws-pf .rs-num { font-size: 4.8cqh; }
+.ws-stk-head { display: flex; justify-content: space-between; align-items: center; }
+.ws-stk-legend { display: flex; gap: 1.8cqh; font-size: 1.55cqh; font-weight: 700; color: var(--dim); }
+.ws-stk-legend span::before { content: ''; display: inline-block; width: 1.3cqh; height: 1.3cqh; border-radius: 3px; background: var(--pc); margin-right: 0.6cqh; vertical-align: -0.15cqh; }
+.ws-stk { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3.4cqh; margin-top: 1.2cqh; padding: 0 1.4cqh; }
+.ws-stk-col { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-height: 0; }
+.ws-stk-col b { font-family: 'JetBrains Mono', monospace; font-size: 2.3cqh; font-weight: 800; color: var(--text); margin-bottom: 0.6cqh; }
+.ws-stk-now b { color: #047857; font-size: 2.7cqh; }
+.ws-stk-bar { width: 64%; height: calc(var(--t) * 0.72%); min-height: 6px; display: flex; flex-direction: column-reverse; border-radius: 8px 8px 3px 3px; overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.08); }
+.ws-stk-bar i { display: block; flex: 0 0 calc(var(--p) * 1%); background: var(--pc); }
+.ws-stk-bar i.ws-old { background: repeating-linear-gradient(135deg, var(--pc) 0 7px, color-mix(in srgb, var(--pc) 45%, #fff) 7px 14px); }
+.ws-stk-col span { margin-top: 0.9cqh; font-family: 'JetBrains Mono', monospace; font-size: 1.75cqh; font-weight: 800; color: var(--text-soft); text-align: center; line-height: 1.3; }
+.ws-stk-col span small { display: block; font-family: 'Noto Sans TC', sans-serif; font-size: 1.35cqh; font-weight: 500; color: var(--dim-2); }
 </style>
 </head>
 <body>
@@ -5030,46 +5048,43 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
 </div>
 
 
-<div class="slide op" data-slide="haoxiao_results">
+<div class="slide op" data-slide="haoxiao_now">
     <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
     <div class="op-stage">
         <div class="op-head op-anim op-d1">
-            <div class="tag tag-green">成績 · 好肖嗎 · YOUTUBE STUDIO · 2026/10/11–10/19</div>
-            <h2 class="op-title">一台地端電腦,<span class="g">一週 2.3 萬次觀看</span></h2>
+            <div class="tag tag-green">成績 · 好肖嗎 @accubabies · 2026/10/12 開播 → 12/12</div>
+            <h2 class="op-title">一台地端電腦,<span class="g">兩個月超過 34 萬次觀看</span></h2>
         </div>
-
         <div class="rs-wrap">
             <div class="rs-left">
                 <div class="rs-kpis op-anim op-d2">
-                    <div class="op-card rs-kpi"><div class="op-label">觀看次數</div><div class="rs-num">22,641</div><div class="op-body">9 天累積</div></div>
-                    <div class="op-card rs-kpi"><div class="op-label">觀看時間</div><div class="rs-num">82.4<small>hr</small></div><div class="op-body">短影音 30 秒一支</div></div>
-                    <div class="op-card rs-kpi"><div class="op-label">訂閱</div><div class="rs-num">+21</div><div class="op-body">從零開始</div></div>
+                    <div class="op-card rs-kpi ws-pf ws-yt"><div class="op-label">YouTube · 12/12</div><div class="rs-num">158,190</div><div class="op-body">521 支 · 112 訂閱</div></div>
+                    <div class="op-card rs-kpi ws-pf ws-ig"><div class="op-label">Instagram · 12/03</div><div class="rs-num">127,792</div><div class="op-body">188 支 · 339 粉絲</div></div>
+                    <div class="op-card rs-kpi ws-pf ws-th"><div class="op-label">Threads · 12/03</div><div class="rs-num">54,322</div><div class="op-body">428 篇</div></div>
                 </div>
                 <div class="op-card rs-chart op-anim op-d3">
-                    <div class="op-label">每日觀看 · 下排是當天上架支數</div>
-                    <div class="rs-bars">
-                        <div class="rs-bar"><i style="--h:1"></i><span>10/11</span><em>—</em></div>
-                        <div class="rs-bar"><i style="--h:10"></i><span>12</span><em>9+</em></div>
-                        <div class="rs-bar"><i style="--h:48"></i><span>13</span><em>4</em></div>
-                        <div class="rs-bar"><i style="--h:28"></i><span>14</span><em>2</em></div>
-                        <div class="rs-bar"><i style="--h:72"></i><span>15</span><em>4</em></div>
-                        <div class="rs-bar"><i style="--h:68"></i><span>16</span><em>3</em></div>
-                        <div class="rs-bar"><i style="--h:52"></i><span>17</span><em>6</em></div>
-                        <div class="rs-bar rs-hot"><i style="--h:64"></i><span>18</span><em>9+</em><b>3,865</b></div>
-                        <div class="rs-bar rs-part"><i style="--h:2"></i><span>19</span><em>7</em></div>
+                    <div class="ws-stk-head">
+                        <div class="op-label">三個平台累積觀看</div>
+                        <div class="ws-stk-legend"><span class="ws-yt">YouTube</span><span class="ws-ig">Instagram</span><span class="ws-th">Threads</span></div>
+                    </div>
+                    <div class="ws-stk">
+                        <div class="ws-stk-col"><b>2.3 萬</b><div class="ws-stk-bar" style="--t:6.65"><i class="ws-yt" style="--p:100"></i></div><span>10/19<small>第一週 · 只算 YouTube</small></span></div>
+                        <div class="ws-stk-col"><b>19.8 萬</b><div class="ws-stk-bar" style="--t:58.3"><i class="ws-yt" style="--p:43.5"></i><i class="ws-ig" style="--p:32.06"></i><i class="ws-th" style="--p:24.44"></i></div><span>11/18<small>第 38 天</small></span></div>
+                        <div class="ws-stk-col"><b>30.0 萬</b><div class="ws-stk-bar" style="--t:88.1"><i class="ws-yt" style="--p:39.27"></i><i class="ws-ig" style="--p:42.62"></i><i class="ws-th" style="--p:18.11"></i></div><span>12/03<small>第 53 天</small></span></div>
+                        <div class="ws-stk-col ws-stk-now"><b>34.0 萬+</b><div class="ws-stk-bar" style="--t:100"><i class="ws-yt" style="--p:46.49"></i><i class="ws-ig ws-old" style="--p:37.55"></i><i class="ws-th ws-old" style="--p:15.96"></i></div><span>12/12 今天<small>斜線＝沿用 12/03 數字</small></span></div>
                     </div>
                 </div>
             </div>
 
             <div class="rs-side">
-                <div class="op-card op-anim op-d3"><div class="op-label">產量</div><div class="op-name">8 天 44+ 支短影音</div><div class="op-body">每天 2 到 9 支,全部由<strong>同一台地端電腦</strong>生成、剪輯、上字幕;人只做選題和點上架。</div></div>
+                <div class="op-card op-anim op-d3"><div class="op-label">產量</div><div class="op-name">兩個月,1,100+ 支／篇內容</div><div class="op-body">YouTube 521 支、IG 188 支、Threads 428 篇,全部由<strong>同一台地端電腦</strong>生成、剪輯、上字幕;人只做選題和點上架。</div></div>
                 <div class="op-card op-anim op-d4"><div class="op-label">成本</div><div class="op-name">算力一次買斷,邊際成本是電費</div><div class="op-body">沒有雲端生成的單片費、沒有審查退件 ── <strong>多出一支片,成本幾乎是零</strong>。</div></div>
-                <div class="op-card op-anim op-d5"><div class="op-label">飛輪</div><div class="op-name">第 5 天開始,曲線就不靠運氣</div><div class="op-body">10/15 起每天穩定 3–4 千次 ── 題目從 Pandora 來,成效寫回下一圈,<strong>越做越知道什麼會中</strong>。</div></div>
+                <div class="op-card op-anim op-d5"><div class="op-label">飛輪</div><div class="op-name">越跑越快</div><div class="op-body">YouTube 第一週一天約 2,500 次 → 最近 9 天一天約 <strong>4,500 次</strong>。題目從 Pandora 來,成效寫回下一圈,越做越知道什麼會中。</div></div>
             </div>
         </div>
     </div>
     <div class="meta op-meta">
-        <span>Results — one on-prem box · 9 days · 22,641 views · 82.4 watch-hours · youtube.com/@好肖嗎</span>
+        <span>Results — YouTube 158,190(2026-12-12 頻道頁)· Instagram 127,792 / Threads 54,322(2026-12-03 抓取)· youtube.com/@好肖嗎</span>
         <span class="pg">30 / 42</span>
     </div>
 </div>

@@ -32,7 +32,7 @@ ORDER = [
     ("orig", 18), ("orig", 20), ("orig", 21), ("orig", 22),   # Moana, CL, Threads trends, 嘟嘟嘟 example
     ("new", "copy_formula"), ("new", "copy_live"),
     ("new", "ch_visual"),
-    ("orig", 26), ("orig", 27), ("orig", 23), ("orig", 24), ("orig", 25),  # Banana, Motion Lab, 好肖嗎 x3
+    ("orig", 26), ("orig", 27), ("orig", 23), ("new", "haoxiao_now"), ("orig", 25),  # Banana, Motion Lab, 好肖嗎 x3 (results page refreshed 12/12)
     ("new", "image_formula"), ("new", "video_card"), ("new", "video_group"),
     ("new", "ch_web"),
     ("new", "vibe"), ("new", "web_prompt"), ("new", "claude_steps"), ("new", "web_live"), ("new", "web_demo"),

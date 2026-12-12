@@ -262,3 +262,21 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
 .ws-take-card small { font-size: 2.2cqh; }
 .ws-take .op-label { font-size: 1.8cqh; }
 .ws-bring { margin-top: 0; font-size: 2.5cqh; }
+
+/* ─── 好肖嗎 latest results (replaces the first-week slide) ─── */
+.ws-yt { --pc: #ff0033; } .ws-ig { --pc: #d62976; } .ws-th { --pc: #1f2937; }
+.ws-pf { border-top: 0.55cqh solid var(--pc); }
+.ws-pf .op-label { color: var(--pc) !important; }
+.ws-pf .rs-num { font-size: 4.8cqh; }
+.ws-stk-head { display: flex; justify-content: space-between; align-items: center; }
+.ws-stk-legend { display: flex; gap: 1.8cqh; font-size: 1.55cqh; font-weight: 700; color: var(--dim); }
+.ws-stk-legend span::before { content: ''; display: inline-block; width: 1.3cqh; height: 1.3cqh; border-radius: 3px; background: var(--pc); margin-right: 0.6cqh; vertical-align: -0.15cqh; }
+.ws-stk { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3.4cqh; margin-top: 1.2cqh; padding: 0 1.4cqh; }
+.ws-stk-col { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-height: 0; }
+.ws-stk-col b { font-family: 'JetBrains Mono', monospace; font-size: 2.3cqh; font-weight: 800; color: var(--text); margin-bottom: 0.6cqh; }
+.ws-stk-now b { color: #047857; font-size: 2.7cqh; }
+.ws-stk-bar { width: 64%; height: calc(var(--t) * 0.72%); min-height: 6px; display: flex; flex-direction: column-reverse; border-radius: 8px 8px 3px 3px; overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.08); }
+.ws-stk-bar i { display: block; flex: 0 0 calc(var(--p) * 1%); background: var(--pc); }
+.ws-stk-bar i.ws-old { background: repeating-linear-gradient(135deg, var(--pc) 0 7px, color-mix(in srgb, var(--pc) 45%, #fff) 7px 14px); }
+.ws-stk-col span { margin-top: 0.9cqh; font-family: 'JetBrains Mono', monospace; font-size: 1.75cqh; font-weight: 800; color: var(--text-soft); text-align: center; line-height: 1.3; }
+.ws-stk-col span small { display: block; font-family: 'Noto Sans TC', sans-serif; font-size: 1.35cqh; font-weight: 500; color: var(--dim-2); }
