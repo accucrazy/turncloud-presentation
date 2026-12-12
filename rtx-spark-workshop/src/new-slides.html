@@ -1,0 +1,477 @@
+<!-- New slides for NVIDIA RTX Spark Workshop · 通路夥伴場 (60 min, speaker demo only).
+     One block per slide, keyed by "@slide <key>". img/ = rtx-spark-workshop/img, ../img/ = repo root.
+     No RTX Spark specs or speed numbers on slides: specs come from NVIDIA, demos are run live. -->
+
+<!-- @slide cover -->
+<div class="slide cover active" data-slide="cover">
+    <div class="cover-bg"></div>
+    <div class="cover-split">
+        <div class="cover-text ws-cv">
+            <div class="ws-cv-host">
+                <div class="ws-cv-host-label">主辦單位<small>HOSTED BY</small></div>
+                <div class="ws-cv-host-name rx-host-logo"><img src="img/nvidia-logo.png" alt="NVIDIA"></div>
+                <div class="ws-cv-host-series">通路夥伴場<small>CHANNEL PARTNERS</small></div>
+            </div>
+            <div class="ws-cv-main">
+                <div class="ws-cv-when"><span>RTX SPARK WORKSHOP</span><i>60 MIN</i><span>現場實機示範</span></div>
+                <h1><span class="ws-cv-t1">AI PC 到底能幹嘛？</span><span class="ws-cv-t2">三分鐘，用 RTX Spark 做給客人看</span></h1>
+                <div class="ws-cv-make">
+                    <div class="ws-cv-make-label">一小時，帶走三樣東西</div>
+                    <div class="ws-cv-chips">
+                        <span class="ws-cv-chip ws-c1"><i>1</i>客人在想什麼</span>
+                        <span class="ws-cv-chip ws-c2"><i>2</i>三分鐘示範腳本</span>
+                        <span class="ws-cv-chip ws-c3"><i>3</i>五句話術卡</span>
+                    </div>
+                </div>
+            </div>
+            <div class="ws-cv-credits">
+                <div class="ws-cv-person"><span>講者</span><b>Ian Wu</b><small>Founder &amp; CEO, Accucrazy<br>The Pocket Company</small></div>
+                <div class="ws-cv-logos">
+                    <img src="../img/accucrazy-logo.webp" alt="Accucrazy" class="ws-cv-logo-accu">
+                    <img src="img/turncloud-mark.png" alt="TurnCloud" class="ws-cv-logo-tc">
+                </div>
+            </div>
+        </div>
+        <div class="cover-image-wrap">
+            <div class="cover-image-glow rx-glow"></div>
+            <img src="img/cover-eye.jpg" alt="" class="cover-image-square">
+            <div class="ws-cv-badge"><b></b>LIVE DEMO · 現場實機示範</div>
+        </div>
+    </div>
+</div>
+
+<!-- @slide agenda -->
+<div class="slide op" data-slide="agenda">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">今日流程 · 60 MIN</div>
+            <h2 class="op-title">一小時，學會<span class="g">三分鐘的示範</span></h2>
+        </div>
+        <div class="ws-agenda">
+            <div class="op-card ws-timeline op-anim op-d2">
+                <div class="ws-row"><span>00′</span><div><b>開場：我也是 RTX Spark 的客人</b></div></div>
+                <div class="ws-row ws-c1"><span>05′</span><div><b>PART 01 客人在想什麼</b><small>網路上大家怎麼聊 AI PC</small></div></div>
+                <div class="ws-row ws-c2"><span>12′</span><div><b>PART 02 一句話講清楚地端 AI</b><small>雲端說 NO 的真實案例</small></div></div>
+                <div class="ws-row ws-c3"><span>22′</span><div><b>PART 03 三個三分鐘示範</b><small>現場實機</small></div></div>
+                <div class="ws-row"><span>42′</span><div><b>現場演練：你出題，我示範</b></div></div>
+                <div class="ws-row"><span>50′</span><div><b>五句話術：客人這樣問，你這樣回</b></div></div>
+                <div class="ws-row"><span>55′</span><div><b>Q&amp;A · 合照</b></div></div>
+            </div>
+            <div class="ws-take op-anim op-d3">
+                <div class="op-label">今天結束時，你手上會有</div>
+                <div class="op-card ws-take-card ws-c1"><em>①</em><div><b>客人的疑問，背後在想什麼</b><small>來自台灣社群的真實討論</small></div></div>
+                <div class="op-card ws-take-card ws-c2"><em>②</em><div><b>三支三分鐘示範腳本</b><small>小店老闆、網拍小編、上班族各一支</small></div></div>
+                <div class="op-card ws-take-card ws-c3"><em>③</em><div><b>一張五句話術卡</b><small>掃 QR 存進手機，站櫃就能用</small></div></div>
+                <div class="ws-bring">💡 今天不比規格，只練「做給客人看」</div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 通路夥伴場</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide spark_me -->
+<div class="slide op" data-slide="spark_me">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">開場 · 我也是客人</div>
+            <h2 class="op-title">RTX Spark 一開賣，<span class="g">我自己就買了一台</span></h2>
+        </div>
+        <div class="rx-me">
+            <figure class="rx-me-photo op-anim op-d2"><img src="img/ian-jeff-fisher.jpg" alt="RTX Spark 發表現場，Jeff Fisher 來打招呼"><figcaption>RTX Spark 發表現場 · Jeff Fisher 親自來打招呼</figcaption></figure>
+            <div class="rx-me-cards">
+                <div class="op-card op-anim op-d2"><div class="ws-ico">🙅</div><div><div class="op-name">所以今天不講規格</div><div class="op-body">規格，NVIDIA 和品牌夥伴講得比我清楚。我只講一件事：<strong>買回家之後，到底拿它做什麼</strong>。</div></div></div>
+                <div class="op-card op-anim op-d3"><div class="ws-ico">🎬</div><div><div class="op-name">我的工作，就是用 AI 做內容</div><div class="op-body">貼文、圖、短影音、網站，每天都在做。我們自己經營的頻道「好肖嗎」，<strong>兩個月超過 34 萬次觀看</strong>，後面給你看。</div></div></div>
+                <div class="op-card op-anim op-d4"><div class="ws-ico">❓</div><div><div class="op-name">你們最常被問的那一句</div><div class="op-body">「AI PC 到底能幹嘛？」── 今天給你一個<strong>三分鐘的回答方式</strong>：不用講，做給他看。</div></div></div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 開場</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide warmup -->
+<div class="slide op ws-poll" data-slide="warmup">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-orange">互動 · 先舉個手 ✋</div>
+            <h2 class="op-title">客人走進來，<span class="o">最常問你哪一句？</span></h2>
+        </div>
+        <div class="ws-opts">
+            <div class="ws-opt op-anim op-d2"><b>A</b><div class="ws-emo">💻</div><strong>「這台跟一般筆電差在哪？」</strong><small>比規格的客人</small></div>
+            <div class="ws-opt op-anim op-d2"><b>B</b><div class="ws-emo">🤔</div><strong>「AI PC 到底能幹嘛？」</strong><small>還沒想像的客人</small></div>
+            <div class="ws-opt op-anim op-d3"><b>C</b><div class="ws-emo">☁️</div><strong>「我用 ChatGPT 就好了吧？」</strong><small>已經在用雲端的客人</small></div>
+            <div class="ws-opt op-anim op-d3"><b>D</b><div class="ws-emo">💸</div><strong>「這麼貴，值得嗎？」</strong><small>在算錢的客人</small></div>
+        </div>
+        <div class="ws-hint op-anim op-d4">喊到你最常遇到的那一個，把手舉高 ✋ ── 今天四個都會回答</div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 互動暖身</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide ch_voice -->
+<div class="slide fc-slide" data-slide="ch_voice">
+    <div class="fc-stage">
+        <div class="fc-eyebrow op-anim op-d1">PART 01 · 05′</div>
+        <h2 class="fc-title op-anim op-d2">客人<br><span>在想什麼</span></h2>
+        <div class="fc-bar op-anim op-d3"></div>
+        <div class="ws-fc-sub op-anim op-d3">先聽懂他為什麼懷疑，再決定要做什麼給他看</div>
+    </div>
+    <div class="meta fc-meta">
+        <span>NVIDIA RTX Spark Workshop · PART 01</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide voices -->
+<div class="slide op" data-slide="voices">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-violet">社群聆聽 · 台灣網友怎麼聊 AI PC</div>
+            <h2 class="op-title">客人的懷疑，<span class="v">都有原因</span></h2>
+        </div>
+        <div class="ws-pain rx-voices">
+            <div class="op-card ws-pain-col ws-c1 op-anim op-d2">
+                <div class="ws-ico">🥱</div>
+                <div class="ws-q">「三年過去，<br>AI PC 到底能幹嘛？」</div>
+                <div class="ws-ba"><span>他的心情</span>聽了三年 AI PC，還沒看過自己用得上的例子</div>
+                <div class="ws-ba ws-after"><span>你的做法</span>不解釋，現場做一個他用得上的東西</div>
+                <div class="ws-go">→ 三分鐘示範</div>
+            </div>
+            <div class="op-card ws-pain-col ws-c2 op-anim op-d3">
+                <div class="ws-ico">🤨</div>
+                <div class="ws-q">「智商稅吧？」<br>「業配吧？」</div>
+                <div class="ws-ba"><span>他的心情</span>廣告看太多，先假設你在推銷</div>
+                <div class="ws-ba ws-after"><span>你的做法</span>請他自己出題，用他的東西做</div>
+                <div class="ws-go">→ 現場演練</div>
+            </div>
+            <div class="op-card ws-pain-col ws-c3 op-anim op-d4">
+                <div class="ws-ico">🔍</div>
+                <div class="ws-q">驗貨，<br>像在買中古車</div>
+                <div class="ws-ba"><span>他的心情</span>會查、會比、會追問細節，講錯一個數字就不信你</div>
+                <div class="ws-ba ws-after"><span>你的做法</span>沒把握的數字不講，規格請他看官方資料；你示範用途</div>
+                <div class="ws-go">→ 五句話術</div>
+            </div>
+        </div>
+        <div class="op-card rx-data op-anim op-d5">
+            <div class="rx-data-num">22 <i>→</i> 218</div>
+            <div class="rx-data-txt">一年內，台灣每個月討論「地端 AI」的貼文，<b>從 22 篇增加到 218 篇</b>；其中三成在問或分享「做法」。<strong>客人要的是做法，不是規格。</strong></div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>來源：Pandora 社群聆聽 · 台灣 · 2025-11 → 2026-10 · 引號內為網友常見說法的整理</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide ch_local -->
+<div class="slide fc-slide" data-slide="ch_local">
+    <div class="fc-stage">
+        <div class="fc-eyebrow op-anim op-d1">PART 02 · 12′</div>
+        <h2 class="fc-title op-anim op-d2">一句話講清楚<br><span>地端 AI</span></h2>
+        <div class="fc-bar op-anim op-d3"></div>
+        <div class="ws-fc-sub op-anim op-d3">先看一個真實案例：雲端說 NO 的時候</div>
+    </div>
+    <div class="meta fc-meta">
+        <span>NVIDIA RTX Spark Workshop · PART 02</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide local_three -->
+<div class="slide op" data-slide="local_three">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">給客人的一句話</div>
+            <h2 class="op-title">「AI 住在你的電腦裡。」<span class="g">接著只講三件事</span></h2>
+        </div>
+        <div class="rx-three">
+            <div class="op-card ws-c1 op-anim op-d2"><div class="ws-ico">🔒</div><div class="op-name">資料不出門</div><div class="op-body">商品照、客戶名單、報價單，<strong>在這台電腦裡處理</strong>，不用上傳到別人的伺服器。</div><div class="rx-say">適合：怕外流的老闆、做業務的</div></div>
+            <div class="op-card ws-c2 op-anim op-d3"><div class="ws-ico">💰</div><div class="op-name">跑越多，越划算</div><div class="op-body">電腦一次買斷，本機跑 AI <strong>不用按次付費</strong>。每天要出大量內容的人，最有感。</div><div class="rx-say">適合：每天發文、做圖的小編</div></div>
+            <div class="op-card ws-c3 op-anim op-d4"><div class="ws-ico">✋</div><div class="op-name">不會被說 NO</div><div class="op-body">內衣、保健、醫美這類正當商品，<strong>不會被雲端審查擋下</strong>。上一頁就是真實案例。</div><div class="rx-say">適合：做電商、做品牌的</div></div>
+        </div>
+        <div class="op-tagline op-anim op-d5">誠實講：雲端也很好用。<strong>雲端做成品，本機做保密和量產</strong> ── 兩個都用，才是正解。</div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 地端 AI 的三個好處</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide ch_demo -->
+<div class="slide fc-slide" data-slide="ch_demo">
+    <div class="fc-stage">
+        <div class="fc-eyebrow op-anim op-d1">PART 03 · 22′ · 現場實機</div>
+        <h2 class="fc-title op-anim op-d2">三分鐘<br><span>做給他看</span></h2>
+        <div class="fc-bar op-anim op-d3"></div>
+        <div class="ws-fc-sub op-anim op-d3">一個公式，三種客人</div>
+    </div>
+    <div class="meta fc-meta">
+        <span>NVIDIA RTX Spark Workshop · PART 03</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide demo_formula -->
+<div class="slide op" data-slide="demo_formula">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">三分鐘示範公式</div>
+            <h2 class="op-title">問、做、帶走 ── <span class="g">規格表做不到的事</span></h2>
+        </div>
+        <div class="rx-steps">
+            <div class="op-card rx-step ws-c1 op-anim op-d2"><div class="rx-step-n">01</div><div class="rx-step-t">問<small>30 秒</small></div><div class="rx-step-q">「你平常用電腦<br>做什麼？」</div><div class="op-body">挑<strong>他的工作</strong>，不要用你準備好的範例。</div></div>
+            <div class="rx-arrow">→</div>
+            <div class="op-card rx-step ws-c2 op-anim op-d3"><div class="rx-step-n">02</div><div class="rx-step-t">做<small>2 分鐘</small></div><div class="rx-step-q">用他的題目，<br>在這台現場做</div><div class="op-body">邊做邊講你在做什麼。卡住了就說：<strong>「我們換一題。」</strong></div></div>
+            <div class="rx-arrow">→</div>
+            <div class="op-card rx-step ws-c3 op-anim op-d4"><div class="rx-step-n">03</div><div class="rx-step-t">帶走<small>30 秒</small></div><div class="rx-step-q">成品傳到<br>他的手機</div><div class="op-body">東西在他手上，<strong>比規格表有說服力</strong>。</div></div>
+        </div>
+        <div class="op-tagline op-anim op-d5">規格是拿來比較的，示範是讓他<strong>想像自己用起來的樣子</strong>。</div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 三分鐘示範公式</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide demo_a -->
+<div class="slide op" data-slide="demo_a">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">示範 A · 小店老闆</div>
+            <h2 class="op-title">「幫我寫一篇<span class="g">新品貼文</span>」</h2>
+        </div>
+        <div class="rx-demo">
+            <div class="op-card rx-script ws-c1 op-anim op-d2">
+                <div class="rx-row"><span>問</span><div>「你店裡這週主打什麼？」</div></div>
+                <div class="rx-row"><span>做</span><div>一次寫 <b>3 版</b>貼文：走心、搞笑、乾貨，請他挑一版，再改一句</div></div>
+                <div class="rx-row"><span>帶走</span><div>選好的那版，直接傳到他的 LINE</div></div>
+                <div class="rx-row rx-close"><span>收尾</span><div>「以後每天的貼文，這台先幫你寫好，<b>你只負責選</b>。」</div></div>
+            </div>
+            <div class="rx-out op-anim op-d3">
+                <div class="op-label">示範成品 · 虛構店家「巷口咖啡」聖誕新品</div>
+                <div class="rx-post"><b>走心</b><p>下班路上，總要有一杯是只為自己點的。聖誕肉桂拿鐵，今天開始。</p></div>
+                <div class="rx-post"><b>搞笑</b><p>老闆說聖誕節要有儀式感，於是在每杯拿鐵上撒肉桂，還對它許了願。</p></div>
+                <div class="rx-post"><b>乾貨</b><p>聖誕肉桂拿鐵上市｜限量到 12/31｜帶這篇貼文來，第二杯半價。</p></div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 示範 A：新品貼文 · 範例店家與內容為虛構</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide demo_b -->
+<div class="slide op" data-slide="demo_b">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">示範 B · 網拍、品牌小編</div>
+            <h2 class="op-title">「商品照，<span class="g">變成情境圖和短影音</span>」</h2>
+        </div>
+        <div class="rx-demo">
+            <div class="op-card rx-script ws-c2 op-anim op-d2">
+                <div class="rx-row"><span>問</span><div>「手機裡有沒有一張商品照？」</div></div>
+                <div class="rx-row"><span>做</span><div>用<b>他的商品照</b>生一張情境圖，再寫一支 15 秒短影音的三幕分鏡</div></div>
+                <div class="rx-row"><span>帶走</span><div>情境圖和分鏡，一起傳給他</div></div>
+                <div class="rx-row rx-close"><span>收尾</span><div>「商品照不用上傳到別人的伺服器，<b>敏感品項也不會被擋</b>。」</div></div>
+            </div>
+            <div class="rx-out op-anim op-d3">
+                <div class="op-label">15 秒三幕分鏡 · 示意</div>
+                <div class="rx-frames">
+                    <div class="ws-frame"><span class="ws-rec">● 0–3 秒</span><div class="ws-emo">📦</div><div class="ws-cap">原本：白底商品照</div></div>
+                    <div class="ws-frame"><span class="ws-rec">● 3–10 秒</span><div class="ws-emo">🎄☕</div><div class="ws-cap">變成：聖誕桌上的情境</div></div>
+                    <div class="ws-frame"><span class="ws-rec">● 10–15 秒</span><div class="ws-emo">📱🛒</div><div class="ws-cap">收尾：點連結下單</div></div>
+                </div>
+                <div class="ws-eg"><span>公式</span>主體｜場景｜風格｜構圖｜不要 ── 先講畫面，再講風格</div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 示範 B：情境圖＋短影音分鏡</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide demo_c -->
+<div class="slide op" data-slide="demo_c">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">示範 C · 上班族、學生</div>
+            <h2 class="op-title">「一句話，<span class="g">做出一頁網站</span>」</h2>
+        </div>
+        <div class="rx-demo rx-demo-web">
+            <div class="op-card rx-script ws-c3 op-anim op-d2">
+                <div class="rx-row"><span>問</span><div>「最近有沒有要辦的活動、要交的報告？」</div></div>
+                <div class="rx-row"><span>做</span><div>把需求講成六段：主視覺、痛點、三個賣點、用法、問答、按鈕 ── AI 寫出整頁</div></div>
+                <div class="rx-row"><span>帶走</span><div>手機掃 QR，網站直接打開</div></div>
+                <div class="rx-row rx-close"><span>收尾</span><div>「你不用會寫程式，<b>講清楚就好</b>。」</div></div>
+            </div>
+            <div class="rx-out rx-web op-anim op-d3">
+                <div class="ws-browser"><div class="ws-bar"><i></i><i></i><i></i><span>山嵐茶研所｜一包冷泡，一整個下午</span></div><img src="img/demo-desktop.png" alt="範例網站桌機版"></div>
+                <div class="ws-phone"><img src="img/demo-mobile.png" alt="範例網站手機版"></div>
+                <div class="op-card ws-qr"><img src="img/qr-demo.png" alt="範例網站 QR code"><b>掃一下</b><small>真的打得開</small></div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 示範 C：一頁式網站 · 範例為虛構品牌「山嵐茶研所」</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide proof -->
+<div class="slide op" data-slide="proof">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">給做生意的客人看 · 好肖嗎 @accubabies · 2026/10/12 開播 → 12/12</div>
+            <h2 class="op-title">一台地端電腦，<span class="g">兩個月超過 34 萬次觀看</span></h2>
+        </div>
+        <div class="rs-wrap">
+            <div class="rs-left">
+                <div class="rs-kpis op-anim op-d2">
+                    <div class="op-card rs-kpi ws-pf ws-yt"><div class="op-label">YouTube · 12/12</div><div class="rs-num">158,190</div><div class="op-body">521 支 · 112 訂閱</div></div>
+                    <div class="op-card rs-kpi ws-pf ws-ig"><div class="op-label">Instagram · 12/03</div><div class="rs-num">127,792</div><div class="op-body">188 支 · 339 粉絲</div></div>
+                    <div class="op-card rs-kpi ws-pf ws-th"><div class="op-label">Threads · 12/03</div><div class="rs-num">54,322</div><div class="op-body">428 篇</div></div>
+                </div>
+                <div class="op-card rs-chart op-anim op-d3">
+                    <div class="ws-stk-head">
+                        <div class="op-label">三個平台累積觀看</div>
+                        <div class="ws-stk-legend"><span class="ws-yt">YouTube</span><span class="ws-ig">Instagram</span><span class="ws-th">Threads</span></div>
+                    </div>
+                    <div class="ws-stk">
+                        <div class="ws-stk-col"><b>2.3 萬</b><div class="ws-stk-bar" style="--t:6.65"><i class="ws-yt" style="--p:100"></i></div><span>10/19<small>第一週 · 只算 YouTube</small></span></div>
+                        <div class="ws-stk-col"><b>19.8 萬</b><div class="ws-stk-bar" style="--t:58.3"><i class="ws-yt" style="--p:43.5"></i><i class="ws-ig" style="--p:32.06"></i><i class="ws-th" style="--p:24.44"></i></div><span>11/18<small>第 38 天</small></span></div>
+                        <div class="ws-stk-col"><b>30.0 萬</b><div class="ws-stk-bar" style="--t:88.1"><i class="ws-yt" style="--p:39.27"></i><i class="ws-ig" style="--p:42.62"></i><i class="ws-th" style="--p:18.11"></i></div><span>12/03<small>第 53 天</small></span></div>
+                        <div class="ws-stk-col ws-stk-now"><b>34.0 萬+</b><div class="ws-stk-bar" style="--t:100"><i class="ws-yt" style="--p:46.49"></i><i class="ws-ig ws-old" style="--p:37.55"></i><i class="ws-th ws-old" style="--p:15.96"></i></div><span>12/12<small>斜線＝沿用 12/03 數字</small></span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="rs-side">
+                <div class="op-card op-anim op-d3"><div class="op-label">產量</div><div class="op-name">兩個月，1,100+ 支／篇內容</div><div class="op-body">全部由<strong>同一台地端電腦</strong>生成、剪輯、上字幕；人只做選題和點上架。</div></div>
+                <div class="op-card op-anim op-d4"><div class="op-label">成本</div><div class="op-name">一次買斷，多一支片幾乎不花錢</div><div class="op-body">沒有雲端的單片費、沒有審查退件 ── 這就是「跑越多，越划算」。</div></div>
+                <div class="op-card op-anim op-d5"><div class="op-label">對客人說</div><div class="op-name">「這是一台電腦做出來的」</div><div class="op-body">做生意的客人聽到這句，會開始問：<strong>那我的店可以怎麼用？</strong></div></div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>成績來自我們自己的地端產線（不是 RTX Spark 實測）· YouTube 12/12 頻道頁 · IG、Threads 12/03 抓取</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide roleplay -->
+<div class="slide op ws-poll" data-slide="roleplay">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-orange">互動 · 現場演練 📸</div>
+            <h2 class="op-title">你出題，<span class="o">我三分鐘做給你看</span></h2>
+        </div>
+        <div class="ws-group">
+            <div class="op-card ws-task op-anim op-d2">
+                <div class="op-label">規則</div>
+                <ol>
+                    <li>請一位上台當<b>「客人」</b>，出一個你在店裡真的遇過的需求</li>
+                    <li>先說一句：<b>「我是＿＿，平常用電腦做＿＿」</b></li>
+                    <li>我照<b>問 → 做 → 帶走</b>，用這台現場示範</li>
+                    <li>時間到，全場舉手：<b>如果你是客人，你會買嗎？</b> ✋</li>
+                </ol>
+            </div>
+            <div class="ws-timer-wrap op-anim op-d3">
+                <div class="ws-timer" data-sec="180" title="點一下暫停／繼續，雙擊重來">03:00</div>
+                <small>點一下暫停／繼續 · 雙擊重來</small>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 現場演練</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide faq -->
+<div class="slide op" data-slide="faq">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-violet">五句話術</div>
+            <h2 class="op-title">客人這樣問，<span class="v">你這樣回</span></h2>
+        </div>
+        <div class="rx-faq">
+            <div class="op-card rx-qa op-anim op-d2"><div class="rx-q">「我用 ChatGPT 就好了吧？」</div><div class="rx-a"><b>兩個都用。</b>雲端適合做成品；商品照、客戶資料、要大量跑的，放在本機。</div></div>
+            <div class="op-card rx-qa op-anim op-d2"><div class="rx-q">「AI PC 是不是智商稅？」</div><div class="rx-a"><b>不用信我，給我三分鐘。</b>用你的題目，現場做一個給你看。</div></div>
+            <div class="op-card rx-qa op-anim op-d3"><div class="rx-q">「這是業配吧？」</div><div class="rx-a"><b>那你出題。</b>題目你決定，做得出來你再考慮。</div></div>
+            <div class="op-card rx-qa op-anim op-d3"><div class="rx-q">「跟一般筆電差在哪？」</div><div class="rx-a"><b>AI 可以住在這台裡。</b>不用全部丟上網，資料留在你手上。規格細節，請看官方資料。</div></div>
+            <div class="op-card rx-qa op-anim op-d4"><div class="rx-q">「這麼貴，值得嗎？」</div><div class="rx-a"><b>我們一起算。</b>你現在每個月花多少在 AI 訂閱、外包做圖做影片？</div></div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 五句話術 · 規格與價格以 NVIDIA 與品牌官方資料為準</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide recap -->
+<div class="slide op" data-slide="recap">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">今天帶回去</div>
+            <h2 class="op-title">三件事，<span class="g">明天站櫃就能用</span></h2>
+        </div>
+        <div class="ws-recap">
+            <div class="op-card ws-c1 op-anim op-d2"><em>①</em><div class="op-name">三分鐘示範</div><div class="op-body"><strong>不講規格，做一個東西給他。</strong></div><div class="ws-code">問：平常用電腦做什麼？
+做：用他的題目現場做
+帶走：成品傳到他手機</div></div>
+            <div class="op-card ws-c2 op-anim op-d2"><em>②</em><div class="op-name">地端 AI 三件事</div><div class="op-body"><strong>「AI 住在你的電腦裡。」</strong></div><div class="ws-code">🔒 資料不出門
+💰 跑越多，越划算
+✋ 不會被說 NO
+
+雲端做成品
+本機做保密和量產</div></div>
+            <div class="op-card ws-c3 op-anim op-d3"><em>③</em><div class="op-name">五句話術</div><div class="op-body"><strong>每一句都把球丟回給示範。</strong></div><div class="ws-code">ChatGPT？→ 兩個都用
+智商稅？→ 給我三分鐘
+業配吧？→ 那你出題
+差在哪？→ AI 住在這台
+值得嗎？→ 我們一起算</div></div>
+            <div class="op-card ws-qr op-anim op-d4"><img src="img/qr-card.png" alt="話術卡 QR code"><b>掃描帶走話術卡</b><small>三支腳本＋五句話術</small></div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 通路夥伴場</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
+
+<!-- @slide thanks -->
+<div class="slide op ws-thanks" data-slide="thanks">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage ws-thanks-stage">
+        <div class="tag tag-green op-anim op-d1">Q&amp;A · 大合照 📸</div>
+        <h2 class="ws-thanks-title op-anim op-d2">謝謝大家！<br><span>來張大合照</span></h2>
+        <div class="ws-thanks-course op-anim op-d3">AI PC 到底能幹嘛？三分鐘，用 RTX Spark 做給客人看</div>
+        <div class="ws-thanks-meta op-anim op-d3">NVIDIA RTX Spark Workshop · 通路夥伴場 · 講者 Ian Wu · Accucrazy / The Pocket Company</div>
+        <div class="ws-thanks-ig op-anim op-d4"><img src="img/ig-qr.png" alt="Instagram @accucrazy.eth QR code"><div><b>@accucrazy.eth</b><small>追蹤 Ian 的 Instagram</small></div></div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · Thank you</span>
+        <span class="pg">{{PG}}</span>
+    </div>
+</div>
