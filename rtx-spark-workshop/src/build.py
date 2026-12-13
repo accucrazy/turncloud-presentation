@@ -19,7 +19,7 @@ ROOT = OUT_DIR.parent
 BASE = ROOT / "ai-training.html"
 SHARED = ROOT / "brand-ai-workshop" / "src"
 
-TITLE = "AI PC 到底能幹嘛？三分鐘，用 RTX Spark 做給客人看 — NVIDIA RTX Spark Workshop · Ian Wu"
+TITLE = "AI PC 到底能幹嘛？先聽懂客人，再用 RTX 做給他看 — NVIDIA RTX Spark Workshop · Ian Wu"
 CORNER = "<strong>THE POCKET COMPANY</strong> · NVIDIA RTX SPARK WORKSHOP"
 
 # ("new", key) = block from new-slides.html; ("orig", n) = slide n (1-based) of ai-training.html
@@ -27,12 +27,17 @@ ORDER = [
     ("new", "cover"), ("new", "agenda"),
     ("orig", 2), ("orig", 4),                       # speaker, NVIDIA wall
     ("new", "spark_me"), ("new", "warmup"),
-    ("new", "ch_voice"), ("new", "voices"),
-    ("new", "ch_local"), ("orig", 29), ("new", "local_three"),   # cloud says NO (real test), three talking points
+    # PART 01 Pandora: what it is, a year of volume, the mindset shifts, the three doubts
+    ("new", "ch_mind"), ("new", "pandora"), ("new", "mind_volume"), ("new", "mind_shift"), ("new", "voices"),
+    # PART 02 calibrate the pitch: wording, local AI (cloud says NO, then three points), segments, scenes, matrix
+    ("new", "ch_sell"), ("new", "calib"), ("orig", 29), ("new", "local_three"),
+    ("new", "segments"), ("new", "scenes"), ("new", "matrix"),
+    # PART 03 demos and role play
     ("new", "ch_demo"), ("new", "demo_formula"), ("new", "demo_a"), ("new", "demo_b"), ("new", "demo_c"),
-    ("new", "proof"),
-    ("new", "roleplay"), ("new", "faq"),
-    ("new", "recap"), ("new", "thanks"),
+    ("new", "roleplay"),
+    # PART 04 work with Accucrazy
+    ("new", "ch_collab"), ("new", "proof"), ("new", "collab"),
+    ("new", "faq"), ("new", "recap"), ("new", "thanks"),
 ]
 
 SLIDE_RE = re.compile(r'<div[^>]*class="slide[ "]')

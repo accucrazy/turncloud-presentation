@@ -8,7 +8,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI PC 到底能幹嘛？三分鐘，用 RTX Spark 做給客人看 — NVIDIA RTX Spark Workshop · Ian Wu</title>
+<title>AI PC 到底能幹嘛？先聽懂客人，再用 RTX 做給他看 — NVIDIA RTX Spark Workshop · Ian Wu</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -4390,6 +4390,181 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
 .slide[data-slide="recap"] .ws-recap > .op-card:not(.ws-qr) { display: flex; flex-direction: column; }
 .slide[data-slide="recap"] .op-name { font-size: 3.2cqh; }
 .slide[data-slide="recap"] .op-body { font-size: 2.3cqh; }
+
+/* ═══ round 3 (2026-12-13): Pandora mindset, calibration, segments, scenes, matrix, collaboration ═══ */
+/* Pandora intro */
+.rx-pd { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1.15fr; gap: 2.6cqh; }
+.rx-pd-what { display: flex; flex-direction: column; gap: 1.6cqh; justify-content: center; }
+.rx-pd-item { display: flex; gap: 2.2cqh; align-items: center; padding: 2.2cqh 2.6cqh; border-left: 0.7cqh solid #8b5cf6; }
+.rx-pd-item .ws-ico { font-size: 6cqh; line-height: 1; }
+.rx-pd-item .op-name { font-size: 3.3cqh; }
+.rx-pd-item .op-body { font-size: 2.5cqh; line-height: 1.55; }
+.rx-pd-cases { font-size: 2.1cqh; font-weight: 700; color: var(--dim); padding-left: 1cqh; }
+.rx-pd-mcp { display: flex; flex-direction: column; gap: 1.8cqh; padding: 2.6cqh 3cqh; background: linear-gradient(160deg, #1e1b4b, #312e81 60%, #4c1d95); border: 0; color: #fff; }
+.rx-pd-mcp .op-label { color: #c4b5fd; font-size: 1.7cqh; }
+.rx-chat-q { font-size: 2.75cqh; font-weight: 700; line-height: 1.55; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.18); border-radius: 16px 16px 16px 4px; padding: 1.6cqh 2cqh; }
+.rx-chat-q span { display: inline-block; font-size: 1.7cqh; font-weight: 800; color: #1e1b4b; background: #c4b5fd; border-radius: 100px; padding: 0.2cqh 1.1cqh; margin-right: 1cqh; vertical-align: 0.3cqh; }
+.rx-chat-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1cqh; counter-reset: st; }
+.rx-chat-steps li { counter-increment: st; display: flex; gap: 1.6cqh; align-items: baseline; font-size: 2.4cqh; color: #e0e7ff; }
+.rx-chat-steps li::before { content: counter(st); flex: 0 0 auto; width: 3.4cqh; height: 3.4cqh; border-radius: 50%; background: #8b5cf6; color: #fff; font-size: 1.8cqh; font-weight: 800; display: grid; place-items: center; transform: translateY(0.4cqh); }
+.rx-chat-steps b { color: #fff; margin-right: 1.2cqh; }
+.rx-chat-kpis { margin-top: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4cqh; }
+.rx-chat-kpis div { background: rgba(255,255,255,0.08); border-radius: 14px; padding: 1.4cqh 1.6cqh; text-align: center; }
+.rx-chat-kpis b { display: block; font-family: 'JetBrains Mono', monospace; font-size: 6cqh; font-weight: 800; line-height: 1.05; color: #fff; }
+.rx-chat-kpis small { font-size: 1.9cqh; color: #c4b5fd; font-weight: 700; }
+
+/* monthly volume chart: one series, event months emphasised */
+.rx-vol { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.55fr 1fr; gap: 2.4cqh; }
+.rx-chart { display: flex; flex-direction: column; padding: 2.2cqh 2.6cqh 1.6cqh; }
+.rx-chart .op-label { font-size: 1.75cqh; letter-spacing: 1px; color: var(--dim); }
+.rx-plot { position: relative; flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(11, 1fr); gap: 2px; margin-top: 1cqh; border-bottom: 1px solid #cbd5e1; padding-bottom: 4.2cqh; }
+.rx-col { position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-width: 0; }
+.rx-bar { width: 62%; height: calc(var(--v) / var(--max) * 100%); background: #8496a9; border-radius: 4px 4px 0 0; transition: filter .15s; }
+.rx-bar-ev { background: #5f9e00; }
+.rx-col span { position: absolute; bottom: -3.6cqh; font-size: 1.8cqh; color: var(--dim); white-space: nowrap; }
+.rx-bar-v { font-family: 'JetBrains Mono', monospace; font-size: 3.2cqh; font-weight: 800; color: var(--text); line-height: 1.1; text-align: center; margin-bottom: 0.6cqh; }
+.rx-bar-v small { display: block; font-family: inherit; font-size: 1.7cqh; font-weight: 800; color: #3f7300; white-space: nowrap; }
+.rx-col:hover .rx-bar { filter: brightness(0.85); }
+.rx-col::after { content: attr(data-tip); position: absolute; bottom: calc(100% + 0.4cqh); left: 50%; transform: translateX(-50%); background: var(--text); color: #fff; font-size: 1.6cqh; padding: 0.4cqh 1cqh; border-radius: 8px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .15s; z-index: 3; }
+.rx-col:hover::after { opacity: 1; }
+.rx-avg { position: absolute; z-index: 2; left: calc(var(--x0) / 11 * 100%); width: calc(var(--n) / 11 * 100%); bottom: calc(4.2cqh + (100% - 4.2cqh) * var(--y) / var(--max)); border-top: 2px dashed #334155; pointer-events: none; }
+.rx-avg em { position: absolute; bottom: 0.4cqh; left: 0.6cqh; font-style: normal; font-size: 1.7cqh; font-weight: 700; color: #334155; background: rgba(255,255,255,0.85); border-radius: 6px; padding: 0 0.6cqh; white-space: nowrap; }
+.rx-vol-side { display: flex; flex-direction: column; gap: 1.4cqh; justify-content: center; }
+.rx-vol-side .op-card { display: flex; gap: 1.8cqh; align-items: center; padding: 1.8cqh 2.2cqh; border-left: 0.7cqh solid #8496a9; }
+.rx-vol-side .op-card:first-child { border-left-color: #5f9e00; }
+.rx-vol-side .ws-ico { font-size: 5cqh; line-height: 1; }
+.rx-vol-side .op-name { font-size: 2.9cqh; }
+.rx-vol-side .op-body { font-size: 2.3cqh; line-height: 1.55; }
+.rx-vol-you { background: linear-gradient(90deg, #f3fae6, #fff 70%); border-left-color: #76b900 !important; }
+
+/* mindset shifts */
+.rx-shift { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 2cqh; }
+.rx-sh { display: flex; flex-direction: column; justify-content: center; gap: 1.4cqh; padding: 2.4cqh 3cqh; border-left: 0.8cqh solid #8b5cf6; }
+.rx-sh-ft { display: flex; align-items: baseline; gap: 1.4cqh; flex-wrap: wrap; }
+.rx-sh-ft s { font-size: 2.7cqh; color: var(--dark); font-weight: 700; text-decoration-thickness: 2px; }
+.rx-sh-ft i { font-style: normal; font-size: 3cqh; color: var(--dark); }
+.rx-sh-ft b { font-size: 3.8cqh; font-weight: 900; color: #6d28d9; }
+.rx-sh .op-body { font-size: 2.55cqh; line-height: 1.6; margin: 0; }
+.rx-sh-you { border-left-color: #76b900; background: linear-gradient(120deg, #f3fae6, #fff 65%); }
+.rx-sh-you .rx-sh-ft b { color: #3f7300; }
+.rx-sh-tag { align-self: flex-start; font-size: 2.3cqh; font-weight: 900; color: #fff; background: #76b900; border-radius: 100px; padding: 0.4cqh 1.6cqh; }
+
+/* calibration table */
+.rx-cal { flex: 1; min-height: 0; display: grid; grid-template-rows: auto repeat(5, 1fr); gap: 1.1cqh; }
+.rx-cal-h, .rx-cal-r { display: grid; grid-template-columns: 0.82fr 3.2cqh 1.45fr 0.78fr; gap: 1.6cqh; align-items: center; }
+.rx-cal-h span { font-size: 1.8cqh; font-weight: 800; letter-spacing: 1px; color: var(--dim); padding: 0 2.4cqh; }
+.rx-cal-h span:nth-child(3) { color: #3f7300; }
+.rx-cal-r { padding: 1cqh 2.4cqh; border-left: 0.7cqh solid #76b900; }
+.rx-cal-r s { font-size: 2.35cqh; color: var(--dark); text-decoration-thickness: 2px; }
+.rx-cal-r i { font-style: normal; font-size: 3cqh; color: #76b900; font-weight: 900; text-align: center; }
+.rx-cal-r b { font-size: 2.75cqh; font-weight: 900; color: var(--text); line-height: 1.4; }
+.rx-cal-r small { font-size: 2cqh; color: var(--dim); background: #f5f3ff; border-radius: 10px; padding: 0.7cqh 1.2cqh; line-height: 1.4; }
+
+/* three segments */
+.rx-seg { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.2cqh; }
+.rx-seg-col { display: flex; flex-direction: column; gap: 1.3cqh; border-top: 0.8cqh solid var(--ac); padding: 2.2cqh 2.6cqh; }
+.rx-seg-h { display: flex; align-items: center; gap: 1.4cqh; }
+.rx-seg-h .ws-ico { font-size: 5.4cqh; line-height: 1; }
+.rx-seg-h b { font-size: 4cqh; font-weight: 900; }
+.rx-seg-h em { margin-left: auto; font-style: normal; font-size: 1.8cqh; font-weight: 800; color: var(--ac-d); background: var(--ac-bg); border-radius: 100px; padding: 0.4cqh 1.2cqh; white-space: nowrap; }
+.rx-seg-k { font-size: 1.7cqh; font-weight: 800; letter-spacing: 1px; color: var(--dim); }
+.rx-seg-care { font-size: 2.35cqh; line-height: 1.6; color: var(--text-soft); margin-top: -0.6cqh; }
+.rx-seg-is { flex: 1; display: flex; align-items: center; font-size: 3.4cqh; font-weight: 900; line-height: 1.35; color: var(--ac-d); background: var(--ac-bg); border-radius: 14px; padding: 1.6cqh 2cqh; }
+.rx-seg-no { font-size: 2.15cqh; line-height: 1.55; color: var(--text-soft); }
+.rx-seg-no span { display: inline-block; font-size: 1.7cqh; font-weight: 800; color: #fff; background: #e11d48; border-radius: 100px; padding: 0.1cqh 1cqh; margin-right: 0.8cqh; }
+.rx-seg-no b { color: var(--text); }
+
+/* two machines, two scenes */
+.rx-sc { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr auto; gap: 1.8cqh 2.2cqh; }
+.rx-sc-col { display: flex; flex-direction: column; gap: 1.4cqh; border-top: 0.8cqh solid var(--ac); padding: 2.2cqh 2.8cqh; }
+.rx-sc-h { display: flex; gap: 1.6cqh; align-items: center; }
+.rx-sc-h .ws-ico { font-size: 6cqh; line-height: 1; }
+.rx-sc-h b { display: block; font-size: 3.3cqh; font-weight: 900; color: var(--ac-d); }
+.rx-sc-h small { font-size: 2cqh; color: var(--dim); }
+.rx-sc-col ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; justify-content: space-around; flex: 1; gap: 1cqh; }
+.rx-sc-col li { font-size: 2.6cqh; line-height: 1.5; color: var(--text-soft); background: var(--ac-bg); border-radius: 12px; padding: 1.1cqh 1.6cqh; }
+.rx-sc-col li b { color: var(--text); margin-right: 0.6cqh; }
+.rx-sc-both { grid-column: 1 / 3; display: flex; gap: 2cqh; align-items: center; padding: 1.6cqh 2.6cqh; border-left: 0.7cqh solid #8b5cf6; }
+.rx-sc-both .ws-ico { font-size: 4.6cqh; line-height: 1; }
+.rx-sc-both b { display: block; font-size: 2.6cqh; font-weight: 900; }
+.rx-sc-both small { font-size: 2cqh; color: var(--dim); line-height: 1.5; }
+.slide[data-slide="scenes"] .op-tagline { font-size: 2.7cqh; margin-top: 0.4cqh; }
+.slide[data-slide="scenes"] .op-tagline strong { color: #3f7300; }
+
+/* selection matrix */
+.rx-mx { flex: 1; min-height: 0; display: grid; grid-template-columns: 0.62fr 1fr 1fr; grid-template-rows: auto repeat(3, 1fr); gap: 1.2cqh 1.6cqh; }
+.rx-mx-q, .rx-mx-hd { display: flex; align-items: center; gap: 1.2cqh; font-size: 2.6cqh; font-weight: 900; border-radius: 14px; padding: 1.2cqh 1.8cqh; }
+.rx-mx-q { font-size: 2.2cqh; color: var(--text); background: #f1f5f9; line-height: 1.35; }
+.rx-mx-hd { color: #fff; background: var(--ac); justify-content: center; }
+.rx-mx-q span, .rx-mx-hd span { font-family: 'JetBrains Mono', monospace; font-size: 1.7cqh; font-weight: 800; border-radius: 100px; padding: 0.2cqh 1cqh; background: var(--text); color: #fff; }
+.rx-mx-hd span { background: rgba(255,255,255,0.25); }
+.rx-mx-row { display: flex; align-items: center; gap: 1.4cqh; padding-left: 1cqh; }
+.rx-mx-row .ws-ico { font-size: 5cqh; line-height: 1; }
+.rx-mx-row b { font-size: 3.2cqh; font-weight: 900; }
+.rx-mx-c { display: flex; flex-direction: column; justify-content: center; gap: 0.6cqh; padding: 1.4cqh 2.2cqh; }
+.rx-mx-c b { font-size: 2.75cqh; font-weight: 900; color: var(--text); }
+.rx-mx-c p { margin: 0; font-size: 2.35cqh; line-height: 1.5; color: var(--dim); }
+.rx-mx-c p::before { content: '示範 ▸ '; font-weight: 800; color: #3f7300; }
+
+/* collaboration */
+.rx-co { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 1.8cqh 2.2cqh; }
+.rx-co-c { display: flex; gap: 2.2cqh; align-items: center; padding: 2cqh 2.8cqh; border-left: 0.8cqh solid var(--ac); }
+.rx-co-c .ws-ico { font-size: 6.2cqh; line-height: 1; }
+.rx-co-c .op-name { font-size: 3.3cqh; }
+.rx-co-c .op-body { font-size: 2.4cqh; line-height: 1.6; }
+.rx-co-steps { display: flex; align-items: center; gap: 1.4cqh; background: #fff; border: 1px solid var(--border-soft); border-radius: 16px; padding: 1.4cqh 2.2cqh; box-shadow: var(--shadow-sm); }
+.rx-co-lab { font-size: 1.8cqh; font-weight: 800; color: #fff; background: #8b5cf6; border-radius: 100px; padding: 0.4cqh 1.4cqh; white-space: nowrap; }
+.rx-co-steps > div { flex: 1; font-size: 2.1cqh; line-height: 1.45; color: var(--text-soft); }
+.rx-co-steps > div b { display: block; font-size: 2.3cqh; color: #6d28d9; }
+.rx-co-steps > i { font-style: normal; font-size: 2.8cqh; color: var(--dark); }
+
+/* recap: first card is now 先問兩題 */
+.slide[data-slide="recap"] .ws-code { font-size: 2.55cqh; line-height: 1.6; }
+/* round 3 sizing after screenshots */
+.rx-pd-mcp { justify-content: space-between; }
+.rx-chat-q { font-size: 3cqh; }
+.rx-chat-steps { gap: 2cqh; }
+.rx-chat-steps li { font-size: 2.8cqh; }
+.rx-chat-steps li::before { width: 4cqh; height: 4cqh; font-size: 2.1cqh; }
+.rx-chat-kpis { margin-top: 0; }
+.rx-plot { border-bottom: 0; }
+.rx-plot::before { content: ''; position: absolute; left: 0; right: 0; bottom: 4.2cqh; border-top: 1px solid #94a3b8; }
+.rx-sh-ft s { font-size: 3.2cqh; }
+.rx-sh-ft i { font-size: 3.6cqh; }
+.rx-sh-ft b { font-size: 5cqh; }
+.rx-sh .op-body { font-size: 3cqh; line-height: 1.65; }
+.rx-sh-tag { font-size: 2.7cqh; padding: 0.5cqh 1.8cqh; }
+.rx-sh-you .op-body { color: var(--text-soft); }
+.rx-cal-r s { font-size: 2.6cqh; color: #64748b; text-decoration-color: #e11d48; }
+.rx-cal-h span { font-size: 2cqh; }
+.rx-cal-r b { font-size: 2.9cqh; }
+.rx-cal-r small { font-size: 2.2cqh; }
+.rx-seg-col { gap: 1.6cqh; }
+.rx-seg-h b { font-size: 4.4cqh; }
+.rx-seg-h em { font-size: 2cqh; }
+.rx-seg-k { font-size: 1.9cqh; }
+.rx-seg-care { font-size: 2.75cqh; }
+.rx-seg-is { justify-content: center; text-align: center; font-size: 4.6cqh; }
+.rx-seg-no { font-size: 2.5cqh; }
+.rx-seg-no span { font-size: 1.9cqh; }
+.rx-sc-col li { padding: 1.4cqh 2cqh; font-size: 2.5cqh; }
+.rx-sc-col li b { display: block; font-size: 3.1cqh; margin: 0 0 0.3cqh; }
+.rx-sc-both b { font-size: 2.9cqh; }
+.rx-sc-both small { font-size: 2.2cqh; }
+.rx-mx-q { font-size: 2.6cqh; }
+.rx-mx-hd { font-size: 2.9cqh; }
+.rx-mx-row b { font-size: 3.6cqh; }
+.rx-mx-row .ws-ico { font-size: 5.6cqh; }
+.rx-mx-c { gap: 1cqh; padding: 1.6cqh 2.6cqh; }
+.rx-mx-c b { font-size: 3.4cqh; }
+.rx-mx-c p { font-size: 2.8cqh; }
+.rx-co-c .ws-ico { font-size: 7.4cqh; }
+.rx-co-c .op-name { font-size: 3.9cqh; }
+.rx-co-c .op-body { font-size: 2.8cqh; line-height: 1.6; margin-top: 1cqh; }
+.rx-co-steps > div { font-size: 2.3cqh; }
+.rx-co-steps > div b { font-size: 2.5cqh; }
+.rx-co-lab { font-size: 2cqh; }
+.slide[data-slide="recap"] .ws-code { font-size: 2.85cqh; line-height: 1.65; }
 </style>
 </head>
 <body>
@@ -4414,13 +4589,13 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
             </div>
             <div class="ws-cv-main">
                 <div class="ws-cv-when"><span>RTX SPARK WORKSHOP</span><i>60 MIN</i><span>現場實機示範</span></div>
-                <h1><span class="ws-cv-t1">AI PC 到底能幹嘛？</span><span class="ws-cv-t2">三分鐘，用 RTX Spark 做給客人看</span></h1>
+                <h1><span class="ws-cv-t1">AI PC 到底能幹嘛？</span><span class="ws-cv-t2">先聽懂客人，再用 RTX 做給他看</span></h1>
                 <div class="ws-cv-make">
                     <div class="ws-cv-make-label">一小時，帶走三樣東西</div>
                     <div class="ws-cv-chips">
-                        <span class="ws-cv-chip ws-c1"><i>1</i>客人在想什麼</span>
-                        <span class="ws-cv-chip ws-c2"><i>2</i>三分鐘示範腳本</span>
-                        <span class="ws-cv-chip ws-c3"><i>3</i>五句話術卡</span>
+                        <span class="ws-cv-chip ws-c1"><i>1</i>Pandora 聽到的客人</span>
+                        <span class="ws-cv-chip ws-c2"><i>2</i>三種客人 × 兩種機器</span>
+                        <span class="ws-cv-chip ws-c3"><i>3</i>三分鐘示範＋話術卡</span>
                     </div>
                 </div>
             </div>
@@ -4446,30 +4621,29 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     <div class="op-stage">
         <div class="op-head op-anim op-d1">
             <div class="tag tag-green">今日流程 · 60 MIN</div>
-            <h2 class="op-title">一小時，學會<span class="g">三分鐘的示範</span></h2>
+            <h2 class="op-title">先聽懂客人，<span class="g">再三分鐘做給他看</span></h2>
         </div>
         <div class="ws-agenda">
             <div class="op-card ws-timeline op-anim op-d2">
                 <div class="ws-row"><span>00′</span><div><b>開場：我也是 RTX Spark 的客人</b></div></div>
-                <div class="ws-row ws-c1"><span>05′</span><div><b>PART 01 客人在想什麼</b><small>網路上大家怎麼聊 AI PC</small></div></div>
-                <div class="ws-row ws-c2"><span>12′</span><div><b>PART 02 一句話講清楚地端 AI</b><small>雲端說 NO 的真實案例</small></div></div>
-                <div class="ws-row ws-c3"><span>22′</span><div><b>PART 03 三個三分鐘示範</b><small>現場實機</small></div></div>
-                <div class="ws-row"><span>42′</span><div><b>現場演練：你出題，我示範</b></div></div>
-                <div class="ws-row"><span>50′</span><div><b>五句話術：客人這樣問，你這樣回</b></div></div>
-                <div class="ws-row"><span>55′</span><div><b>Q&amp;A · 合照</b></div></div>
+                <div class="ws-row ws-c3"><span>05′</span><div><b>PART 01 Pandora 聽到的客人</b><small>AI 讀完台灣社群怎麼聊 AI PC</small></div></div>
+                <div class="ws-row ws-c1"><span>15′</span><div><b>PART 02 怎麼賣 RTX AI PC</b><small>三種客人 × 筆電、桌機兩種場景</small></div></div>
+                <div class="ws-row ws-c2"><span>27′</span><div><b>PART 03 三分鐘做給他看</b><small>現場實機示範＋你出題我示範</small></div></div>
+                <div class="ws-row ws-c3"><span>44′</span><div><b>PART 04 跟 Accucrazy 一起做</b><small>通路夥伴的四種合作方式</small></div></div>
+                <div class="ws-row"><span>50′</span><div><b>五句話術 · Q&amp;A · 合照</b></div></div>
             </div>
             <div class="ws-take op-anim op-d3">
                 <div class="op-label">今天結束時，你手上會有</div>
-                <div class="op-card ws-take-card ws-c1"><em>①</em><div><b>客人的疑問，背後在想什麼</b><small>來自台灣社群的真實討論</small></div></div>
-                <div class="op-card ws-take-card ws-c2"><em>②</em><div><b>三支三分鐘示範腳本</b><small>小店老闆、網拍小編、上班族各一支</small></div></div>
-                <div class="op-card ws-take-card ws-c3"><em>③</em><div><b>一張五句話術卡</b><small>掃 QR 存進手機，站櫃就能用</small></div></div>
-                <div class="ws-bring">💡 今天不比規格，只練「做給客人看」</div>
+                <div class="op-card ws-take-card ws-c3"><em>①</em><div><b>客人真正在想什麼</b><small>Pandora 讀完台灣社群的報告重點</small></div></div>
+                <div class="op-card ws-take-card ws-c1"><em>②</em><div><b>一張「選位表」</b><small>三種客人 × 兩種機器，各示範什麼</small></div></div>
+                <div class="op-card ws-take-card ws-c2"><em>③</em><div><b>三支示範腳本＋五句話術</b><small>掃 QR 存進手機，站櫃就能用</small></div></div>
+                <div class="ws-bring">💡 今天不比規格，只練「聽懂他、做給他看」</div>
             </div>
         </div>
     </div>
     <div class="meta op-meta">
         <span>NVIDIA RTX Spark Workshop · 通路夥伴場</span>
-        <span class="pg">02 / 21</span>
+        <span class="pg">02 / 30</span>
     </div>
 </div>
 
@@ -4503,7 +4677,7 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>Speaker — Ian Wu · Founder &amp; CEO, Accucrazy / The Pocket Company</span>
-        <span class="pg">03 / 21</span>
+        <span class="pg">03 / 30</span>
     </div>
 </div>
 
@@ -4538,7 +4712,7 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>Accucrazy × NVIDIA — Inception startup · Computex 2026 keynote partner wall · RTX AI PC talk · RTX Spark launch</span>
-        <span class="pg">04 / 21</span>
+        <span class="pg">04 / 30</span>
     </div>
 </div>
 
@@ -4561,7 +4735,7 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>NVIDIA RTX Spark Workshop · 開場</span>
-        <span class="pg">05 / 21</span>
+        <span class="pg">05 / 30</span>
     </div>
 </div>
 
@@ -4583,21 +4757,109 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>NVIDIA RTX Spark Workshop · 互動暖身</span>
-        <span class="pg">06 / 21</span>
+        <span class="pg">06 / 30</span>
     </div>
 </div>
 
 
-<div class="slide fc-slide" data-slide="ch_voice">
+<div class="slide fc-slide" data-slide="ch_mind">
     <div class="fc-stage">
         <div class="fc-eyebrow op-anim op-d1">PART 01 · 05′</div>
-        <h2 class="fc-title op-anim op-d2">客人<br><span>在想什麼</span></h2>
+        <h2 class="fc-title op-anim op-d2">Pandora<br><span>聽到的客人</span></h2>
         <div class="fc-bar op-anim op-d3"></div>
-        <div class="ws-fc-sub op-anim op-d3">先聽懂他為什麼懷疑，再決定要做什麼給他看</div>
+        <div class="ws-fc-sub op-anim op-d3">先讓 AI 讀完台灣社群怎麼聊 AI PC，再決定怎麼賣</div>
     </div>
     <div class="meta fc-meta">
         <span>NVIDIA RTX Spark Workshop · PART 01</span>
-        <span class="pg">07 / 21</span>
+        <span class="pg">07 / 30</span>
+    </div>
+</div>
+
+
+<div class="slide op" data-slide="pandora">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-violet">PANDORA · 社群聆聽 AI</div>
+            <h2 class="op-title">Pandora：<span class="v">替你讀完整個社群的 AI</span></h2>
+        </div>
+        <div class="rx-pd">
+            <div class="rx-pd-what">
+                <div class="op-card rx-pd-item op-anim op-d2"><div class="ws-ico">📡</div><div><div class="op-name">每天收台灣社群</div><div class="op-body">Threads、IG、FB、PTT、Dcard 的公開貼文</div></div></div>
+                <div class="op-card rx-pd-item op-anim op-d3"><div class="ws-ico">🧠</div><div><div class="op-name">讀懂，不只是數字數</div><div class="op-body">判斷是不是在講這件事、心情是正是負，還有<strong>為什麼</strong></div></div></div>
+                <div class="op-card rx-pd-item op-anim op-d4"><div class="ws-ico">📄</div><div><div class="op-name">直接寫成報告</div><div class="op-body"><strong>七層分析</strong>：產品、品牌、競品、KOL、在地文化、受眾，結論都附原文</div></div></div>
+                <div class="rx-pd-cases op-anim op-d5">已在用：全家便利商店 · 全國電子</div>
+            </div>
+            <div class="op-card rx-pd-mcp op-anim op-d3">
+                <div class="op-label">PANDORA MCP · 在 AI 助理裡，一句話問社群</div>
+                <div class="rx-chat-q"><span>我問</span>「台灣人怎麼看 RTX AI PC？企業、創作者、AI 玩家各在意什麼？門市該怎麼講？」</div>
+                <ol class="rx-chat-steps">
+                    <li><b>預覽題目</b>比較對象、三種客人、近 90 天</li>
+                    <li><b>即時補爬</b>Threads 最新貼文 90 篇</li>
+                    <li><b>寫出報告</b>七層分析，每個結論都附原文</li>
+                </ol>
+                <div class="rx-chat-kpis">
+                    <div><b>4</b><small>分鐘內完成</small></div>
+                    <div><b>329</b><small>篇社群貼文</small></div>
+                    <div><b>7</b><small>層分析</small></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>Pandora Culture Listening · 報告 2026-12-13 產出 · 台灣 · 貼文期間 2026-09-16 → 12-12</span>
+        <span class="pg">08 / 30</span>
+    </div>
+</div>
+
+
+<div class="slide op" data-slide="mind_volume">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-violet">PANDORA · 一年的聲量</div>
+            <h2 class="op-title">討論跟著大事件跳，<span class="v">跳完之後，平常也變多了</span></h2>
+        </div>
+        <div class="rx-vol">
+            <div class="op-card rx-chart op-anim op-d2">
+                <div class="op-label">台灣社群每月討論 AI PC／地端 AI 的貼文數 · 2026 年 1–11 月</div>
+                <div class="rx-plot" style="--max:180">
+                    <i class="rx-avg" style="--y:40;--x0:0;--n:5"><em>1–5 月平均 40 篇</em></i>
+                    <i class="rx-avg" style="--y:82;--x0:6;--n:5"><em>7–11 月平均 82 篇（不含 10 月）</em></i>
+                    <div class="rx-col" data-tip="2026 年 1 月：53 篇"><div class="rx-bar" style="--v:53"></div><span>1 月</span></div><div class="rx-col" data-tip="2026 年 2 月：40 篇"><div class="rx-bar" style="--v:40"></div><span>2 月</span></div><div class="rx-col" data-tip="2026 年 3 月：31 篇"><div class="rx-bar" style="--v:31"></div><span>3 月</span></div><div class="rx-col" data-tip="2026 年 4 月：31 篇"><div class="rx-bar" style="--v:31"></div><span>4 月</span></div><div class="rx-col" data-tip="2026 年 5 月：47 篇"><div class="rx-bar" style="--v:47"></div><span>5 月</span></div><div class="rx-col" data-tip="2026 年 6 月：150 篇"><b class="rx-bar-v">150<small>COMPUTEX</small></b><div class="rx-bar rx-bar-ev" style="--v:150"></div><span>6 月</span></div><div class="rx-col" data-tip="2026 年 7 月：72 篇"><div class="rx-bar" style="--v:72"></div><span>7 月</span></div><div class="rx-col" data-tip="2026 年 8 月：89 篇"><div class="rx-bar" style="--v:89"></div><span>8 月</span></div><div class="rx-col" data-tip="2026 年 9 月：76 篇"><div class="rx-bar" style="--v:76"></div><span>9 月</span></div><div class="rx-col" data-tip="2026 年 10 月：163 篇"><b class="rx-bar-v">163<small>RTX Spark 開賣</small></b><div class="rx-bar rx-bar-ev" style="--v:163"></div><span>10 月</span></div><div class="rx-col" data-tip="2026 年 11 月：89 篇"><div class="rx-bar" style="--v:89"></div><span>11 月</span></div>
+                </div>
+            </div>
+            <div class="rx-vol-side">
+                <div class="op-card op-anim op-d3"><div class="ws-ico">🎤</div><div><div class="op-name">大事件帶來好奇</div><div class="op-body">COMPUTEX、RTX Spark 開賣那個月，討論是平常的 <strong>2 到 4 倍</strong>。</div></div></div>
+                <div class="op-card op-anim op-d4"><div class="ws-ico">📈</div><div><div class="op-name">好奇沒有退回去</div><div class="op-body">熱潮過後，平常月份從每月約 40 篇變成約 82 篇，<strong>基本盤翻倍</strong>。</div></div></div>
+                <div class="op-card rx-vol-you op-anim op-d5"><div class="ws-ico">🏬</div><div><div class="op-name">對門市的意思</div><div class="op-body">大事件後那幾週，客人會自己上門問 ── <strong>示範日排在那時候</strong>；其他月份，話題靠你在店裡做出來。</div></div></div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>Pandora 訂閱池 · 台灣 · 關鍵字含 AI PC、AI 筆電、RTX Spark、DGX Spark、地端 AI、本地模型、ComfyUI、Ollama · 已排除通路、品牌、媒體、股市討論與我們自己的貼文 · 共 841 篇</span>
+        <span class="pg">09 / 30</span>
+    </div>
+</div>
+
+
+<div class="slide op" data-slide="mind_shift">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-violet">PANDORA 報告重點 · 客人變了</div>
+            <h2 class="op-title">客人不再為「AI PC」三個字<span class="v">買單</span></h2>
+        </div>
+        <div class="rx-shift">
+            <div class="op-card rx-sh op-anim op-d2"><div class="rx-sh-ft"><s>看標籤</s><i>→</i><b>看本機跑不跑得動</b></div><div class="op-body">客人問的是<strong>記憶體夠不夠大、能跑哪些模型和軟體</strong>。NPU、AI PC 這些標籤，已經沒感覺。</div></div>
+            <div class="op-card rx-sh op-anim op-d3"><div class="rx-sh-ft"><s>嘗鮮</s><i>→</i><b>算回本</b></div><div class="op-body">開始拿每個月付給雲端 AI 的訂閱費，<strong>跟買一台電腦放在一起比</strong>。</div></div>
+            <div class="op-card rx-sh op-anim op-d4"><div class="rx-sh-ft"><s>買旗艦</s><i>→</i><b>驗全能</b></div><div class="op-body">十萬級筆電會被拿去比：續航比 Mac、CP 值比自組桌機。<strong>常用軟體和遊戲能不能跑，一定會問。</strong></div></div>
+            <div class="op-card rx-sh rx-sh-you op-anim op-d5"><div class="rx-sh-ft"><b>等人翻譯</b></div><div class="op-body">極客在算 token，娛樂帳號在玩梗，中間<strong>沒有人把本機 AI 講成「對我的工作有什麼用」</strong>。</div><div class="rx-sh-tag">→ 這就是門市的位置</div></div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>來源：Pandora Culture Listening「台灣市場 NVIDIA RTX AI PC 消費者心態與競品比較研究」· 2026-09-16 → 12-12 · 引用 329 篇</span>
+        <span class="pg">10 / 30</span>
     </div>
 </div>
 
@@ -4639,21 +4901,44 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>來源：Pandora 社群聆聽 · 台灣 · 2025-11 → 2026-10 · 引號內為網友常見說法的整理</span>
-        <span class="pg">08 / 21</span>
+        <span class="pg">11 / 30</span>
     </div>
 </div>
 
 
-<div class="slide fc-slide" data-slide="ch_local">
+<div class="slide fc-slide" data-slide="ch_sell">
     <div class="fc-stage">
-        <div class="fc-eyebrow op-anim op-d1">PART 02 · 12′</div>
-        <h2 class="fc-title op-anim op-d2">一句話講清楚<br><span>地端 AI</span></h2>
+        <div class="fc-eyebrow op-anim op-d1">PART 02 · 15′</div>
+        <h2 class="fc-title op-anim op-d2">怎麼賣<br><span>RTX AI PC</span></h2>
         <div class="fc-bar op-anim op-d3"></div>
-        <div class="ws-fc-sub op-anim op-d3">先看一個真實案例：雲端說 NO 的時候</div>
+        <div class="ws-fc-sub op-anim op-d3">同一台機器，對三種人是三種東西</div>
     </div>
     <div class="meta fc-meta">
         <span>NVIDIA RTX Spark Workshop · PART 02</span>
-        <span class="pg">09 / 21</span>
+        <span class="pg">12 / 30</span>
+    </div>
+</div>
+
+
+<div class="slide op" data-slide="calib">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">換個說法 · 根據 Pandora 報告</div>
+            <h2 class="op-title">同一件事，<span class="g">換個說法客人就聽進去</span></h2>
+        </div>
+        <div class="rx-cal op-anim op-d2">
+            <div class="rx-cal-h"><span>以前常說</span><span></span><span>改成這樣說</span><span>因為客人⋯</span></div>
+            <div class="op-card rx-cal-r"><s>「這台是 AI PC，算力很高」</s><i>→</i><b>「你平常做什麼？我用這台現場做給你看」</b><small>對標籤沒感覺，要看用途</small></div>
+            <div class="op-card rx-cal-r"><s>「什麼都能做，旗艦全能」</s><i>→</i><b>「你常用哪些軟體？我們現在打開試」</b><small>會驗相容性，講滿會被打臉</small></div>
+            <div class="op-card rx-cal-r"><s>「一定比 Mac 強」</s><i>→</i><b>「先說你要做什麼：生圖、算圖、跑模型，交給 RTX」</b><small>硬比續航，只會變成規格戰</small></div>
+            <div class="op-card rx-cal-r"><s>「貴有貴的道理」</s><i>→</i><b>「我們算一下：你每個月 AI 訂閱、外包花多少？」</b><small>用回本在想事情</small></div>
+            <div class="op-card rx-cal-r"><s>「資料很安全」</s><i>→</i><b>「客戶名單、合約、商品照，在這台處理，不用上傳」</b><small>抽象的安全沒感覺，要具體</small></div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 換個說法 · 依據 Pandora 報告的機會與風險建議整理</span>
+        <span class="pg">13 / 30</span>
     </div>
 </div>
 
@@ -4699,7 +4984,7 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>On-Prem AIOS — Why on-prem · Cloud blocks, local controls, hybrid wins</span>
-        <span class="pg">10 / 21</span>
+        <span class="pg">14 / 30</span>
     </div>
 </div>
 
@@ -4720,21 +5005,129 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>NVIDIA RTX Spark Workshop · 地端 AI 的三個好處</span>
-        <span class="pg">11 / 21</span>
+        <span class="pg">15 / 30</span>
+    </div>
+</div>
+
+
+<div class="slide op" data-slide="segments">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">三種客人 · Pandora 受眾分析</div>
+            <h2 class="op-title">RTX AI PC，<span class="g">對三種人是三種東西</span></h2>
+        </div>
+        <div class="rx-seg">
+            <div class="op-card rx-seg-col ws-c2 op-anim op-d2">
+                <div class="rx-seg-h"><span class="ws-ico">🏢</span><b>企業</b><em>契合度 中</em></div>
+                <div class="rx-seg-k">在意</div>
+                <div class="rx-seg-care">客戶資料會不會外流 · 每人每月的雲端 AI 費用 · 買來會不會變成昂貴的文書機</div>
+                <div class="rx-seg-is">「客戶資料<br>不出公司的 AI」</div>
+                <div class="rx-seg-no"><span>別踩</span>別說「全公司都配旗艦筆電」── 先推一台<b>共用工作站</b></div>
+            </div>
+            <div class="op-card rx-seg-col ws-c1 op-anim op-d3">
+                <div class="rx-seg-h"><span class="ws-ico">🎨</span><b>創作者</b><em>契合度 高</em></div>
+                <div class="rx-seg-k">在意</div>
+                <div class="rx-seg-care">交件時間 · 生圖要排隊 · 素材一大就卡</div>
+                <div class="rx-seg-is">「把等待時間，<br>換成接單產能」</div>
+                <div class="rx-seg-no"><span>別踩</span>別硬比輕薄續航 ── 比他每天<b>最花時間的出圖、算圖</b></div>
+            </div>
+            <div class="op-card rx-seg-col ws-c3 op-anim op-d4">
+                <div class="rx-seg-h"><span class="ws-ico">🧪</span><b>AI 玩家</b><em>契合度 最高</em></div>
+                <div class="rx-seg-k">在意</div>
+                <div class="rx-seg-care">記憶體夠不夠大 · 能跑多大的模型 · 多久回本</div>
+                <div class="rx-seg-is">「自己的模型，<br>自己的算力」</div>
+                <div class="rx-seg-no"><span>別踩</span>別包裝、別避談價格和相容 ── <b>讓他自己上手測</b></div>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>來源：Pandora Culture Listening 受眾匹配（企業 中等偏保守、創作者 高、AI 玩家 最高）· 台灣 · 2026-09-16 → 12-12</span>
+        <span class="pg">16 / 30</span>
+    </div>
+</div>
+
+
+<div class="slide op" data-slide="scenes">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">兩種機器 · 兩種場景</div>
+            <h2 class="op-title">筆電<span class="g">帶著走</span>，桌機<span class="g">放著跑</span></h2>
+        </div>
+        <div class="rx-sc">
+            <div class="op-card rx-sc-col ws-c1 op-anim op-d2">
+                <div class="rx-sc-h"><span class="ws-ico">💻</span><div><b>RTX AI 筆電 · 帶著走</b><small>業務、接案者、學生、要做示範的人</small></div></div>
+                <ul>
+                    <li><b>在客戶面前</b>現場改提案、生圖給他看</li>
+                    <li><b>出差、沒網路</b>也能處理機密文件</li>
+                    <li><b>展場、門市</b>隨時拿出來示範</li>
+                </ul>
+            </div>
+            <div class="op-card rx-sc-col ws-c2 op-anim op-d3">
+                <div class="rx-sc-h"><span class="ws-ico">🖥️</span><div><b>RTX 桌機、工作站 · 放著跑</b><small>工作室、公司、重度玩家</small></div></div>
+                <ul>
+                    <li><b>下班前丟一批</b>早上收成品：生圖、算圖、做影片</li>
+                    <li><b>公司共用一台</b>內部文件問答，資料不出公司</li>
+                    <li><b>AI 助理 24 小時待命</b>顯卡想升級，也能自己配</li>
+                </ul>
+            </div>
+            <div class="op-card rx-sc-both op-anim op-d4">
+                <span class="ws-ico">🔗</span>
+                <div><b>兩台一起用：人在外面用手機或筆電交辦，辦公室的電腦做完。</b><small>台灣網友已經這樣用：用手機交辦 AI 助理，遙控辦公室電腦把影片做完。我們的好肖嗎產線，也是放著跑。</small></div>
+            </div>
+        </div>
+        <div class="op-tagline op-anim op-d5">客人開口後的第二個問題：<strong>「你要帶著走，還是放著跑？」</strong></div>
+    </div>
+    <div class="meta op-meta">
+        <span>場景依據：Pandora 報告建議（桌機放著跑、輕薄機帶著走；企業先推共用工作站）與台灣網友的實際用法</span>
+        <span class="pg">17 / 30</span>
+    </div>
+</div>
+
+
+<div class="slide op" data-slide="matrix">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">選位表 · 三種人 × 兩種機器</div>
+            <h2 class="op-title">先問兩題，<span class="g">就知道要示範什麼</span></h2>
+        </div>
+        <div class="rx-mx op-anim op-d2">
+            <div class="rx-mx-q"><span>Q1</span>「你平常拿電腦做什麼？」</div>
+            <div class="rx-mx-hd ws-c1"><span>Q2</span>💻 帶著走 · 筆電</div>
+            <div class="rx-mx-hd ws-c2"><span>Q2</span>🖥️ 放著跑 · 桌機</div>
+
+            <div class="rx-mx-row"><span class="ws-ico">🏢</span><b>企業</b></div>
+            <div class="op-card rx-mx-c"><b>業務外勤</b><p>拔掉網路，現場摘要一份合約</p></div>
+            <div class="op-card rx-mx-c"><b>公司共用 AI</b><p>把內部 FAQ 丟進去，當場問答</p></div>
+
+            <div class="rx-mx-row"><span class="ws-ico">🎨</span><b>創作者</b></div>
+            <div class="op-card rx-mx-c"><b>在客戶面前改稿</b><p>商品照 → 情境圖，當場改（示範 B）</p></div>
+            <div class="op-card rx-mx-c"><b>下班丟一批、早上收</b><p>給他看好肖嗎：兩個月 1,100+ 則內容</p></div>
+
+            <div class="rx-mx-row"><span class="ws-ico">🧪</span><b>AI 玩家</b></div>
+            <div class="op-card rx-mx-c"><b>隨身跑模型、寫程式</b><p>不用你講，讓他自己開模型試</p></div>
+            <div class="op-card rx-mx-c"><b>24 小時的 AI 助理</b><p>用手機交辦一件事，回來看成品</p></div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 選位表 · 每一格的示範，開場前都要在現場機器上先跑過</span>
+        <span class="pg">18 / 30</span>
     </div>
 </div>
 
 
 <div class="slide fc-slide" data-slide="ch_demo">
     <div class="fc-stage">
-        <div class="fc-eyebrow op-anim op-d1">PART 03 · 22′ · 現場實機</div>
+        <div class="fc-eyebrow op-anim op-d1">PART 03 · 27′ · 現場實機</div>
         <h2 class="fc-title op-anim op-d2">三分鐘<br><span>做給他看</span></h2>
         <div class="fc-bar op-anim op-d3"></div>
         <div class="ws-fc-sub op-anim op-d3">一個公式，三種客人</div>
     </div>
     <div class="meta fc-meta">
         <span>NVIDIA RTX Spark Workshop · PART 03</span>
-        <span class="pg">12 / 21</span>
+        <span class="pg">19 / 30</span>
     </div>
 </div>
 
@@ -4757,7 +5150,7 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>NVIDIA RTX Spark Workshop · 三分鐘示範公式</span>
-        <span class="pg">13 / 21</span>
+        <span class="pg">20 / 30</span>
     </div>
 </div>
 
@@ -4766,7 +5159,7 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
     <div class="op-stage">
         <div class="op-head op-anim op-d1">
-            <div class="tag tag-green">示範 A · 小店老闆</div>
+            <div class="tag tag-green">示範 A · 企業：小店老闆</div>
             <h2 class="op-title">「幫我寫一篇<span class="g">新品貼文</span>」</h2>
         </div>
         <div class="rx-demo">
@@ -4786,7 +5179,7 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>NVIDIA RTX Spark Workshop · 示範 A：新品貼文 · 範例店家與內容為虛構</span>
-        <span class="pg">14 / 21</span>
+        <span class="pg">21 / 30</span>
     </div>
 </div>
 
@@ -4795,7 +5188,7 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
     <div class="op-stage">
         <div class="op-head op-anim op-d1">
-            <div class="tag tag-green">示範 B · 網拍、品牌小編</div>
+            <div class="tag tag-green">示範 B · 創作者：網拍、品牌小編</div>
             <h2 class="op-title">「商品照，<span class="g">變成情境圖和短影音</span>」</h2>
         </div>
         <div class="rx-demo">
@@ -4818,7 +5211,7 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>NVIDIA RTX Spark Workshop · 示範 B：情境圖＋短影音分鏡</span>
-        <span class="pg">15 / 21</span>
+        <span class="pg">22 / 30</span>
     </div>
 </div>
 
@@ -4846,7 +5239,51 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>NVIDIA RTX Spark Workshop · 示範 C：一頁式網站 · 範例為虛構品牌「山嵐茶研所」</span>
-        <span class="pg">16 / 21</span>
+        <span class="pg">23 / 30</span>
+    </div>
+</div>
+
+
+<div class="slide op ws-poll" data-slide="roleplay">
+    <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-orange">互動 · 現場演練 📸</div>
+            <h2 class="op-title">你出題，<span class="o">我三分鐘做給你看</span></h2>
+        </div>
+        <div class="ws-group">
+            <div class="op-card ws-task op-anim op-d2">
+                <div class="op-label">規則</div>
+                <ol>
+                    <li>請一位上台當<b>「客人」</b>，出一個你在店裡真的遇過的需求</li>
+                    <li>先說一句：<b>「我是＿＿，平常用電腦做＿＿」</b></li>
+                    <li>我照<b>問 → 做 → 帶走</b>，用這台現場示範</li>
+                    <li>時間到，全場舉手：<b>如果你是客人，你會買嗎？</b> ✋</li>
+                </ol>
+            </div>
+            <div class="ws-timer-wrap op-anim op-d3">
+                <div class="ws-timer" data-sec="180" title="點一下暫停／繼續，雙擊重來">03:00</div>
+                <small>點一下暫停／繼續 · 雙擊重來</small>
+            </div>
+        </div>
+    </div>
+    <div class="meta op-meta">
+        <span>NVIDIA RTX Spark Workshop · 現場演練</span>
+        <span class="pg">24 / 30</span>
+    </div>
+</div>
+
+
+<div class="slide fc-slide" data-slide="ch_collab">
+    <div class="fc-stage">
+        <div class="fc-eyebrow op-anim op-d1">PART 04 · 44′</div>
+        <h2 class="fc-title op-anim op-d2">跟 Accucrazy<br><span>一起做</span></h2>
+        <div class="fc-bar op-anim op-d3"></div>
+        <div class="ws-fc-sub op-anim op-d3">你把機器賣進去，我們讓它在客人手上動起來</div>
+    </div>
+    <div class="meta fc-meta">
+        <span>NVIDIA RTX Spark Workshop · PART 04</span>
+        <span class="pg">25 / 30</span>
     </div>
 </div>
 
@@ -4855,7 +5292,7 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
     <div class="op-stage">
         <div class="op-head op-anim op-d1">
-            <div class="tag tag-green">給做生意的客人看 · 好肖嗎 @accubabies · 2026/10/12 開播 → 12/12</div>
+            <div class="tag tag-green">我們自己就這樣用 · 好肖嗎 @accubabies · 2026/10/12 開播 → 12/12</div>
             <h2 class="op-title">一台地端電腦，<span class="g">兩個月超過 34 萬次觀看</span></h2>
         </div>
         <div class="rs-wrap">
@@ -4887,37 +5324,36 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>成績來自我們自己的地端產線（不是 RTX Spark 實測）· YouTube 12/12 頻道頁 · IG、Threads 12/03 抓取</span>
-        <span class="pg">17 / 21</span>
+        <span class="pg">26 / 30</span>
     </div>
 </div>
 
 
-<div class="slide op ws-poll" data-slide="roleplay">
+<div class="slide op" data-slide="collab">
     <div class="bg-image" style="background-image: url('../img/anim_backdrop.jpg');"></div>
     <div class="op-stage">
         <div class="op-head op-anim op-d1">
-            <div class="tag tag-orange">互動 · 現場演練 📸</div>
-            <h2 class="op-title">你出題，<span class="o">我三分鐘做給你看</span></h2>
+            <div class="tag tag-violet">合作 · Accucrazy × The Pocket Company</div>
+            <h2 class="op-title">通路夥伴，<span class="v">四種方式跟 Accucrazy 一起做</span></h2>
         </div>
-        <div class="ws-group">
-            <div class="op-card ws-task op-anim op-d2">
-                <div class="op-label">規則</div>
-                <ol>
-                    <li>請一位上台當<b>「客人」</b>，出一個你在店裡真的遇過的需求</li>
-                    <li>先說一句：<b>「我是＿＿，平常用電腦做＿＿」</b></li>
-                    <li>我照<b>問 → 做 → 帶走</b>，用這台現場示範</li>
-                    <li>時間到，全場舉手：<b>如果你是客人，你會買嗎？</b> ✋</li>
-                </ol>
-            </div>
-            <div class="ws-timer-wrap op-anim op-d3">
-                <div class="ws-timer" data-sec="180" title="點一下暫停／繼續，雙擊重來">03:00</div>
-                <small>點一下暫停／繼續 · 雙擊重來</small>
-            </div>
+        <div class="rx-co">
+            <div class="op-card rx-co-c ws-c3 op-anim op-d2"><div class="ws-ico">🔎</div><div><div class="op-name">Pandora 客人報告</div><div class="op-body">你的區域、你的品類，客人最近在問什麼 ── <strong>就像今天這份</strong>。進貨、檔期、話術跟著調。</div></div></div>
+            <div class="op-card rx-co-c ws-c1 op-anim op-d3"><div class="ws-ico">🎬</div><div><div class="op-name">門市示範包</div><div class="op-body">AI 用途菜單（每一格都實機跑過）、示範腳本、話術卡、門市短影音。<strong>用我們自己的地端產線做。</strong></div></div></div>
+            <div class="op-card rx-co-c ws-c2 op-anim op-d4"><div class="ws-ico">🧑‍🏫</div><div><div class="op-name">示範日、工作坊</div><div class="op-body">到門市、到你的企業客戶，<strong>帶客人現場做出成品</strong> ── 做完，就是成交的開始。</div></div></div>
+            <div class="op-card rx-co-c ws-c3 op-anim op-d5"><div class="ws-ico">🏢</div><div><div class="op-name">企業客戶一起導入</div><div class="op-body">你交付機器，我們把 AI 員工裝進去：看見市場、生成內容、投放廣告 ── <strong>機器和 AI 一起交付</strong>。</div></div></div>
+        </div>
+        <div class="rx-co-steps op-anim op-d5">
+            <span class="rx-co-lab">從小地方開始</span>
+            <div><b>① 今天</b>掃 QR，帶走話術卡</div>
+            <i>→</i>
+            <div><b>② 一個月內</b>挑一家門市辦示範日，我們帶腳本和素材</div>
+            <i>→</i>
+            <div><b>③ 之後</b>定期客人報告，企業客戶一起談</div>
         </div>
     </div>
     <div class="meta op-meta">
-        <span>NVIDIA RTX Spark Workshop · 現場演練</span>
-        <span class="pg">18 / 21</span>
+        <span>The Pocket Company：Accucrazy 的 AI Agent 團隊 · A TurnCloud Company · 6870.TW</span>
+        <span class="pg">27 / 30</span>
     </div>
 </div>
 
@@ -4930,16 +5366,16 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
             <h2 class="op-title">客人這樣問，<span class="v">你這樣回</span></h2>
         </div>
         <div class="rx-faq">
-            <div class="op-card rx-qa op-anim op-d2"><div class="rx-q">「我用 ChatGPT 就好了吧？」</div><div class="rx-a"><b>兩個都用。</b>雲端適合做成品；商品照、客戶資料、要大量跑的，放在本機。</div></div>
-            <div class="op-card rx-qa op-anim op-d2"><div class="rx-q">「AI PC 是不是智商稅？」</div><div class="rx-a"><b>不用信我，給我三分鐘。</b>用你的題目，現場做一個給你看。</div></div>
-            <div class="op-card rx-qa op-anim op-d3"><div class="rx-q">「這是業配吧？」</div><div class="rx-a"><b>那你出題。</b>題目你決定，做得出來你再考慮。</div></div>
-            <div class="op-card rx-qa op-anim op-d3"><div class="rx-q">「跟一般筆電差在哪？」</div><div class="rx-a"><b>AI 可以住在這台裡。</b>不用全部丟上網，資料留在你手上。規格細節，請看官方資料。</div></div>
-            <div class="op-card rx-qa op-anim op-d4"><div class="rx-q">「這麼貴，值得嗎？」</div><div class="rx-a"><b>我們一起算。</b>你現在每個月花多少在 AI 訂閱、外包做圖做影片？</div></div>
+            <div class="op-card rx-qa op-anim op-d2"><div class="rx-q">「跟一般筆電差在哪？」</div><div class="rx-a"><b>AI 可以住在這台裡。</b>不用全部丟上網，資料留在你手上。規格細節，請看官方資料。</div></div>
+            <div class="op-card rx-qa op-anim op-d2"><div class="rx-q">「智商稅吧？業配吧？」</div><div class="rx-a"><b>你出題，給我三分鐘。</b>題目你決定，現場做給你看。</div></div>
+            <div class="op-card rx-qa op-anim op-d3"><div class="rx-q">「我用 ChatGPT 就好了吧？」</div><div class="rx-a"><b>兩個都用。</b>雲端做成品；客戶資料、要大量跑的，放在本機。</div></div>
+            <div class="op-card rx-qa op-anim op-d3"><div class="rx-q">「這麼貴，值得嗎？」</div><div class="rx-a"><b>我們一起算。</b>你現在每個月花多少在 AI 訂閱、外包做圖做影片？</div></div>
+            <div class="op-card rx-qa op-anim op-d4"><div class="rx-q">「筆電好，還是桌機好？」</div><div class="rx-a"><b>你要帶著走，還是放著跑？</b>帶著走選筆電；整晚跑、全公司一起用，選桌機。</div></div>
         </div>
     </div>
     <div class="meta op-meta">
         <span>NVIDIA RTX Spark Workshop · 五句話術 · 規格與價格以 NVIDIA 與品牌官方資料為準</span>
-        <span class="pg">19 / 21</span>
+        <span class="pg">28 / 30</span>
     </div>
 </div>
 
@@ -4952,26 +5388,28 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
             <h2 class="op-title">三件事，<span class="g">明天站櫃就能用</span></h2>
         </div>
         <div class="ws-recap">
-            <div class="op-card ws-c1 op-anim op-d2"><em>①</em><div class="op-name">三分鐘示範</div><div class="op-body"><strong>不講規格，做一個東西給他。</strong></div><div class="ws-code">問：平常用電腦做什麼？
+            <div class="op-card ws-c3 op-anim op-d2"><em>①</em><div class="op-name">先問兩題</div><div class="op-body"><strong>聽懂他是誰，再決定做什麼。</strong></div><div class="ws-code">做什麼？
+→ 企業／創作者／AI 玩家
+
+帶著走？→ 筆電
+放著跑？→ 桌機</div></div>
+            <div class="op-card ws-c1 op-anim op-d2"><em>②</em><div class="op-name">三分鐘示範</div><div class="op-body"><strong>不講規格，做一個東西給他。</strong></div><div class="ws-code">問：平常用電腦做什麼？
 做：用他的題目現場做
-帶走：成品傳到他手機</div></div>
-            <div class="op-card ws-c2 op-anim op-d2"><em>②</em><div class="op-name">地端 AI 三件事</div><div class="op-body"><strong>「AI 住在你的電腦裡。」</strong></div><div class="ws-code">🔒 資料不出門
-💰 跑越多，越划算
-✋ 不會被說 NO
+帶走：成品傳到他手機
 
 雲端做成品
 本機做保密和量產</div></div>
-            <div class="op-card ws-c3 op-anim op-d3"><em>③</em><div class="op-name">五句話術</div><div class="op-body"><strong>每一句都把球丟回給示範。</strong></div><div class="ws-code">ChatGPT？→ 兩個都用
-智商稅？→ 給我三分鐘
-業配吧？→ 那你出題
-差在哪？→ AI 住在這台
-值得嗎？→ 我們一起算</div></div>
-            <div class="op-card ws-qr op-anim op-d4"><img src="img/qr-card.png" alt="話術卡 QR code"><b>掃描帶走話術卡</b><small>三支腳本＋五句話術</small></div>
+            <div class="op-card ws-c2 op-anim op-d3"><em>③</em><div class="op-name">五句話術</div><div class="op-body"><strong>每一句都把球丟回給示範。</strong></div><div class="ws-code">差在哪？→ AI 住在這台
+智商稅？→ 你出題
+ChatGPT？→ 兩個都用
+值得嗎？→ 一起算
+筆電桌機？→ 走或跑</div></div>
+            <div class="op-card ws-qr op-anim op-d4"><img src="img/qr-card.png" alt="話術卡 QR code"><b>掃描帶走話術卡</b><small>選位表＋三支腳本＋五句話術</small></div>
         </div>
     </div>
     <div class="meta op-meta">
         <span>NVIDIA RTX Spark Workshop · 通路夥伴場</span>
-        <span class="pg">20 / 21</span>
+        <span class="pg">29 / 30</span>
     </div>
 </div>
 
@@ -4981,13 +5419,13 @@ body:has(.slide[data-slide="cover"].active) .brand-corner { display: none; }
     <div class="op-stage ws-thanks-stage">
         <div class="tag tag-green op-anim op-d1">Q&amp;A · 大合照 📸</div>
         <h2 class="ws-thanks-title op-anim op-d2">謝謝大家！<br><span>來張大合照</span></h2>
-        <div class="ws-thanks-course op-anim op-d3">AI PC 到底能幹嘛？三分鐘，用 RTX Spark 做給客人看</div>
+        <div class="ws-thanks-course op-anim op-d3">AI PC 到底能幹嘛？先聽懂客人，再用 RTX 做給他看</div>
         <div class="ws-thanks-meta op-anim op-d3">NVIDIA RTX Spark Workshop · 通路夥伴場 · 講者 Ian Wu · Accucrazy / The Pocket Company</div>
         <div class="ws-thanks-ig op-anim op-d4"><img src="img/ig-qr.png" alt="Instagram @accucrazy.eth QR code"><div><b>@accucrazy.eth</b><small>追蹤 Ian 的 Instagram</small></div></div>
     </div>
     <div class="meta op-meta">
         <span>NVIDIA RTX Spark Workshop · Thank you</span>
-        <span class="pg">21 / 21</span>
+        <span class="pg">30 / 30</span>
     </div>
 </div>
 
