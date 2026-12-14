@@ -1,0 +1,60 @@
+/* beauty-ai: slides added for the 美業 AI 輿情 talk (bt- prefix); everything else comes from the canonical deck + mt.css */
+.bt-listen { flex: 1; min-height: 0; display: grid; grid-template-columns: 0.78fr 1.6fr; gap: 2.4cqh; margin-top: 2.6cqh; align-items: stretch; }
+.bt-count { display: flex; flex-direction: column; justify-content: center; padding: 3cqh; }
+.bt-n { font-family: 'JetBrains Mono', monospace; font-size: 10cqh; font-weight: 800; color: var(--cyan); line-height: 1; }
+.bt-n small { font-family: 'Noto Sans TC', sans-serif; font-size: 3.2cqh; color: var(--dim); margin-left: 0.8cqh; font-weight: 700; }
+.bt-count p { font-size: 2.6cqh; line-height: 1.55; color: var(--dim); margin: 1.8cqh 0; }
+.bt-note { font-size: 3cqh; font-weight: 900; color: var(--text); border-top: 1px solid var(--border); padding-top: 1.6cqh; line-height: 1.4; }
+.bt-posts { display: grid; grid-template-columns: 1fr 1fr; gap: 1.8cqh; min-height: 0; }
+.bt-post { background: var(--card); border: 1px solid var(--border-soft); border-radius: 16px; box-shadow: var(--shadow-sm); padding: 2cqh 2.4cqh; display: flex; flex-direction: column; gap: 1.1cqh; min-width: 0; }
+.bt-post b { align-self: flex-start; font-size: 2.1cqh; font-weight: 900; padding: 0.3cqh 1.2cqh; border-radius: 999px; }
+.bt-post b.t-c { background: var(--cyan-bg); color: #0e7490; } .bt-post b.t-o { background: var(--orange-bg); color: #b45309; }
+.bt-post b.t-p { background: var(--pink-bg); color: #be185d; } .bt-post b.t-g { background: var(--green-bg); color: #047857; }
+.bt-post p { font-size: 3.2cqh; font-weight: 700; line-height: 1.45; color: var(--text); margin: 0; flex: 1; }
+.bt-post em { font-style: normal; font-family: 'JetBrains Mono', monospace; font-size: 2.2cqh; color: #e11d48; font-weight: 700; }
+
+.bt-meme { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.55fr 1fr; gap: 2.4cqh; margin-top: 2.6cqh; align-items: stretch; }
+.bt-tl { display: flex; flex-direction: column; justify-content: space-evenly; padding: 1.2cqh 2.6cqh; }
+.bt-row { display: grid; grid-template-columns: 8.5cqh 1fr 12cqh; column-gap: 1.6cqh; row-gap: 0.9cqh; padding: 1.5cqh 0; border-bottom: 1px solid var(--border-soft); align-items: center; }
+.bt-row:last-child { border-bottom: 0; }
+.bt-row span { grid-row: 1 / 3; align-self: start; font-family: 'JetBrains Mono', monospace; font-weight: 800; font-size: 2.3cqh; color: #d97706; padding-top: 0.3cqh; }
+.bt-row p { grid-column: 2 / 4; margin: 0; font-size: 2.45cqh; font-weight: 700; line-height: 1.4; color: var(--text); }
+.bt-row i { display: block; height: 2.2cqh; border-radius: 6px; background: linear-gradient(90deg, var(--orange), var(--orange-light)); width: calc(var(--w) * 1%); min-width: 0.5cqh; }
+.bt-row em { font-style: normal; font-family: 'JetBrains Mono', monospace; font-weight: 800; font-size: 2.3cqh; color: #e11d48; text-align: right; }
+.bt-row.hot p { font-size: 2.75cqh; font-weight: 900; }
+.bt-row.late span, .bt-row.late em { color: var(--dark); }
+.bt-row.late p { color: var(--dim); font-weight: 500; } .bt-row.late p b { color: var(--text); font-weight: 900; }
+.bt-side { margin-top: 0; justify-content: center; }
+
+.bt-deal { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.6fr 0.84fr; gap: 2.4cqh; margin-top: 2.4cqh; }
+.bt-deal figure { margin: 0; display: flex; flex-direction: column; min-height: 0; gap: 1.2cqh; }
+.bt-deal img { flex: 1; min-height: 0; width: 100%; object-fit: cover; border-radius: 16px; box-shadow: var(--shadow-md); }
+.bt-deal figcaption { font-size: 2cqh; color: var(--dim); }
+.bt-deal figcaption b { display: block; font-size: 2.8cqh; color: var(--text); font-weight: 900; }
+
+.bt-three { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.2cqh; margin-top: 3.4cqh; align-items: stretch; }
+.bt-k { padding: 3.6cqh 3.2cqh; display: flex; flex-direction: column; justify-content: center; gap: 2cqh; }
+.bt-k span { align-self: flex-start; font-size: 2.8cqh; font-weight: 900; color: #047857; background: var(--green-bg); padding: 0.4cqh 1.4cqh; border-radius: 999px; }
+.bt-k b { font-size: 4.8cqh; font-weight: 900; color: var(--text); line-height: 1.25; }
+.bt-k p { font-size: 2.9cqh; line-height: 1.6; color: var(--dim); margin: 0; }
+.bt-steps { display: flex; align-items: center; gap: 1.4cqh; margin: 3cqh 0 1cqh; }
+.bt-steps > div { flex: 1; background: var(--green-bg); border: 1px solid #a7f3d0; border-radius: 14px; padding: 2.2cqh 2.2cqh; font-size: 2.9cqh; font-weight: 800; color: var(--text); display: flex; align-items: center; gap: 1.2cqh; }
+.bt-steps i { font-style: normal; font-family: 'JetBrains Mono', monospace; width: 4.6cqh; height: 4.6cqh; border-radius: 50%; background: var(--green); color: #fff; display: grid; place-items: center; font-size: 2.5cqh; flex: none; }
+.bt-steps u, .bt-flow u { text-decoration: none; color: var(--dark); font-size: 3.2cqh; }
+
+.bt-flow { display: flex; align-items: center; gap: 1.2cqh; margin: 3.6cqh 0; flex-wrap: wrap; }
+.bt-flow span { font-size: 3cqh; font-weight: 900; padding: 1.2cqh 2.2cqh; border-radius: 14px; background: var(--card); border: 1px solid var(--border); box-shadow: var(--shadow-sm); color: var(--text); }
+.bt-flow span.me { background: var(--green); color: #fff; border-color: var(--green); }
+
+.bt-bars { display: flex; flex-direction: column; justify-content: space-evenly; padding: 1.6cqh 2.6cqh; }
+.bt-bars-h, .bt-bar { display: grid; grid-template-columns: 8cqh 19cqh 1fr 10cqh; gap: 1.4cqh; align-items: center; }
+.bt-bars-h { font-family: 'JetBrains Mono', monospace; font-size: 1.5cqh; color: var(--dim-2, #64748b); letter-spacing: 1px; padding-bottom: 0.8cqh; border-bottom: 2px solid var(--border); }
+.bt-bars-h span:last-child { text-align: right; }
+.bt-bar { padding: 0.75cqh 0; border-bottom: 1px solid var(--border-soft); }
+.bt-bar:last-child { border-bottom: 0; }
+.bt-bar span { font-family: 'JetBrains Mono', monospace; font-size: 2cqh; font-weight: 800; color: var(--dark); }
+.bt-bar b { font-size: 2.3cqh; font-weight: 700; color: var(--dim); }
+.bt-bar i { display: block; height: 2.4cqh; border-radius: 0 4px 4px 0; background: #cbd5e1; width: calc(var(--w) * 1%); min-width: 0.5cqh; }
+.bt-bar em { font-style: normal; font-family: 'JetBrains Mono', monospace; font-size: 2.2cqh; font-weight: 800; color: var(--dim); text-align: right; }
+.bt-bar.on span { color: #d97706; } .bt-bar.on b { color: var(--text); font-weight: 900; }
+.bt-bar.on i { background: linear-gradient(90deg, var(--orange), var(--orange-light)); } .bt-bar.on em { color: var(--text); }
