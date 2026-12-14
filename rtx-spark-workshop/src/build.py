@@ -29,9 +29,11 @@ ORDER = [
     ("new", "spark_me"), ("new", "warmup"),
     # PART 01 Pandora: what it is, a year of volume, the mindset shifts, the three doubts
     ("new", "ch_mind"), ("new", "pandora"), ("new", "mind_volume"), ("new", "mind_shift"), ("new", "voices"),
-    # PART 02 calibrate the pitch: wording, local AI (cloud says NO, then three points), segments, scenes, matrix
-    ("new", "ch_sell"), ("new", "calib"), ("orig", 29), ("new", "local_three"),
-    ("new", "segments"), ("new", "scenes"), ("new", "matrix"),
+    # PART 02 Ian's own concepts: open source caught up (ACE Music, open-source volume, AI music),
+    # compute spreads to five creative fields, the edge is the desk, cloud says NO, compute sovereignty
+    # mapped to the three customer types, "does your agency have compute?"
+    ("new", "ch_sell"), ("new", "ace_board"), ("new", "os_volume"), ("new", "music_voice"),
+    ("new", "five_fields"), ("new", "edge_desk"), ("orig", 29), ("new", "sovereignty"), ("new", "agency"),
     # PART 03 demos and role play
     ("new", "ch_demo"), ("new", "demo_formula"), ("new", "demo_a"), ("new", "demo_b"), ("new", "demo_c"),
     ("new", "roleplay"),

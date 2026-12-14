@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RTX Spark 話術卡｜先聽懂客人，再做給他看</title>
+<title>RTX Spark 話術卡｜算力，走到書桌邊邊</title>
 <style>
 :root{--ink:#0f172a;--dim:#475569;--line:#e2e8f0;--bg:#f4f8ef;--green:#76b900;--green-d:#3f7300;--blue:#0ea5e9;--violet:#8b5cf6}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -30,7 +30,7 @@ dl div:last-child{border-bottom:0}
 dt{flex:0 0 auto;font-size:12px;font-weight:800;color:#fff;background:var(--ink);border-radius:999px;padding:2px 9px;height:fit-content;margin-top:3px}
 dd{flex:1}
 dd.close{font-weight:700}
-.prompt{position:relative;margin-top:12px;background:#0f172a;color:#e2e8f0;border-radius:14px;padding:16px 14px 14px;font-size:14.5px;white-space:pre-wrap;line-height:1.75}
+.prompt{position:relative;margin-top:12px;background:#0f172a;color:#e2e8f0;border-radius:14px;padding:42px 14px 14px;font-size:14.5px;white-space:pre-wrap;line-height:1.75}
 .prompt mark{background:rgba(163,230,53,.2);color:#d9f99d;border-radius:4px;padding:0 3px}
 .copy{position:absolute;top:10px;right:10px;font:inherit;font-size:12px;font-weight:800;border:0;border-radius:999px;padding:5px 12px;background:#fff;color:var(--ink);cursor:pointer}
 .copy.done{background:var(--green);color:#fff}
@@ -49,58 +49,35 @@ ul.pts b{color:var(--ink)}
 .seg p{font-size:14.5px;color:var(--dim);margin-top:4px}
 .seg p.is{font-size:16px;font-weight:900;color:var(--green-d)}
 .seg p.no{font-size:13.5px}
-.mx{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px;font-size:14px}
-.mx>div{background:var(--bg);border-radius:10px;padding:8px 10px;color:var(--dim)}
-.mx>div b{display:block;color:var(--ink);font-size:14.5px}
-.mx .mh{background:var(--green);color:#fff;font-weight:800;text-align:center}
-.mx .mh:first-child{display:none}
-.mx .mh.b2{background:var(--blue)}
-.mx .mr{grid-column:1/3;background:transparent;color:var(--ink);font-weight:900;font-size:15px;padding:10px 2px 0}
-.say{display:flex;flex-direction:column;gap:2px;padding:10px 0;border-bottom:1px dashed var(--line)}
-.say:last-child{border-bottom:0}
-.say s{font-size:13.5px;color:#64748b;text-decoration-color:#e11d48}
-.say b{font-size:15.5px}
 footer{margin-top:30px;text-align:center;color:var(--dim);font-size:13px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="eyebrow">NVIDIA RTX SPARK · 通路夥伴場</div>
-  <h1>RTX Spark 話術卡：<br>先聽懂客人，再做給他看</h1>
-  <p class="lede">站櫃前看一遍就好。先問兩題，對照選位表決定示範什麼；示範用的 prompt 按右上角「複製」，把【　】換成客人給你的題目。</p>
-  <nav><a href="#ask">先問兩題</a><a href="#matrix">選位表</a><a href="#say">換個說法</a><a href="#formula">示範公式</a><a href="#local">地端 AI 三件事</a><a href="#a">腳本 A</a><a href="#b">腳本 B</a><a href="#c">腳本 C</a><a href="#faq">五句話術</a></nav>
+  <h1>RTX Spark 話術卡：<br>算力，走到書桌邊邊</h1>
+  <p class="lede">站櫃前看一遍就好。一個說法：算力主權，對三種客人各講一句；示範用的 prompt 按右上角「複製」，把【　】換成客人給你的題目。</p>
+  <nav><a href="#sov">算力主權</a><a href="#edge">書桌邊邊</a><a href="#formula">示範公式</a><a href="#a">腳本 A</a><a href="#b">腳本 B</a><a href="#c">腳本 C</a><a href="#faq">五句話術</a></nav>
 
-  <section class="card v" id="ask">
-    <h2><span class="n">先問兩題</span>聽懂他是誰，再決定做什麼</h2>
-    <div class="steps">
-      <div class="step"><b>Q1</b><div>「你平常拿電腦做什麼？」<small>聽出他是企業、創作者，還是 AI 玩家。</small></div></div>
-      <div class="step"><b>Q2</b><div>「你要帶著走，還是放著跑？」<small>帶著走 → 筆電；整晚跑、全公司一起用 → 桌機、工作站。</small></div></div>
-    </div>
+  <section class="card v" id="sov">
+    <h2><span class="n">算力主權</span>對三種客人，各講一句</h2>
     <div class="seg">
-      <div><h3>🏢 企業</h3><p>在意：客戶資料外流、每月雲端 AI 費用、買來變昂貴文書機</p><p class="is">「客戶資料不出公司的 AI」</p><p class="no">別踩：別說全公司都配旗艦筆電，先推一台共用工作站</p></div>
-      <div><h3>🎨 創作者</h3><p>在意：交件時間、生圖排隊、素材一大就卡</p><p class="is">「把等待時間，換成接單產能」</p><p class="no">別踩：別硬比輕薄續航，比他最花時間的出圖、算圖</p></div>
-      <div><h3>🧪 AI 玩家</h3><p>在意：記憶體夠不夠大、能跑多大的模型、多久回本</p><p class="is">「自己的模型，自己的算力」</p><p class="no">別踩：別包裝、別避談價格和相容，讓他自己上手測</p></div>
+      <div><h3>🔒 素材是我的 → 🏢 企業</h3><p class="is">「客戶名單、合約、商品照，在這台處理，不出公司。」</p><p>Pandora：企業開始縮減外部 AI 額度，改用本地、開源模型。</p><p class="no">別踩：別說全公司都配旗艦筆電，先推一台共用工作站</p></div>
+      <div><h3>⚡ 算力是我的 → 🎨 創作者</h3><p class="is">「一次買斷，跑越多越便宜。」</p><p>Pandora：付費雲端「明明沒要多難的指令，一直被擋」；會玩的人一首歌生幾十版再挑。</p><p class="no">別踩：別硬比輕薄續航，比他最花時間的出圖、算圖</p></div>
+      <div><h3>🧠 能力是我的 → 🧪 AI 玩家</h3><p class="is">「模型版本自己釘，沒人能一夕收回。」</p><p>Pandora：網友已經在問「未來下載開源 AI，得過 KYC 嗎？」</p><p class="no">別踩：別包裝、別避談價格和相容，讓他自己上手測</p></div>
     </div>
+    <div class="note">誠實講：雲端也很好用。<b>雲端驗證創意，地端量產交付</b> ── 兩個都用，才是正解。</div>
   </section>
 
-  <section class="card" id="matrix">
-    <h2><span class="n">選位表</span>三種人 × 兩種機器，各示範什麼</h2>
-    <p class="why">每一格的示範，開場前都要在現場那台機器上先跑過。</p>
-    <div class="mx">
-      <div class="mh"></div><div class="mh">💻 帶著走・筆電</div><div class="mh b2">🖥️ 放著跑・桌機</div>
-      <div class="mr">🏢 企業</div><div><b>業務外勤</b>拔掉網路，現場摘要一份合約</div><div><b>公司共用 AI</b>把內部 FAQ 丟進去，當場問答</div>
-      <div class="mr">🎨 創作者</div><div><b>在客戶面前改稿</b>商品照 → 情境圖，當場改（腳本 B）</div><div><b>下班丟一批、早上收</b>給他看好肖嗎：兩個月 1,100+ 則內容</div>
-      <div class="mr">🧪 AI 玩家</div><div><b>隨身跑模型、寫程式</b>不用你講，讓他自己開模型試</div><div><b>24 小時的 AI 助理</b>用手機交辦一件事，回來看成品</div>
-    </div>
-  </section>
-
-  <section class="card b" id="say">
-    <h2><span class="n">換個說法</span>同一件事，客人就聽進去</h2>
-    <div class="say"><s>「這台是 AI PC，算力很高」</s><b>「你平常做什麼？我用這台現場做給你看」</b></div>
-    <div class="say"><s>「什麼都能做，旗艦全能」</s><b>「你常用哪些軟體？我們現在打開試」</b></div>
-    <div class="say"><s>「一定比 Mac 強」</s><b>「先說你要做什麼：生圖、算圖、跑模型，交給 RTX」</b></div>
-    <div class="say"><s>「貴有貴的道理」</s><b>「我們算一下：你每個月 AI 訂閱、外包花多少？」</b></div>
-    <div class="say"><s>「資料很安全」</s><b>「客戶名單、合約、商品照，在這台處理，不用上傳」</b></div>
+  <section class="card" id="edge">
+    <h2><span class="n">書桌邊邊</span>邊緣運算的「邊緣」，就是書桌邊邊</h2>
+    <p class="why">開源模型追上來了：音樂生成排行榜第一名 ACE Music 是開源模型，可以裝在自己電腦。就像當年開設計公司桌上要有幾台 iMac，現在每個創作者桌上，都會有一台 AI 工作站。</p>
+    <ul class="pts">
+      <li><b>🖥️ 書桌邊・桌機、工作站</b>：下班前丟一批、早上收成品；全公司共用，內部資料不出公司。</li>
+      <li><b>💻 包包裡・筆電</b>：在客戶面前現場改稿、生圖；出差、沒網路也能處理機密文件。</li>
+      <li><b>🔗 兩台一起用</b>：人在外面交辦，書桌邊那台做完。</li>
+    </ul>
+    <div class="note">下一批客人：廣告代理商、設計與影像工作室、錄音室與音樂人、品牌內容團隊、網紅與經紀公司。問他一句：<b>「你的 Agency 有算力嗎？」</b></div>
   </section>
 
   <section class="card" id="formula">
@@ -111,17 +88,6 @@ footer{margin-top:30px;text-align:center;color:var(--dim);font-size:13px}
       <div class="step"><b>做 · 2 分鐘</b><div>用他的題目，在這台現場做。<small>邊做邊講你在做什麼；卡住了就說「我們換一題」。</small></div></div>
       <div class="step"><b>帶走 · 30 秒</b><div>成品傳到他的手機。<small>東西在他手上，比規格表有說服力。</small></div></div>
     </div>
-  </section>
-
-  <section class="card b" id="local">
-    <h2><span class="n">一句話</span>「AI 住在你的電腦裡。」</h2>
-    <p class="why">接著只講三件事，挑跟眼前這位客人有關的那一件。</p>
-    <ul class="pts">
-      <li><b>🔒 資料不出門</b>：商品照、客戶名單、報價單在這台電腦裡處理，不用上傳到別人的伺服器。（怕外流的老闆、做業務的）</li>
-      <li><b>💰 跑越多，越划算</b>：電腦一次買斷，本機跑 AI 不用按次付費。（每天發文、做圖的小編）</li>
-      <li><b>✋ 不會被說 NO</b>：內衣、保健、醫美這類正當商品，不會被雲端審查擋下。（做電商、做品牌的）</li>
-    </ul>
-    <div class="note">誠實講：雲端也很好用。<b>雲端做成品，本機做保密和量產</b> ── 兩個都用，才是正解。</div>
   </section>
 
   <section class="card" id="a">
@@ -163,36 +129,34 @@ footer{margin-top:30px;text-align:center;color:var(--dim);font-size:13px}
   </section>
 
   <section class="card v" id="c">
-    <h2><span class="n">腳本 C</span>上班族、學生：「一句話做出一頁網站」</h2>
+    <h2><span class="n">腳本 C</span>AI 玩家、音樂人：「一句話寫出一首歌」</h2>
     <dl>
-      <div><dt>問</dt><dd>「最近有沒有要辦的活動、要交的報告？」</dd></div>
-      <div><dt>做</dt><dd>把需求講成六段，AI 寫出整頁網站</dd></div>
-      <div><dt>帶走</dt><dd>手機掃 QR，網站直接打開</dd></div>
-      <div><dt>收尾</dt><dd class="close">「你不用會寫程式，講清楚就好。」</dd></div>
+      <div><dt>問</dt><dd>「最近店裡、公司有什麼事？給我一句主題」</dd></div>
+      <div><dt>做</dt><dd>先讓 AI 寫好歌詞，再選曲風，用開源的 ACE Music 在這台生成；先丟下去跑，回頭再講</dd></div>
+      <div><dt>帶走</dt><dd>歌傳到他手機，當片頭、店內廣播都行</dd></div>
+      <div><dt>收尾</dt><dd class="close">「排行榜第一名，就裝在你自己的電腦裡。」</dd></div>
     </dl>
-<div class="prompt"><button class="copy">複製</button>幫我做一頁手機優先的單頁網站，主題是<mark>【活動或產品】</mark>。
-只用一個 HTML 檔，要有這六段：
-① 主視覺＋一句標語
-② 痛點：<mark>【他遇到什麼問題】</mark>
-③ 三個賣點
-④ 三步驟用法或活動流程
-⑤ 常見問題 3 題
-⑥ 行動按鈕：<mark>【報名／加 LINE／下單】</mark>
-配色：<mark>【例如綠色系，乾淨】</mark></div>
-    <div class="note">範例成品：<a href="../brand-ai-workshop/demo/">山嵐茶研所（虛構品牌）</a></div>
+<div class="prompt"><button class="copy">複製</button>幫我寫一首 60 秒的中文歌，主題是<mark>【他給的一句話】</mark>。
+格式：
+[主歌] 4 行
+[副歌] 4 行，要有一句好記、會重複的
+[結尾] 1 行
+每行 8 到 12 個字，口語、有梗，不要押太硬的韻。</div>
+<div class="prompt"><button class="copy">複製</button>曲風：<mark>【city pop／放克／舞曲】</mark>，<mark>【男聲／女聲】</mark>主唱，速度約 <mark>【100】</mark> BPM，副歌要大、好記，中文演唱</div>
+    <div class="note">範例成品：好肖嗎這週上架的《打烊了啦》《寶特瓶王子》《尾牙沒中》。現場機器沒先跑過，就改播成品。ACE Music 為社群授權，年營收 50 萬美元以下可商用。</div>
   </section>
 
   <section class="card v" id="faq">
     <h2><span class="n">五句話術</span>客人這樣問，你這樣回</h2>
     <div class="qa"><div class="q">「跟一般筆電差在哪？」</div><div class="a"><b>AI 可以住在這台裡。</b>不用全部丟上網，資料留在你手上。規格細節，請看官方資料。</div></div>
     <div class="qa"><div class="q">「智商稅吧？業配吧？」</div><div class="a"><b>你出題，給我三分鐘。</b>題目你決定，現場做給你看。</div></div>
-    <div class="qa"><div class="q">「我用 ChatGPT 就好了吧？」</div><div class="a"><b>兩個都用。</b>雲端做成品；客戶資料、要大量跑的，放在本機。</div></div>
-    <div class="qa"><div class="q">「這麼貴，值得嗎？」</div><div class="a"><b>我們一起算。</b>你現在每個月花多少在 AI 訂閱、外包做圖做影片？</div></div>
-    <div class="qa"><div class="q">「筆電好，還是桌機好？」</div><div class="a"><b>你要帶著走，還是放著跑？</b>帶著走選筆電；整晚跑、全公司一起用，選桌機。</div></div>
+    <div class="qa"><div class="q">「我用 ChatGPT 就好了吧？」</div><div class="a"><b>兩個都用。</b>雲端驗證創意，本機量產交付；客戶資料留在本機。</div></div>
+    <div class="qa"><div class="q">「這麼貴，值得嗎？」</div><div class="a"><b>我們一起算。</b>你每個月花多少在 AI 訂閱、外包？電腦一次買斷，跑越多越便宜。</div></div>
+    <div class="qa"><div class="q">「筆電好，還是桌機好？」</div><div class="a"><b>工作在哪裡，就放在哪裡。</b>在客戶面前、出差，選筆電；整晚量產、全公司共用，書桌邊放桌機。</div></div>
     <div class="note">客人會查、會比、會追問細節。<b>沒把握的數字不要講</b>，規格與價格以 NVIDIA 和品牌官方資料為準。</div>
   </section>
 
-  <footer>NVIDIA RTX Spark Workshop · 講者 Ian Wu · Accucrazy / The Pocket Company<br>三種客人與選位表依據 Pandora 社群聆聽報告（台灣，2026-09 → 12）· 範例店家、品牌與內容皆為虛構</footer>
+  <footer>NVIDIA RTX Spark Workshop · 講者 Ian Wu · Accucrazy / The Pocket Company<br>算力主權與三種客人依據 Pandora 社群聆聽報告（台灣，2026-09 → 12）· 範例店家、品牌與內容皆為虛構</footer>
 </div>
 <script>
 document.querySelectorAll('.copy').forEach(btn=>{
