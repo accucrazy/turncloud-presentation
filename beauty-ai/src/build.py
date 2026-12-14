@@ -31,6 +31,23 @@ hashnav = """
   window.addEventListener('hashchange', fromHash); fromHash();
   if (typeof go === 'function') { var _go = go; go = function(i){ _go(i); try { history.replaceState(null, '', '#s' + (i + 1)); } catch (e) {} }; }
 })();
+/* in-slide steps: a slide with data-steps="N" takes N extra clicks (adds .s1, .s2 …) before moving on;
+   coming back from the next slide shows it fully revealed */
+(function(){
+  function setStep(s, n){ s.dataset.at = n; for (var k = 1; k <= 4; k++) s.classList.toggle('s' + k, n >= k); }
+  var _go = go;
+  go = function(i){
+    var j = Math.max(0, Math.min(slides.length - 1, i)), t = slides[j];
+    if (t && t.dataset.steps) setStep(t, j < cur ? +t.dataset.steps : 0);
+    _go(i);
+  };
+  next = function(){
+    var s = slides[cur], n = +(s.dataset.steps || 0), at = +(s.dataset.at || 0);
+    if (at < n) { setStep(s, at + 1); return; }
+    go(cur + 1);
+  };
+  if (slides[cur] && slides[cur].dataset.steps) setStep(slides[cur], 0);
+})();
 """
 TITLE = "使用 AI 輿情，讓口袋公司每天自動幫你規劃內容 — Ian Wu · The Pocket Company"
 head = f"""<!DOCTYPE html>
