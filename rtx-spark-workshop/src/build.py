@@ -32,9 +32,7 @@ ORDER = [("new", k) for k in (
     # the edge is the desk, cloud says NO, compute sovereignty, "does your agency have compute?"
     "ch_sell", "ace_board", "ace_mv", "os_volume", "music_voice", "content_mkt",
     "edge_desk", "imac", "blocked", "sovereignty", "three_customers", "agency",
-    # 03 demos and role play
-    "ch_demo", "formula", "demo_a", "demo_b", "demo_c", "roleplay",
-    # 04 work with Accucrazy
+    # 03 work with Accucrazy
     "ch_collab", "proof", "deal", "collab", "faq", "recap", "thanks",
 )]
 
