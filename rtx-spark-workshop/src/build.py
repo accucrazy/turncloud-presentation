@@ -35,7 +35,7 @@ ORDER = [("new", k) for k in (
     # 03 demos and role play
     "ch_demo", "formula", "demo_a", "demo_b", "demo_c", "roleplay",
     # 04 work with Accucrazy
-    "ch_collab", "proof", "collab", "faq", "recap", "thanks",
+    "ch_collab", "proof", "deal", "collab", "faq", "recap", "thanks",
 )]
 
 # AA-Music-Vocal v1.1 (2026-12), top 10: rank, model, Elo, ±

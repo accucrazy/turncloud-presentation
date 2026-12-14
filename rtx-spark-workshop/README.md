@@ -3,8 +3,8 @@
 《AI PC 到底能幹嘛？算力，正在走到書桌邊邊》
 主辦 NVIDIA · 60 分鐘 · 聽眾：通路、門市業務、經銷 · 講者 Ian Wu 現場實機示範（學員沒有機器）
 
-- 簡報：`index.html`（35 頁）── 線上 https://accucrazy.github.io/turncloud-presentation/rtx-spark-workshop/
-- 話術卡（第 34 頁的 QR）：`card.html` ── 算力主權（對三種客人各講一句）、書桌邊邊、示範公式、三支腳本＋可複製的 prompt、五句話術
+- 簡報：`index.html`（36 頁）── 線上 https://accucrazy.github.io/turncloud-presentation/rtx-spark-workshop/
+- 話術卡（第 35 頁的 QR）：`card.html` ── 算力主權（對三種客人各講一句）、書桌邊邊、示範公式、三支腳本＋可複製的 prompt、五句話術
 - 改內容：`src/new-slides.html`、`src/ian.css`、`src/build.py` 的 ORDER（排行榜和兩張月份長條圖的數字也在 build.py）；重建 `python3 rtx-spark-workshop/src/build.py`
 - 版型照 Ian 自己的 AI Talk 簡報：深色底、左上 ACCUCRAZY、紅色方塊標題、一頁一件事、用真實照片和截圖。第 3 頁直接用 AI Talk 的講者頁。倒數計時沿用 `brand-ai-workshop/src/workshop.css`、`workshop.js`。
 
@@ -27,8 +27,8 @@
 | 15′ | 12–23 | 02 算力，走到書桌邊邊：音樂排行榜第一名是開源 → 我們做的 MV（播片段）→ 開源模型聲量 3.5 倍 → 台灣人拿 AI 做歌行銷 → Content Marketing 五格 → 書桌邊邊 → iMac 與 AI 工作站 → 雲端 5/5 被擋 → 算力主權 → 對三種客人各講一句 → 你的 Agency 有算力嗎？ | |
 | 28′ | 24–28 | 03 三分鐘做給他看：問、做、帶走 → 示範 A 新品貼文、B 情境圖＋分鏡、C 一句話寫一首歌 | 現場實機示範 |
 | 38′ | 29 | 現場演練：請一位上台當客人出題，三分鐘倒數，全場舉手「會不會買」 | 📸 上台＋舉手 |
-| 44′ | 30–32 | 04 跟 Accucrazy 一起做：好肖嗎（我們自己就這樣用）、四種合作方式 | |
-| 50′ | 33–35 | 五句話術、帶走話術卡（掃 QR）、Q&A、大合照 | 📸 大合照 |
+| 44′ | 30–33 | 04 跟 Accucrazy 一起做：好肖嗎（我們自己就這樣用）、賀成交（Relove 購入 DGX Spark）、四種合作方式 | |
+| 50′ | 34–36 | 五句話術、帶走話術卡（掃 QR）、Q&A、大合照 | 📸 大合照 |
 
 ## 開場前要做
 
@@ -53,7 +53,8 @@
 - 第 21–22 頁「算力主權」沿用 AI Training 與 RTX AI PC 講座的概念，第 21 頁的圖也是 AI Training 那張。第 22 頁三句網友原文：企業縮減外部 AI 額度（Threads 2026-10）、「明明沒要多難的指令，但一直被擋」（Threads 2026-10）、「未來下載開源 AI 得過 KYC 能接受嗎？」（PTT 2026-12）。
 - 第 31 頁：好肖嗎（@accubabies）。YouTube 158,190 次是 2026-12-12 頻道頁數字；IG 127,792、Threads 54,322 是 2026-12-03 抓取。產線是我們自己的地端電腦，**不是 RTX Spark 實測**，頁尾已註明。
 - 規格與價格一律以 NVIDIA 與品牌官方資料為準；簡報不提任何品牌筆電型號。
-- 第 32 頁合作方式只列做法，不列價格。
+- 第 32 頁：Relove 購入 NVIDIA DGX Spark 當天的「賀成交」合照與紅布條，照片由 Ian 提供（已去除照片的拍攝資訊）。
+- 第 33 頁合作方式只列做法，不列價格。
 
 ## 鍵盤
 
