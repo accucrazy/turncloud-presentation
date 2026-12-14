@@ -4192,11 +4192,8 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
 .bt-steps { display: flex; align-items: center; gap: 1.4cqh; margin: 3cqh 0 1cqh; }
 .bt-steps > div { flex: 1; background: var(--green-bg); border: 1px solid #a7f3d0; border-radius: 14px; padding: 2.2cqh 2.2cqh; font-size: 2.9cqh; font-weight: 800; color: var(--text); display: flex; align-items: center; gap: 1.2cqh; }
 .bt-steps i { font-style: normal; font-family: 'JetBrains Mono', monospace; width: 4.6cqh; height: 4.6cqh; border-radius: 50%; background: var(--green); color: #fff; display: grid; place-items: center; font-size: 2.5cqh; flex: none; }
-.bt-steps u, .bt-flow u { text-decoration: none; color: var(--dark); font-size: 3.2cqh; }
+.bt-steps u { text-decoration: none; color: var(--dark); font-size: 3.2cqh; }
 
-.bt-flow { display: flex; align-items: center; gap: 1.2cqh; margin: 3.6cqh 0; flex-wrap: wrap; }
-.bt-flow span { font-size: 3cqh; font-weight: 900; padding: 1.2cqh 2.2cqh; border-radius: 14px; background: var(--card); border: 1px solid var(--border); box-shadow: var(--shadow-sm); color: var(--text); }
-.bt-flow span.me { background: var(--green); color: #fff; border-color: var(--green); }
 
 .bt-bars { display: flex; flex-direction: column; justify-content: space-evenly; padding: 1.6cqh 2.6cqh; }
 .bt-bars-h, .bt-bar { display: grid; grid-template-columns: 8cqh 25cqh 1fr 10cqh; gap: 1.4cqh; align-items: center; }
@@ -4226,29 +4223,6 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
 .cv-meta span:first-child { display: none; }
 .cv-meta .pg { color: rgba(255,255,255,.85); }
 body:has(.cv-slide.active) .brand-corner { display: none; }
-/* guess-the-human A/B */
-.bt-ab { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 3cqh; margin-top: 2.8cqh; }
-.bt-ab-post { padding: 2.8cqh 3.2cqh; display: flex; flex-direction: column; gap: 1.4cqh; min-height: 0; }
-.bt-ab-top { display: flex; align-items: center; gap: 1.6cqh; }
-.bt-ab-top i { font-style: normal; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 3.4cqh; width: 6cqh; height: 6cqh; border-radius: 50%; background: var(--text); color: #fff; display: grid; place-items: center; flex: none; }
-.bt-ab-top span { font-family: 'JetBrains Mono', monospace; font-size: 1.9cqh; color: var(--dark); letter-spacing: 0.08em; }
-.bt-ab-post h3 { margin: 0.4cqh 0 0; font-size: 3.7cqh; font-weight: 900; line-height: 1.35; color: var(--text); }
-.bt-ab-post p { margin: 0; font-size: 3.25cqh; line-height: 1.72; color: var(--text-soft); }
-.bt-hand { margin: 2.6cqh 0 0.6cqh; text-align: center; font-size: 3.4cqh; color: var(--dim); }
-.bt-hand b { color: var(--text); font-weight: 900; } .bt-hand u { text-decoration: none; color: var(--dark); margin: 0 2.4cqh; }
-.bt-ab-rev { margin-top: 2.2cqh; gap: 2.4cqh; }
-.bt-ab-rev .bt-ab-post { padding: 2.2cqh 2.8cqh; gap: 1cqh; }
-.bt-ab-rev .bt-ab-post h3 { font-size: 3.5cqh; } .bt-ab-rev .bt-ab-post p { font-size: 2.95cqh; line-height: 1.7; }
-.bt-ab-who { align-self: flex-start; font-size: 2.4cqh; font-weight: 900; padding: 0.5cqh 1.6cqh; border-radius: 999px; }
-.bt-ab-who.raw { background: #f1f5f9; color: var(--dim); }
-.bt-ab-who.tuned { background: var(--green-bg); color: #047857; }
-.bt-ab-post mark { background: none; padding: 0 0.2em; border-radius: 4px; }
-.bt-ab-post mark.x { background: #fee2e2; color: #991b1b; }
-.bt-ab-post mark.y { background: #d1fae5; color: #065f46; font-weight: 800; }
-.bt-ab-why { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4cqh; margin: 2cqh 0 0.6cqh; }
-.bt-ab-why div { font-size: 2.8cqh; color: var(--dim); display: flex; align-items: center; gap: 1.4cqh; }
-.bt-ab-why b { font-family: 'JetBrains Mono', monospace; font-size: 2.4cqh; width: 4.4cqh; height: 4.4cqh; border-radius: 50%; background: var(--text); color: #fff; display: grid; place-items: center; flex: none; }
-.bt-ab-why i { font-style: normal; font-weight: 900; color: var(--text); }
 
 /* ── Ian 的 AI Talk 深色頁:GPT 接龍、Transformer 注意力(按一下揭曉) ── */
 .slide.tf { background: #171717; color: #f2f2f2; padding: 11cqh 7cqh 3cqh; }
@@ -4313,6 +4287,65 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
 .tf-chain .nw { display: inline-flex; vertical-align: top; }
 .tf-arcs .hot { opacity: 0; }
 .slide.tf.s1 .tf-arcs .hot { opacity: 1; }
+
+/* ── The Pocket Company 團隊頁 ── */
+.tpc-body { flex: 1; min-height: 0; display: flex; gap: 5cqh; align-items: center; }
+.tpc-pic { position: relative; margin: 0; flex: none; width: 108cqh; aspect-ratio: 1800 / 1005; border-radius: 6px; overflow: hidden; }
+.tpc-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tpc-tag { position: absolute; transform: translateX(-50%); font-size: 2.1cqh; font-weight: 700; color: #171717; background: rgba(255,255,255,.88); padding: .35cqh 1.3cqh; border-radius: 99px; letter-spacing: .03em; }
+.tpc-tag.on { background: #d8231a; color: #fff; font-size: 2.6cqh; }
+.tpc-side { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2.6cqh; }
+.tpc-k { font-size: 2.4cqh; color: #a8a8a8; }
+.tpc-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1.5cqh; }
+.tpc-list li { font-size: 2.8cqh; color: #a8a8a8; display: flex; align-items: baseline; gap: 1.6cqh; }
+.tpc-list b { width: 13.6cqh; flex: none; font-size: 3cqh; color: #f2f2f2; }
+.tpc-list li.on, .tpc-list li.on b { color: #ff4a2e; }
+.tpc-today { margin: 1.4cqh 0 0; font-size: 3.2cqh; line-height: 1.55; color: #a8a8a8; border-top: 1px solid #2e2e2e; padding-top: 2.4cqh; }
+.tpc-today b { color: #f2f2f2; font-size: 4cqh; }
+
+/* ── 內容飛輪 ── */
+.fw-body { flex: 1; min-height: 0; display: flex; align-items: center; gap: 4cqh; }
+.fw-ring { position: relative; flex: none; width: 60cqh; height: 60cqh; margin: 0 26cqh 0 24cqh; }
+.fw-ring svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.fw-track { fill: none; stroke: #3a3a3a; stroke-width: .5; }
+.fw-run { fill: none; stroke: #ff4a2e; stroke-width: 1.1; stroke-linecap: round; stroke-dasharray: 26 200.2; transform-box: view-box; transform-origin: 50% 50%; animation: fwSpin 5s linear infinite; }
+@keyframes fwSpin { from { transform: rotate(-90deg); } to { transform: rotate(270deg); } }
+.fw-c { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 1cqh; }
+.fw-c b { font-size: 5cqh; font-weight: 900; }
+.fw-c span { font-size: 2.2cqh; color: #a8a8a8; }
+.fw-n { position: absolute; width: 0; height: 0; }
+.fw-n i { position: absolute; left: -5cqh; top: -5cqh; width: 10cqh; height: 10cqh; border-radius: 50%; background: #171717; border: .45cqh solid #ff4a2e; display: grid; place-items: center; font-style: normal; font-size: 4.4cqh; font-weight: 900; color: #f2f2f2; }
+.fw-n span { position: absolute; top: -3.4cqh; width: 26cqh; font-size: 2.2cqh; line-height: 1.45; color: #a8a8a8; }
+.fw-n span b { display: block; font-size: 3cqh; color: #f2f2f2; }
+.fw-r span { left: 6.6cqh; }
+.fw-l span { right: 6.6cqh; text-align: right; }
+.fw-side { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3cqh; }
+.fw-big { margin: 0; font-size: 4.2cqh; font-weight: 700; line-height: 1.5; }
+.fw-p { margin: 0; font-size: 3cqh; line-height: 1.6; color: #a8a8a8; }
+.fw-p b { color: #f2f2f2; }
+
+/* ── 算力主權 ── */
+.sov-body { flex: 1; min-height: 0; display: flex; align-items: center; gap: 6cqh; }
+.sov-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5cqh; }
+.sov-list { display: flex; flex-direction: column; gap: 2.2cqh; }
+.sov-list div { display: flex; align-items: center; gap: 2.4cqh; font-size: 7cqh; font-weight: 900; line-height: 1.2; }
+.sov-list div::before { content: ''; flex: none; width: 1.4cqh; height: 6.4cqh; background: #d8231a; }
+.sov-p { margin: 0; font-size: 3.2cqh; line-height: 1.7; color: #a8a8a8; }
+.sov-p b { color: #f2f2f2; }
+.sov-pic { flex: none; height: 64cqh; width: auto; border-radius: 6px; }
+
+/* ── 合作 ── */
+.cta-body { flex: 1; min-height: 0; display: flex; align-items: center; gap: 8cqh; }
+.cta-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4.4cqh; }
+.cta-opt { display: flex; gap: 3cqh; align-items: flex-start; }
+.cta-opt i { font-style: normal; font-family: 'JetBrains Mono', monospace; font-size: 5.4cqh; font-weight: 700; color: #ff4a2e; line-height: 1; }
+.cta-opt b { display: block; font-size: 5cqh; font-weight: 900; line-height: 1.2; margin-bottom: 1.2cqh; }
+.cta-opt p { margin: 0; font-size: 3cqh; line-height: 1.6; color: #a8a8a8; }
+.cta-gov { align-self: flex-start; font-size: 3.4cqh; font-weight: 700; color: #fff; background: #d8231a; padding: 1.4cqh 2.6cqh; border-radius: 4px; }
+.cta-qr { flex: none; width: 36cqh; display: flex; flex-direction: column; align-items: center; gap: 1.6cqh; text-align: center; }
+.cta-qr img { width: 32cqh; height: 32cqh; background: #fff; padding: 1.6cqh; border-radius: 10px; box-sizing: content-box; }
+.cta-qr b { font-size: 3cqh; }
+.cta-qr span { font-size: 2.2cqh; line-height: 1.5; color: #a8a8a8; }
 
 </style>
 </head>
@@ -4394,7 +4427,7 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>Speaker — Ian Wu · Founder &amp; CEO, Accucrazy / The Pocket Company</span>
-        <span class="pg">02 / 28</span>
+        <span class="pg">02 / 29</span>
     </div>
 </div>
 
@@ -4423,18 +4456,18 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
     </div>
     <div class="meta op-meta">
         <span>About Accucrazy — 2017 → 2026 · A TurnCloud Company (TWSE:6870)</span>
-        <span class="pg">03 / 28</span>
+        <span class="pg">03 / 29</span>
     </div>
 </div>
 
 
-<div class="slide cv-slide" data-slide="eacc"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-12.jpg" alt="e/acc 有效加速主義 Effective Accelerationism:儘管人工智慧存在潛在風險,但追求通用人工智慧是人類社會進步的必然;e/acc 主張人工智慧技術應廣泛共享,不應被少數集團獨占"><div class="meta cv-meta"><span>AI Talk · e/acc</span><span class="pg">04 / 28</span></div></div>
-<div class="slide cv-slide" data-slide="canva_13"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-13.jpg" alt="一不小心，就做了美到讓人窒息的雨傘提案：AI 生成的雨傘產品圖與模特兒情境圖"><div class="meta cv-meta"><span>AI Talk p.13</span><span class="pg">05 / 28</span></div></div>
-<div class="slide cv-slide" data-slide="canva_14"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-14.jpg" alt="三張紅外套女生撐雨傘的 AI 情境圖，配上 Chat 張愛玲寫的文案"><div class="meta cv-meta"><span>AI Talk p.14</span><span class="pg">06 / 28</span></div></div>
-<div class="slide cv-slide" data-slide="canva_15"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-15.jpg" alt="客戶送了我一台滑鼠：產品圖、情境圖都！來！了！AI 生成的電競滑鼠圖"><div class="meta cv-meta"><span>AI Talk p.15</span><span class="pg">07 / 28</span></div></div>
-<div class="slide cv-slide" data-slide="canva_16"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-16.jpg" alt="OK，Vtuber 或是虛擬代言人也 OK 了；再來個反派，故事線就出來了：兩個 AI 生成的動物角色"><div class="meta cv-meta"><span>AI Talk p.16</span><span class="pg">08 / 28</span></div></div>
-<div class="slide cv-slide" data-slide="canva_17"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-17.jpg" alt="讓我們的網紅來幫滑鼠代言吧？？？AI 生成的紅外套女生在咖啡店用滑鼠"><div class="meta cv-meta"><span>AI Talk p.17</span><span class="pg">09 / 28</span></div></div>
-<div class="slide cv-slide" data-slide="canva_18"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-18.jpg" alt="Generative Pre-trained Transformer：GPT 三個字的意思，配一張變形金剛插畫"><div class="meta cv-meta"><span>AI Talk p.18</span><span class="pg">10 / 28</span></div></div>
+<div class="slide cv-slide" data-slide="eacc"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-12.jpg" alt="e/acc 有效加速主義 Effective Accelerationism:儘管人工智慧存在潛在風險,但追求通用人工智慧是人類社會進步的必然;e/acc 主張人工智慧技術應廣泛共享,不應被少數集團獨占"><div class="meta cv-meta"><span>AI Talk · e/acc</span><span class="pg">04 / 29</span></div></div>
+<div class="slide cv-slide" data-slide="canva_13"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-13.jpg" alt="一不小心，就做了美到讓人窒息的雨傘提案：AI 生成的雨傘產品圖與模特兒情境圖"><div class="meta cv-meta"><span>AI Talk p.13</span><span class="pg">05 / 29</span></div></div>
+<div class="slide cv-slide" data-slide="canva_14"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-14.jpg" alt="三張紅外套女生撐雨傘的 AI 情境圖，配上 Chat 張愛玲寫的文案"><div class="meta cv-meta"><span>AI Talk p.14</span><span class="pg">06 / 29</span></div></div>
+<div class="slide cv-slide" data-slide="canva_15"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-15.jpg" alt="客戶送了我一台滑鼠：產品圖、情境圖都！來！了！AI 生成的電競滑鼠圖"><div class="meta cv-meta"><span>AI Talk p.15</span><span class="pg">07 / 29</span></div></div>
+<div class="slide cv-slide" data-slide="canva_16"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-16.jpg" alt="OK，Vtuber 或是虛擬代言人也 OK 了；再來個反派，故事線就出來了：兩個 AI 生成的動物角色"><div class="meta cv-meta"><span>AI Talk p.16</span><span class="pg">08 / 29</span></div></div>
+<div class="slide cv-slide" data-slide="canva_17"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-17.jpg" alt="讓我們的網紅來幫滑鼠代言吧？？？AI 生成的紅外套女生在咖啡店用滑鼠"><div class="meta cv-meta"><span>AI Talk p.17</span><span class="pg">09 / 29</span></div></div>
+<div class="slide cv-slide" data-slide="canva_18"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-18.jpg" alt="Generative Pre-trained Transformer：GPT 三個字的意思，配一張變形金剛插畫"><div class="meta cv-meta"><span>AI Talk p.18</span><span class="pg">10 / 29</span></div></div>
 
 <div class="slide tf" data-slide="tf_next" data-steps="2">
     <img class="tf-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
@@ -4458,7 +4491,7 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
             <p class="tf-punch">每一步都挑機率最高的，一路接下去。<br><b>它是讀整個網路長大的（Pre-trained），<br>不是讀美業長大的。</b></p>
         </div>
     </div>
-    <div class="meta tf-meta"><span>開源模型 Qwen3.5 9B · 在我們的地端電腦上跑 · 2026-12-15 實測 · % = 模型給下一個詞的機率</span><span class="pg">11 / 28</span></div>
+    <div class="meta tf-meta"><span>開源模型 Qwen3.5 9B · 在我們的地端電腦上跑 · 2026-12-15 實測 · % = 模型給下一個詞的機率</span><span class="pg">11 / 29</span></div>
 </div>
 
 <div class="slide tf" data-slide="tf_attn" data-steps="1">
@@ -4478,62 +4511,36 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
         <p>你一秒就懂，因為你會回頭看「太大」「太小」。</p>
         <p><b>Transformer 的「注意力」，就是讓 AI 也學會回頭看：</b>每接一個詞，就把前面每個詞都打一次分數，加起來 100%，分數高的多參考一點。</p>
     </div>
-    <div class="meta tf-meta"><span>Google 2017 年論文〈Attention Is All You Need〉· 原版例句：The animal didn't cross the street because it was too tired / wide.</span><span class="pg">12 / 28</span></div>
+    <div class="meta tf-meta"><span>Google 2017 年論文〈Attention Is All You Need〉· 原版例句：The animal didn't cross the street because it was too tired / wide.</span><span class="pg">12 / 29</span></div>
 </div>
 
 
-<div class="slide op" data-slide="bt_guess">
-    <div class="bg-image" style="background-image: url('https://accucrazy.github.io/turncloud-presentation/img/anim_backdrop.jpg');"></div>
-    <div class="op-stage">
-        <div class="op-head op-anim op-d1">
-            <div class="tag tag-orange">互動 · 舉手</div>
-            <h2 class="op-title mt-bigtitle">這兩篇,<span class="o">哪一篇是真人寫的?</span></h2>
-        </div>
-        <div class="bt-ab op-anim op-d2">
-            <div class="op-card bt-ab-post">
-                <div class="bt-ab-top"><i>A</i><span>Dcard · 美妝版</span></div>
-                <h3>第一次搶到演唱會門票！社畜去做了應援美甲✨</h3>
-                <p>24歲社畜人生第一場演唱會，搶到票時真的激動到手抖！<br>為了盛裝出席，特地預約做了應援美甲。把應援色揉進暈染裡，再點綴一點細閃碎鑽，低調又有滿滿追星魂，日常上班看著也超療癒～<br>現在每天打字看著雙手都在倒數進場，太幸福了！大家去看演唱會也會特地做指甲嗎？</p>
-            </div>
-            <div class="op-card bt-ab-post">
-                <div class="bt-ab-top"><i>B</i><span>Dcard · 美妝版</span></div>
-                <h3>#分享 第一次搶到票！做了演唱會應援美甲~</h3>
-                <p>24年來第一次搶到演唱會門票！真的太感動了QQ<br>為了這個特別的日子，決定去做應援美甲！<br>我跟美甲師說我想要閃閃發亮、有應援色的感覺<br>她幫我做了超美的漸層＋小鑽點綴，低調又華麗！<br>現在每天看著手都好開心，已經開始期待演唱會了！</p>
-            </div>
-        </div>
-        <div class="bt-hand op-anim op-d3"><b>覺得 A 是真人寫的</b>,舉手<u>·</u><b>覺得是 B</b>,舉手</div>
-    </div>
-    <div class="meta op-meta"><span>互動 — 先舉手,下一頁揭曉</span><span class="pg">13 / 28</span></div>
-</div>
-
-
-<div class="slide op" data-slide="bt_reveal">
-    <div class="bg-image" style="background-image: url('https://accucrazy.github.io/turncloud-presentation/img/anim_backdrop.jpg');"></div>
-    <div class="op-stage">
-        <div class="op-head op-anim op-d1">
-            <div class="tag tag-green">揭曉</div>
-            <h2 class="op-title mt-bigtitle">兩篇都是 AI 寫的,<span class="g">差在有沒有訓練過</span></h2>
-        </div>
-        <div class="bt-ab bt-ab-rev op-anim op-d2">
-            <div class="op-card bt-ab-post">
-                <div class="bt-ab-top"><i>A</i><span>Dcard · 美妝版</span></div><div class="bt-ab-who raw">Gemini 2.5 Pro · 沒訓練過</div>
-                <h3>第一次搶到演唱會門票！社畜去做了應援美甲✨</h3>
-                <p>24歲社畜人生第一場演唱會，搶到票時真的激動到手抖！<br>為了<mark class="x">盛裝出席</mark>，特地預約做了應援美甲。把應援色<mark class="x">揉進暈染裡</mark>，再點綴一點細閃碎鑽，低調又有<mark class="x">滿滿追星魂</mark>，日常上班看著也超療癒～<br>現在每天打字看著雙手都在倒數進場，太幸福了！<mark class="x">大家去看演唱會也會特地做指甲嗎？</mark></p>
-            </div>
-            <div class="op-card bt-ab-post">
-                <div class="bt-ab-top"><i>B</i><span>Dcard · 美妝版</span></div><div class="bt-ab-who tuned">Moana · 同一個模型,用台灣社群貼文訓練過</div>
-                <h3><mark class="y">#分享</mark> 第一次搶到票！做了演唱會應援美甲~</h3>
-                <p>24年來第一次搶到演唱會門票！真的太感動了<mark class="y">QQ</mark><br>為了這個特別的日子，決定去做應援美甲！<br>我跟美甲師說我想要閃閃發亮、有應援色的感覺<br>她幫我做了超美的漸層＋小鑽點綴，低調又華麗！<br>現在每天看著手都好開心，已經開始期待演唱會了！</p>
-            </div>
-        </div>
-        <div class="bt-ab-why op-anim op-d3">
-            <div><b>A</b>用詞漂亮,最後丟一個問題:<i>像文案</i></div>
-            <div><b>B</b>「#分享」開頭、「QQ」、句子短:<i>Dcard 上的人真的這樣寫</i></div>
+<div class="slide tf" data-slide="tpc_team">
+    <img class="tf-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
+    <h2 class="tf-h"><span>The Pocket Company：<em class="tf-r">口袋裡的 AI 員工</em></span></h2>
+    <div class="tpc-body">
+        <figure class="tpc-pic">
+            <img src="img/tpc-team.jpg" alt="The Pocket Company 的五位 AI 員工在美甲店裡工作:前排 Pandora 捧著裝滿社群貼文的泡泡、Moana 拿擴音器喊出貼文和影片;後排 Stacey 指揮、Adriana 看數據、Banana 拿調色盤">
+            <span class="tpc-tag" style="left:20.5%;top:27%">Adriana</span>
+            <span class="tpc-tag on" style="left:37.5%;top:8%">Pandora</span>
+            <span class="tpc-tag" style="left:48.5%;top:3%">Stacey</span>
+            <span class="tpc-tag on" style="left:62.5%;top:23%">Moana</span>
+            <span class="tpc-tag" style="left:88.5%;top:29%">Banana</span>
+        </figure>
+        <div class="tpc-side">
+            <div class="tpc-k">五位 AI 員工</div>
+            <ul class="tpc-list">
+                <li><b>Stacey</b>統籌，派工作</li>
+                <li class="on"><b>Pandora</b>聽社群上的客人</li>
+                <li class="on"><b>Moana</b>寫成台灣人的話</li>
+                <li><b>Banana</b>做圖、做影片</li>
+                <li><b>Adriana</b>投廣告</li>
+            </ul>
+            <p class="tpc-today">今天介紹這兩位：<br><b>Pandora 聽，Moana 寫。</b></p>
         </div>
     </div>
-    <div class="meta op-meta"><span>同一句指令:「24 歲上班族第一次搶到演唱會門票,去做了應援美甲,150 字以內,不提團名店名」· 兩個模型各跑一次,第一次的結果原文照登 · 2026-12-14</span><span class="pg">14 / 28</span></div>
+    <div class="meta tf-meta"><span>The Pocket Company · A TurnCloud Company · 角色圖以我們的 Agent 角色為參考,用 Banana 生成</span><span class="pg">13 / 29</span></div>
 </div>
-
 
 <div class="slide op" data-slide="bt_listen">
     <div class="bg-image" style="background-image: url('https://accucrazy.github.io/turncloud-presentation/img/anim_backdrop.jpg');"></div>
@@ -4556,7 +4563,7 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
             </div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Pandora 訂閱池關鍵字檢索 · 台灣 · 2026-09-14 → 12-13 · 美甲、美睫、霧眉、做臉、熱蠟、美容院、髮廊、美髮、醫美、皮秒、電波、音波 · 已排除手錶、牙刷等無關貼文 · 原文節錄、不列作者</span><span class="pg">15 / 28</span></div>
+    <div class="meta op-meta"><span>Pandora 訂閱池關鍵字檢索 · 台灣 · 2026-09-14 → 12-13 · 美甲、美睫、霧眉、做臉、熱蠟、美容院、髮廊、美髮、醫美、皮秒、電波、音波 · 已排除手錶、牙刷等無關貼文 · 原文節錄、不列作者</span><span class="pg">14 / 29</span></div>
 </div>
 
 
@@ -4582,7 +4589,7 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
             </div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Pandora 訂閱池 · Threads · 股市 × 醫美的貼文 · 讚數為 2026-12-13 抓取時 · 原文節錄、不列作者</span><span class="pg">16 / 28</span></div>
+    <div class="meta op-meta"><span>Pandora 訂閱池 · Threads · 股市 × 醫美的貼文 · 讚數為 2026-12-13 抓取時 · 原文節錄、不列作者</span><span class="pg">15 / 29</span></div>
 </div>
 
 
@@ -4641,7 +4648,7 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
 
     <div class="meta agent-meta">
         <span>Pandora — AI Native Social Listening Agent · quant → qual</span>
-        <span class="pg">17 / 28</span>
+        <span class="pg">16 / 29</span>
     </div>
 </div>
 
@@ -4712,7 +4719,7 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
 
     <div class="meta agent-meta">
         <span>Moana — Culture Listening × Fine-tuned Generation · MVP LIVE</span>
-        <span class="pg">18 / 28</span>
+        <span class="pg">17 / 29</span>
     </div>
 </div>
 
@@ -4782,7 +4789,7 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
             <div class="clp-replay" onclick="var s=this.closest('.slide');s.classList.remove('active');void s.offsetWidth;s.classList.add('active');event.stopPropagation();">↻ 重播</div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Pandora Culture Listening 報告「麥當勞品牌與台灣速食產業競品及文化洞察分析」2026-10-15 · 貼文、洞察、切角、Dcard 文皆為原文節錄 · 配圖由 Banana 依報告的圖片方向產生</span><span class="pg">19 / 28</span></div>
+    <div class="meta op-meta"><span>Pandora Culture Listening 報告「麥當勞品牌與台灣速食產業競品及文化洞察分析」2026-10-15 · 貼文、洞察、切角、Dcard 文皆為原文節錄 · 配圖由 Banana 依報告的圖片方向產生</span><span class="pg">18 / 29</span></div>
 </div>
 
 
@@ -4812,7 +4819,7 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
             </div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Pandora Trends — type:top · 2026-12-11 → 12-13 · 跟不跟由 Accucrazy 依美業品牌安全原則判斷</span><span class="pg">20 / 28</span></div>
+    <div class="meta op-meta"><span>Pandora Trends — type:top · 2026-12-11 → 12-13 · 跟不跟由 Accucrazy 依美業品牌安全原則判斷</span><span class="pg">19 / 29</span></div>
 </div>
 
 
@@ -4843,7 +4850,7 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
             </div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Pandora 訂閱池 · Instagram · 桃園一家美甲店 2026 年 11 月 Pandora 收到的全部貼文 · BTS 高雄世運主場館 11/19、11/21、11/22 三場 · 讚數為 2026-12-13 抓取時 · 不列店名</span><span class="pg">21 / 28</span></div>
+    <div class="meta op-meta"><span>Pandora 訂閱池 · Instagram · 桃園一家美甲店 2026 年 11 月 Pandora 收到的全部貼文 · BTS 高雄世運主場館 11/19、11/21、11/22 三場 · 讚數為 2026-12-13 抓取時 · 不列店名</span><span class="pg">20 / 29</span></div>
 </div>
 
 
@@ -4868,7 +4875,7 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
             </div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Live example — 好肖嗎「點牛肉怪歧視，功德是肉汁口味？」· 32 s · 觀看數為 2026-12-14 20:25 抓取 · 原貼文讚數為選題當時</span><span class="pg">22 / 28</span></div>
+    <div class="meta op-meta"><span>Live example — 好肖嗎「點牛肉怪歧視，功德是肉汁口味？」· 32 s · 觀看數為 2026-12-14 20:25 抓取 · 原貼文讚數為選題當時</span><span class="pg">21 / 29</span></div>
 </div>
 
 
@@ -4897,7 +4904,7 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
 </div>
 </div>
 </div>
-<div class="meta op-meta"><span>One box, 24 hours — timers and services, zero hands on</span><span class="pg">23 / 28</span></div>
+<div class="meta op-meta"><span>One box, 24 hours — timers and services, zero hands on</span><span class="pg">22 / 29</span></div>
 </div>
 
 
@@ -4980,7 +4987,7 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
 </div>
 </div>
 </div>
-<div class="meta op-meta"><span>Views: platform APIs 2026-12-14 20:25 · CPM NT$300 assumed · Seedance 2.5 ≈ $0.23/s 720p (est.) · 60 W × 1,536 h = 92 kWh · 劇本文字由雲端模型撰寫,影片在地端算</span><span class="pg">24 / 28</span></div>
+<div class="meta op-meta"><span>Views: platform APIs 2026-12-14 20:25 · CPM NT$300 assumed · Seedance 2.5 ≈ $0.23/s 720p (est.) · 60 W × 1,536 h = 92 kWh · 劇本文字由雲端模型撰寫,影片在地端算</span><span class="pg">23 / 29</span></div>
 </div>
 
 
@@ -5016,24 +5023,8 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
     </div>
     <div class="meta demo-meta">
         <span>Stacey × Pandora — Dr.Wu Sentiment Analysis Live</span>
-        <span class="pg">25 / 28</span>
+        <span class="pg">24 / 29</span>
     </div>
-</div>
-
-
-<div class="slide op" data-slide="bt_relove">
-    <div class="bg-image" style="background-image: url('https://accucrazy.github.io/turncloud-presentation/img/anim_backdrop.jpg');"></div>
-    <div class="op-stage">
-        <div class="op-head op-anim op-d1">
-            <div class="tag tag-orange">恭賀成交 · RELOVE × NVIDIA DGX SPARK</div>
-            <h2 class="op-title mt-bigtitle">美業品牌,<span class="o">已經把 AI 搬進公司</span></h2>
-        </div>
-        <div class="bt-deal">
-            <figure class="op-anim op-d2"><img src="img/deal-relove-team.jpg" alt="Relove 團隊與 Ian 拿著恭賀成交紅布條合照"><figcaption><b>Relove 購入 NVIDIA DGX Spark</b>台灣私密保養品牌</figcaption></figure>
-            <figure class="op-anim op-d3"><img src="img/deal-relove-banner.jpg" alt="恭賀成交紅布條掛在新電腦螢幕上"><figcaption><b>美力 × 算力,全面升級</b>紅布條直接掛上新電腦</figcaption></figure>
-        </div>
-    </div>
-    <div class="meta op-meta"><span>Relove × Accucrazy · 每成交一台,我們都拍一張「賀成交」</span><span class="pg">26 / 28</span></div>
 </div>
 
 
@@ -5055,31 +5046,75 @@ body:has(.slide.tf.active) .brand-corner { display: none; }
             <div><i>3</i>你挑一篇,按下發佈</div>
         </div>
     </div>
-    <div class="meta op-meta"><span>The Pocket Company — Pandora 聽 · Moana 寫 · Banana 畫 · Stacey 統籌</span><span class="pg">27 / 28</span></div>
+    <div class="meta op-meta"><span>The Pocket Company — Pandora 聽 · Moana 寫 · Banana 畫 · Stacey 統籌</span><span class="pg">25 / 29</span></div>
+</div><div class="slide tf" data-slide="flywheel">
+    <img class="tf-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
+    <h2 class="tf-h"><span>內容飛輪：<em class="tf-r">機器自己轉</em></span></h2>
+    <div class="fw-body">
+        <div class="fw-ring">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="fw-track" cx="50" cy="50" r="36"/><circle class="fw-run" cx="50" cy="50" r="36"/></svg>
+            <div class="fw-c"><b>越轉越準</b><span>人只負責說下一句話</span></div>
+            <div class="fw-n fw-r" style="left:50.0%;top:14.0%;--k:0"><i>聽</i><span><b>Pandora</b>客人在社群上講什麼</span></div><div class="fw-n fw-r" style="left:84.2%;top:38.9%;--k:1"><i>寫</i><span><b>Moana</b>寫成台灣人會講的話</span></div><div class="fw-n fw-r" style="left:71.2%;top:79.1%;--k:2"><i>做</i><span><b>Banana</b>配圖、做短影音</span></div><div class="fw-n fw-l" style="left:28.8%;top:79.1%;--k:3"><i>發</i><span><b>自動上架</b>IG、Threads、YouTube</span></div><div class="fw-n fw-l" style="left:15.8%;top:38.9%;--k:4"><i>看</i><span><b>收成效</b>寫回去，下一圈更準</span></div>
+        </div>
+        <div class="fw-side">
+            <p class="fw-big">每一圈的成效，<br>都餵回下一圈。</p>
+            <p class="fw-p">好肖嗎就是這樣轉了 64 天：<br><b>三個平台 42 萬次觀看。</b></p>
+            <p class="fw-p">下一個，<b>換你的店。</b></p>
+        </div>
+    </div>
+    <div class="meta tf-meta"><span>Content Flywheel — 聽 → 寫 → 做 → 發 → 看,成效寫回下一圈 · 好肖嗎 @accubabies 10/12–12/14</span><span class="pg">26 / 29</span></div>
 </div>
 
+<div class="slide tf" data-slide="sovereignty">
+    <img class="tf-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
+    <h2 class="tf-h"><span>最後，這件事有個名字：<em class="tf-r">算力主權</em></span></h2>
+    <div class="sov-body">
+        <div class="sov-txt">
+            <div class="sov-list"><div>素材，是我的</div><div>算力，是我的</div><div>能力，是我的</div></div>
+            <p class="sov-p">雲端的大模型，加上桌上的小模型，一起算。<br><b>以後每家店的辦公桌上，都能有一台自己的 AI。</b></p>
+        </div>
+        <img class="sov-pic" src="https://accucrazy.github.io/turncloud-presentation/img/onprem_team.jpg" alt="口袋公司的 AI 員工圍著一台放在辦公室裡的金色小電腦一起工作">
+    </div>
+    <div class="meta tf-meta"><span>Compute Sovereignty — 地端,讓企業真正擁有 AI</span><span class="pg">27 / 29</span></div>
+</div>
 
-<div class="slide op op-close" data-slide="bt_close">
+<div class="slide op" data-slide="bt_relove">
     <div class="bg-image" style="background-image: url('https://accucrazy.github.io/turncloud-presentation/img/anim_backdrop.jpg');"></div>
-    <div class="op-stage op-close-stage">
-        <div class="op-close-txt">
-            <div class="op-anim op-d1">
-                <div class="tag tag-green">最後</div>
-                <h2 class="op-close-title">每天早上,<br><span class="g">題目已經在你桌上</span></h2>
-            </div>
-            <div class="bt-flow op-anim op-d2"><span>Pandora 聽</span><u>›</u><span>Moana 寫</span><u>›</u><span>Banana 畫</span><u>›</u><span class="me">你挑</span></div>
-            <div class="op-close-line op-anim op-d5">讓口袋公司當你的內容小編,<br><strong>你專心照顧客人。</strong></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-orange">恭賀成交 · RELOVE × NVIDIA DGX SPARK</div>
+            <h2 class="op-title mt-bigtitle">美業品牌,<span class="o">已經把 AI 搬進公司</span></h2>
         </div>
-        <div class="sv-ig op-anim op-d2">
-            <div class="sv-ig-k"><b>INSTAGRAM</b><span>掃我追蹤</span></div>
-            <img src="img/ig-qr.png" alt="Instagram @accucrazy.eth QR code">
+        <div class="bt-deal">
+            <figure class="op-anim op-d2"><img src="img/deal-relove-team.jpg" alt="Relove 團隊與 Ian 拿著恭賀成交紅布條合照"><figcaption><b>Relove 購入 NVIDIA DGX Spark</b>台灣私密保養品牌</figcaption></figure>
+            <figure class="op-anim op-d3"><img src="img/deal-relove-banner.jpg" alt="恭賀成交紅布條掛在新電腦螢幕上"><figcaption><b>美力 × 算力,全面升級</b>紅布條直接掛上新電腦</figcaption></figure>
         </div>
     </div>
-    <div class="meta op-meta">
-        <span>Ian Wu · Accucrazy / The Pocket Company</span>
-        <span class="pg">28 / 28</span>
-    </div>
+    <div class="meta op-meta"><span>Relove × Accucrazy · 每成交一台,我們都拍一張「賀成交」</span><span class="pg">28 / 29</span></div>
 </div>
+
+
+<div class="slide tf" data-slide="bt_cta">
+    <img class="tf-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
+    <h2 class="tf-h"><span>想讓口袋公司幫你？<em class="tf-r">兩種開始方式</em></span></h2>
+    <div class="cta-body">
+        <div class="cta-txt">
+            <div class="cta-opt"><i>01</i><div><b>口碑行銷合作</b><p>我們幫你聽客人、寫內容、做圖做影片、發出去。<br>好肖嗎那一整套，換成你的品牌。</p></div></div>
+            <div class="cta-opt"><i>02</i><div><b>試用 Pandora</b><p>先看看社群上，客人怎麼講你，<br>怎麼講你的對手。</p></div></div>
+            <div class="cta-gov">現在有政府 AI 轉型補助，導入可以一起申請。</div>
+        </div>
+        <div class="cta-qr">
+            <img src="img/ig-qr.png" alt="Instagram @accucrazy.eth QR code">
+            <b>Instagram 私訊我</b>
+            <span>Ian Wu · Accucrazy<br>The Pocket Company</span>
+        </div>
+    </div>
+    <div class="meta tf-meta"><span>Ian Wu · Accucrazy / The Pocket Company</span><span class="pg">29 / 29</span></div>
+</div>
+
+
+
+
 
 
 
