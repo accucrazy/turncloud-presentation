@@ -4199,7 +4199,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
 .bt-flow span.me { background: var(--green); color: #fff; border-color: var(--green); }
 
 .bt-bars { display: flex; flex-direction: column; justify-content: space-evenly; padding: 1.6cqh 2.6cqh; }
-.bt-bars-h, .bt-bar { display: grid; grid-template-columns: 8cqh 19cqh 1fr 10cqh; gap: 1.4cqh; align-items: center; }
+.bt-bars-h, .bt-bar { display: grid; grid-template-columns: 8cqh 25cqh 1fr 10cqh; gap: 1.4cqh; align-items: center; }
 .bt-bars-h { font-family: 'JetBrains Mono', monospace; font-size: 1.5cqh; color: var(--dim-2, #64748b); letter-spacing: 1px; padding-bottom: 0.8cqh; border-bottom: 2px solid var(--border); }
 .bt-bars-h span:last-child { text-align: right; }
 .bt-bar { padding: 0.75cqh 0; border-bottom: 1px solid var(--border-soft); }
@@ -4210,6 +4210,15 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
 .bt-bar em { font-style: normal; font-family: 'JetBrains Mono', monospace; font-size: 2.2cqh; font-weight: 800; color: var(--dim); text-align: right; }
 .bt-bar.on span { color: #d97706; } .bt-bar.on b { color: var(--text); font-weight: 900; }
 .bt-bar.on i { background: linear-gradient(90deg, var(--orange), var(--orange-light)); } .bt-bar.on em { color: var(--text); }
+
+.bt-side2 { display: flex; flex-direction: column; justify-content: space-between; gap: 1.6cqh; min-height: 0; }
+.bt-side2 .mt-pt { padding: 1.5cqh 2.2cqh; }
+.bt-side2 .mt-pt b { font-size: 2.9cqh; } .bt-side2 .mt-pt span { font-size: 2.2cqh; }
+.bt-what { margin: 0; display: grid; grid-template-columns: 26cqh 1fr; gap: 2cqh; align-items: center; padding: 1.4cqh; }
+.bt-what img { width: 26cqh; height: 32cqh; object-fit: cover; border-radius: 12px; }
+.bt-what figcaption { font-size: 2.3cqh; line-height: 1.55; color: var(--dim); }
+.bt-what figcaption b { display: block; font-size: 3cqh; font-weight: 900; color: var(--text); margin-bottom: 0.6cqh; }
+.bt-what figcaption small { display: block; margin-top: 0.8cqh; font-size: 1.6cqh; color: var(--dark); font-family: 'JetBrains Mono', monospace; }
 
 </style>
 </head>
@@ -4610,8 +4619,8 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
     <div class="bg-image" style="background-image: url('https://accucrazy.github.io/turncloud-presentation/img/anim_backdrop.jpg');"></div>
     <div class="op-stage">
         <div class="op-head op-anim op-d1">
-            <div class="tag tag-orange">跟上季節 · 一家美甲店的 11 月 · INSTAGRAM</div>
-            <h2 class="op-title mt-bigtitle">優惠款 47 讚,<span class="o">應援甲 15,443 讚</span></h2>
+            <div class="tag tag-orange">跟上季節 · 一家美甲店的 11 月 · BTS 高雄演唱會</div>
+            <h2 class="op-title mt-bigtitle">優惠款 47 讚,<span class="o">演唱會美甲 15,443 讚</span></h2>
         </div>
         <div class="bt-meme">
             <div class="op-card bt-bars op-anim op-d2">
@@ -4619,46 +4628,46 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
                 <div class="bt-bar"><span>11/05</span><b>11 月優惠款</b><i style="--w:0.47"></i><em>72</em></div>
                 <div class="bt-bar"><span>11/09</span><b>豹紋個性款</b><i style="--w:0.36"></i><em>55</em></div>
                 <div class="bt-bar"><span>11/14</span><b>粉咖乳牛紋</b><i style="--w:0.35"></i><em>54</em></div>
-                <div class="bt-bar on"><span>11/16</span><b>應援甲 · 第 1 天</b><i style="--w:4.54"></i><em>701</em></div>
-                <div class="bt-bar on"><span>11/17</span><b>應援甲 · 第 2 天</b><i style="--w:15.90"></i><em>2,455</em></div>
-                <div class="bt-bar on"><span>11/18</span><b>應援甲 · 第 3 天</b><i style="--w:69.15"></i><em>10,679</em></div>
-                <div class="bt-bar on"><span>11/19</span><b>應援甲 · 第 4 天</b><i style="--w:100.00"></i><em>15,443</em></div>
-                <div class="bt-bar on"><span>11/20</span><b>應援甲 · 第 5 天</b><i style="--w:7.95"></i><em>1,227</em></div>
+                <div class="bt-bar on"><span>11/16</span><b>演唱會美甲 第 1 天</b><i style="--w:4.54"></i><em>701</em></div>
+                <div class="bt-bar on"><span>11/17</span><b>演唱會美甲 第 2 天</b><i style="--w:15.90"></i><em>2,455</em></div>
+                <div class="bt-bar on"><span>11/18</span><b>演唱會美甲 第 3 天</b><i style="--w:69.15"></i><em>10,679</em></div>
+                <div class="bt-bar on"><span>11/19</span><b>演唱會美甲 第 4 天</b><i style="--w:100.00"></i><em>15,443</em></div>
+                <div class="bt-bar on"><span>11/20</span><b>演唱會美甲 第 5 天</b><i style="--w:7.95"></i><em>1,227</em></div>
                 <div class="bt-bar"><span>11/22</span><b>11 月優惠款</b><i style="--w:0.30"></i><em>47</em></div>
             </div>
-            <div class="mt-pts bt-side">
-                <div class="mt-pt op-anim op-d3"><b>11 月這 9 篇,<i>5 篇跟著演唱會</i></b><span>「每天一篇應援甲,直到演唱會結束」</span></div>
-                <div class="mt-pt op-anim op-d4"><b>同一家店、<i>同一個月</i></b><span>其他貼文 47–72 讚,應援甲最高 15,443 讚</span></div>
+            <div class="bt-side2">
+                <figure class="op-card bt-what op-anim op-d3"><img src="img/cheer-nails.jpg" alt="演唱會應援美甲示意圖:紫色指甲上畫著小兔子、小熊、小狗,手握紫色應援手燈"><figcaption><b>應援甲是什麼?</b>追星族去看演唱會前做的美甲:畫上可愛角色、塗偶像的應援色。<small>示意圖 · Banana 生成</small></figcaption></figure>
+                <div class="mt-pt op-anim op-d4"><b>BTS 高雄連唱三場,<i>這家店連發 5 天</i></b><span>「每天一篇應援甲,直到演唱會結束」</span></div>
                 <div class="mt-pt op-anim op-d5"><b>店家自己寫:<i>好幾篇文不用想文案</i></b><span>題目對了,內容自己會長出來</span></div>
             </div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Pandora 訂閱池 · Instagram · 桃園一家美甲店 2026 年 11 月 Pandora 收到的全部貼文 · 讚數為 2026-12-13 抓取時 · 不列店名</span><span class="pg">10 / 17</span></div>
+    <div class="meta op-meta"><span>Pandora 訂閱池 · Instagram · 桃園一家美甲店 2026 年 11 月 Pandora 收到的全部貼文 · BTS 高雄世運主場館 11/19、11/21、11/22 三場 · 讚數為 2026-12-13 抓取時 · 不列店名</span><span class="pg">10 / 17</span></div>
 </div>
 
 
-<div class="slide op op-reveal" data-slide="case_taitie">
+<div class="slide op op-reveal" data-slide="case_beef">
     <div class="bg-image" style="background-image: url('https://accucrazy.github.io/turncloud-presentation/img/anim_backdrop.jpg');"></div>
     <div class="op-stage hx-stage">
         <div class="op-reveal-media op-anim op-d1">
             <div class="op-phone">
-                <video src="img/case-taitie.mp4" poster="img/case-taitie-poster.jpg" playsinline preload="metadata" controls></video>
+                <video src="img/case-beef.mp4" poster="img/case-beef-poster.jpg" playsinline preload="metadata" controls></video>
             </div>
             <div class="op-audio-hint" data-audio-hint>♪ 點影片開聲</div>
         </div>
         <div class="hx-info">
             <div class="op-anim op-d1">
-                <div class="tag tag-orange">榜上第 9 名 → 好肖嗎 · 全 AI 生成</div>
-                <h2 class="op-title mt-bigtitle">早上的熱點,<span class="o">隔天的頻道冠軍</span></h2>
+                <div class="tag tag-orange">網友一篇貼文 → 好肖嗎 · 全 AI 生成</div>
+                <h2 class="op-title mt-bigtitle">一篇 383 讚的貼文,<span class="o">變成 IG 2 萬次觀看</span></h2>
             </div>
             <div class="mt-pts">
-                <div class="mt-pt op-anim op-d2"><b>11/12 早上 9 點,<i>機器自己選題</i></b><span>Pandora 原文逐字核對過才准用</span></div>
-                <div class="mt-pt op-anim op-d3"><b>30 秒、<i>三個打臉點</i></b><span>不演新聞,演「沒買票硬搶位子的那種人」</span></div>
-                <div class="mt-pt g op-anim op-d4"><b>YouTube <i>5,108 次</i>,293 支裡第一名</b><span>同一條公式:捷運插隊 2,746 · 火鍋店外食 2,459</span></div>
+                <div class="mt-pt op-anim op-d2"><b>12/6 晚上 9 點,<i>機器自己選題</i></b><span>Threads 上有人分享:客人點了牛肉堡,反說店員歧視吃素</span></div>
+                <div class="mt-pt op-anim op-d3"><b>32 秒、<i>三個打臉點</i></b><span>不演原文,演「自己點錯,還要店家賠功德」的那種人</span></div>
+                <div class="mt-pt g op-anim op-d4"><b>IG <i>20,556 次</i>,好肖嗎 IG 第一名</b><span>12/7 晚上上架 · 三個平台合計 20,920 次</span></div>
             </div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Live example — 好肖嗎「霸位倚老賣老,補票送警察管束?」· 16-second cut of the 30 s short</span><span class="pg">11 / 17</span></div>
+    <div class="meta op-meta"><span>Live example — 好肖嗎「點牛肉怪歧視，功德是肉汁口味？」· 32 s · 觀看數為 2026-12-14 20:25 抓取 · 原貼文讚數為選題當時</span><span class="pg">11 / 17</span></div>
 </div>
 
 
@@ -4695,77 +4704,82 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
 <div class="bg-image" style="background-image: url('https://accucrazy.github.io/turncloud-presentation/img/anim_backdrop.jpg');"></div>
 <div class="op-stage">
 <div class="op-head op-anim op-d1">
-<div class="tag tag-green">成績單 · 好肖嗎 @accubabies · 10/12–11/18 · 38 天</div>
-<h2 class="op-title mt-bigtitle">一台地端電腦,<span class="g">三個平台 20 萬次觀看</span></h2>
+<div class="tag tag-green">成績單 · 好肖嗎 @accubabies · 10/12–12/14 · 64 天</div>
+<h2 class="op-title mt-bigtitle">一台地端電腦,<span class="g">三個平台 42 萬次觀看</span></h2>
 </div>
 <div class="rs-wrap">
 <div class="rs-left">
 <div class="rs-kpis mt-big-kpis op-anim op-d2">
-<div class="op-card rs-kpi"><div class="op-label">YouTube</div><div class="rs-num">86,358</div><div class="op-body">293 支</div></div>
-<div class="op-card rs-kpi"><div class="op-label">Instagram</div><div class="rs-num">63,621</div><div class="op-body">115 支 · 21 天</div></div>
-<div class="op-card rs-kpi"><div class="op-label">Threads</div><div class="rs-num">48,500</div><div class="op-body">290 則</div></div>
+<div class="op-card rs-kpi"><div class="op-label">YouTube</div><div class="rs-num">160,598</div><div class="op-body">542 支</div></div>
+<div class="op-card rs-kpi"><div class="op-label">Instagram</div><div class="rs-num">204,982</div><div class="op-body">246 支 · 47 天</div></div>
+<div class="op-card rs-kpi"><div class="op-label">Threads</div><div class="rs-num">58,105</div><div class="op-body">535 則</div></div>
 </div>
 <div class="op-card rs-chart rs-cum op-anim op-d3">
 <div class="op-label">YouTube 累積觀看 · 依上架日累加 · 下排是累積支數</div>
 <svg class="rs-cum-svg" viewBox="0 0 860 420" preserveAspectRatio="xMidYMid meet" aria-label="YouTube 累積觀看">
 <defs><linearGradient id="rsCumFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10b981" stop-opacity=".38"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></linearGradient></defs>
-<line class="rs-grid" x1="70" y1="281.1" x2="805" y2="281.1"/><text class="rs-ytick" x="58" y="286.1">2 萬</text>
-<line class="rs-grid" x1="70" y1="212.2" x2="805" y2="212.2"/><text class="rs-ytick" x="58" y="217.2">4 萬</text>
-<line class="rs-grid" x1="70" y1="143.3" x2="805" y2="143.3"/><text class="rs-ytick" x="58" y="148.3">6 萬</text>
-<line class="rs-grid" x1="70" y1="74.4" x2="805" y2="74.4"/><text class="rs-ytick" x="58" y="79.4">8 萬</text>
+<line class="rs-grid" x1="70" y1="277.1" x2="805" y2="277.1"/><text class="rs-ytick" x="58" y="282.1">4 萬</text>
+<line class="rs-grid" x1="70" y1="204.1" x2="805" y2="204.1"/><text class="rs-ytick" x="58" y="209.1">8 萬</text>
+<line class="rs-grid" x1="70" y1="131.2" x2="805" y2="131.2"/><text class="rs-ytick" x="58" y="136.2">12 萬</text>
+<line class="rs-grid" x1="70" y1="58.2" x2="805" y2="58.2"/><text class="rs-ytick" x="58" y="63.2">16 萬</text>
 <line class="rs-axis" x1="70" y1="350" x2="805" y2="350"/>
-<path class="rs-area" d="M70.0,350.0 L189.2,278.2 L328.2,246.6 L467.3,197.0 L606.4,135.2 L745.4,77.8 L805.0,52.5 L805.0,350 L70.0,350 Z"/>
-<path class="rs-line" d="M70.0,350.0 L189.2,278.2 L328.2,246.6 L467.3,197.0 L606.4,135.2 L745.4,77.8 L805.0,52.5" pathLength="1"/>
+<path class="rs-area" d="M70.0,350.0 L151.7,307.0 L233.3,295.1 L315.0,264.8 L396.7,231.1 L478.3,199.2 L560.0,171.7 L641.7,149.4 L723.3,79.1 L805.0,57.1 L805.0,350 L70.0,350 Z"/>
+<path class="rs-line" d="M70.0,350.0 L151.7,307.0 L233.3,295.1 L315.0,264.8 L396.7,231.1 L478.3,199.2 L560.0,171.7 L641.7,149.4 L723.3,79.1 L805.0,57.1" pathLength="1"/>
 <g class="rs-pt" style="--k:0">
 <text class="rs-x" x="70.0" y="380">10/12</text>
 </g>
 <g class="rs-pt" style="--k:1">
-<circle cx="189.2" cy="278.2" r="7"/>
-<text class="rs-v" x="189.2" y="260.2">2.1 萬</text>
-<text class="rs-x" x="189.2" y="380">10/18</text>
-<text class="rs-n" x="189.2" y="405">36 支</text>
+<circle cx="151.7" cy="307.0" r="7"/>
 </g>
 <g class="rs-pt" style="--k:2">
-<circle cx="328.2" cy="246.6" r="7"/>
-<text class="rs-v" x="328.2" y="228.6">3.0 萬</text>
-<text class="rs-x" x="328.2" y="380">10/25</text>
-<text class="rs-n" x="328.2" y="405">70 支</text>
+<circle cx="233.3" cy="295.1" r="7"/>
+<text class="rs-x" x="233.3" y="380">10/26</text>
+<text class="rs-n" x="233.3" y="405">70 支</text>
 </g>
 <g class="rs-pt" style="--k:3">
-<circle cx="467.3" cy="197.0" r="7"/>
-<text class="rs-v" x="467.3" y="179.0">4.4 萬</text>
-<text class="rs-x" x="467.3" y="380">11/1</text>
-<text class="rs-n" x="467.3" y="405">126 支</text>
+<circle cx="315.0" cy="264.8" r="7"/>
+<text class="rs-v" x="315.0" y="246.8">4.7 萬</text>
 </g>
 <g class="rs-pt" style="--k:4">
-<circle cx="606.4" cy="135.2" r="7"/>
-<text class="rs-v" x="606.4" y="117.19999999999999">6.2 萬</text>
-<text class="rs-x" x="606.4" y="380">11/8</text>
-<text class="rs-n" x="606.4" y="405">196 支</text>
+<circle cx="396.7" cy="231.1" r="7"/>
+<text class="rs-x" x="396.7" y="380">11/9</text>
+<text class="rs-n" x="396.7" y="405">204 支</text>
 </g>
 <g class="rs-pt" style="--k:5">
-<circle cx="745.4" cy="77.8" r="7"/>
-<text class="rs-v" x="745.4" y="59.8">7.9 萬</text>
+<circle cx="478.3" cy="199.2" r="7"/>
+<text class="rs-v" x="478.3" y="181.2">8.3 萬</text>
 </g>
 <g class="rs-pt" style="--k:6">
-<circle cx="805.0" cy="52.5" r="7"/>
-<text class="rs-x" x="805.0" y="380">11/18</text>
-<text class="rs-n" x="805.0" y="405">293 支</text>
+<circle cx="560.0" cy="171.7" r="7"/>
+<text class="rs-x" x="560.0" y="380">11/23</text>
+<text class="rs-n" x="560.0" y="405">344 支</text>
 </g>
-<g class="rs-end"><text class="rs-endv" x="809.0" y="28.5">86,358</text></g>
+<g class="rs-pt" style="--k:7">
+<circle cx="641.7" cy="149.4" r="7"/>
+<text class="rs-v" x="641.7" y="131.4">11.0 萬</text>
+</g>
+<g class="rs-pt" style="--k:8">
+<circle cx="723.3" cy="79.1" r="7"/>
+</g>
+<g class="rs-pt" style="--k:9">
+<circle cx="805.0" cy="57.1" r="7"/>
+<text class="rs-x" x="805.0" y="380">12/14</text>
+<text class="rs-n" x="805.0" y="405">542 支</text>
+</g>
+<g class="rs-end"><text class="rs-endv" x="809.0" y="33.1">160,598</text></g>
 </svg>
 </div>
 </div>
 <div class="mt-side op-anim op-d4">
 <div class="mt-pts">
-<div class="mt-pt g"><b>媒體價值 <i>約 NT$6 萬</i></b><span>20 萬次觀看 × CPM NT$300</span></div>
-<div class="mt-pt g"><b>雲端 API <i>約 NT$6.5 萬</i></b><span>Seedance 2.5 · US$2,000 · 293 支 × 30 秒</span></div>
-<div class="mt-pt g"><b>地端電費 <i>約 NT$270</i></b><span>60W × 38 天 × 每度 5 元</span></div>
+<div class="mt-pt g"><b>媒體價值 <i>約 NT$12.7 萬</i></b><span>42 萬次觀看 × CPM NT$300</span></div>
+<div class="mt-pt g"><b>雲端 API <i>約 NT$12 萬</i></b><span>Seedance 2.5 · US$3,740 · 542 支 × 30 秒</span></div>
+<div class="mt-pt g"><b>地端電費 <i>約 NT$460</i></b><span>60W × 64 天 × 每度 5 元</span></div>
 </div>
 </div>
 </div>
 </div>
-<div class="meta op-meta"><span>Views: platform APIs 2026-11-18 · CPM NT$300 assumed · Seedance 2.5 ≈ $0.23/s 720p (est.) · 60 W × 912 h = 55 kWh</span><span class="pg">13 / 17</span></div>
+<div class="meta op-meta"><span>Views: platform APIs 2026-12-14 20:25 · CPM NT$300 assumed · Seedance 2.5 ≈ $0.23/s 720p (est.) · 60 W × 1,536 h = 92 kWh · 劇本文字由雲端模型撰寫,影片在地端算</span><span class="pg">13 / 17</span></div>
 </div>
 
 
