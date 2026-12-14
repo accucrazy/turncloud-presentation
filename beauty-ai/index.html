@@ -4220,6 +4220,42 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
 .bt-what figcaption b { display: block; font-size: 3cqh; font-weight: 900; color: var(--text); margin-bottom: 0.6cqh; }
 .bt-what figcaption small { display: block; margin-top: 0.8cqh; font-size: 1.6cqh; color: var(--dark); font-family: 'JetBrains Mono', monospace; }
 
+/* e/acc Canva page */
+.cv-slide { padding: 0; background: #000; }
+.cv-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; }
+.cv-meta span:first-child { display: none; }
+.cv-meta .pg { color: rgba(255,255,255,.85); }
+body:has(.cv-slide.active) .brand-corner { display: none; }
+/* guess-the-human A/B */
+.bt-ab { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 3cqh; margin-top: 2.8cqh; }
+.bt-ab-post { padding: 2.8cqh 3.2cqh; display: flex; flex-direction: column; gap: 1.4cqh; min-height: 0; }
+.bt-ab-top { display: flex; align-items: center; gap: 1.6cqh; }
+.bt-ab-top i { font-style: normal; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 3.4cqh; width: 6cqh; height: 6cqh; border-radius: 50%; background: var(--text); color: #fff; display: grid; place-items: center; flex: none; }
+.bt-ab-top span { font-family: 'JetBrains Mono', monospace; font-size: 1.9cqh; color: var(--dark); letter-spacing: 0.08em; }
+.bt-ab-post h3 { margin: 0.4cqh 0 0; font-size: 3.7cqh; font-weight: 900; line-height: 1.35; color: var(--text); }
+.bt-ab-post p { margin: 0; font-size: 3.25cqh; line-height: 1.72; color: var(--text-soft); }
+.bt-hand { margin: 2.6cqh 0 0.6cqh; text-align: center; font-size: 3.4cqh; color: var(--dim); }
+.bt-hand b { color: var(--text); font-weight: 900; } .bt-hand u { text-decoration: none; color: var(--dark); margin: 0 2.4cqh; }
+.bt-ab-rev { margin-top: 2.2cqh; gap: 2.4cqh; }
+.bt-ab-rev .bt-ab-post { padding: 2.2cqh 2.8cqh; gap: 1cqh; }
+.bt-ab-rev .bt-ab-post h3 { font-size: 3.5cqh; } .bt-ab-rev .bt-ab-post p { font-size: 2.95cqh; line-height: 1.7; }
+.bt-ab-who { align-self: flex-start; font-size: 2.4cqh; font-weight: 900; padding: 0.5cqh 1.6cqh; border-radius: 999px; }
+.bt-ab-who.raw { background: #f1f5f9; color: var(--dim); }
+.bt-ab-who.tuned { background: var(--green-bg); color: #047857; }
+.bt-ab-post mark { background: none; padding: 0 0.2em; border-radius: 4px; }
+.bt-ab-post mark.x { background: #fee2e2; color: #991b1b; }
+.bt-ab-post mark.y { background: #d1fae5; color: #065f46; font-weight: 800; }
+.bt-ab-why { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4cqh; margin: 2cqh 0 0.6cqh; }
+.bt-ab-why div { font-size: 2.8cqh; color: var(--dim); display: flex; align-items: center; gap: 1.4cqh; }
+.bt-ab-why b { font-family: 'JetBrains Mono', monospace; font-size: 2.4cqh; width: 4.4cqh; height: 4.4cqh; border-radius: 50%; background: var(--text); color: #fff; display: grid; place-items: center; flex: none; }
+.bt-ab-why i { font-style: normal; font-weight: 900; color: var(--text); }
+/* training loop */
+.bt-train { flex: 1; margin-top: 3.4cqh; }
+.bt-train .bt-k span { color: #0e7490; background: var(--cyan-bg); }
+.bt-train .bt-k b { font-size: 4.6cqh; } .bt-train .bt-k p { font-size: 3.4cqh; }
+.bt-quote { margin: 3.6cqh 0 2cqh; padding: 1.2cqh 0 1.2cqh 3cqh; border-left: 0.8cqh solid var(--cyan); font-size: 3.6cqh; line-height: 1.6; color: var(--dim); }
+.bt-quote b { color: var(--text); font-weight: 900; }
+
 </style>
 </head>
 <body>
@@ -4300,7 +4336,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
     </div>
     <div class="meta op-meta">
         <span>Speaker — Ian Wu · Founder &amp; CEO, Accucrazy / The Pocket Company</span>
-        <span class="pg">02 / 17</span>
+        <span class="pg">02 / 21</span>
     </div>
 </div>
 
@@ -4329,8 +4365,82 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
     </div>
     <div class="meta op-meta">
         <span>About Accucrazy — 2017 → 2026 · A TurnCloud Company (TWSE:6870)</span>
-        <span class="pg">03 / 17</span>
+        <span class="pg">03 / 21</span>
     </div>
+</div>
+
+
+<div class="slide cv-slide" data-slide="eacc"><img class="cv-img" src="https://accucrazy.github.io/turncloud-presentation/img/canva/ai-talk-12.jpg" alt="e/acc 有效加速主義 Effective Accelerationism:儘管人工智慧存在潛在風險,但追求通用人工智慧是人類社會進步的必然;e/acc 主張人工智慧技術應廣泛共享,不應被少數集團獨占"><div class="meta cv-meta"><span>AI Talk · e/acc</span><span class="pg">04 / 21</span></div></div>
+
+
+<div class="slide op" data-slide="bt_guess">
+    <div class="bg-image" style="background-image: url('https://accucrazy.github.io/turncloud-presentation/img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-orange">互動 · 舉手</div>
+            <h2 class="op-title mt-bigtitle">這兩篇,<span class="o">哪一篇是真人寫的?</span></h2>
+        </div>
+        <div class="bt-ab op-anim op-d2">
+            <div class="op-card bt-ab-post">
+                <div class="bt-ab-top"><i>A</i><span>Dcard · 美妝版</span></div>
+                <h3>第一次搶到演唱會門票！社畜去做了應援美甲✨</h3>
+                <p>24歲社畜人生第一場演唱會，搶到票時真的激動到手抖！<br>為了盛裝出席，特地預約做了應援美甲。把應援色揉進暈染裡，再點綴一點細閃碎鑽，低調又有滿滿追星魂，日常上班看著也超療癒～<br>現在每天打字看著雙手都在倒數進場，太幸福了！大家去看演唱會也會特地做指甲嗎？</p>
+            </div>
+            <div class="op-card bt-ab-post">
+                <div class="bt-ab-top"><i>B</i><span>Dcard · 美妝版</span></div>
+                <h3>#分享 第一次搶到票！做了演唱會應援美甲~</h3>
+                <p>24年來第一次搶到演唱會門票！真的太感動了QQ<br>為了這個特別的日子，決定去做應援美甲！<br>我跟美甲師說我想要閃閃發亮、有應援色的感覺<br>她幫我做了超美的漸層＋小鑽點綴，低調又華麗！<br>現在每天看著手都好開心，已經開始期待演唱會了！</p>
+            </div>
+        </div>
+        <div class="bt-hand op-anim op-d3"><b>覺得 A 是真人寫的</b>,舉手<u>·</u><b>覺得是 B</b>,舉手</div>
+    </div>
+    <div class="meta op-meta"><span>互動 — 先舉手,下一頁揭曉</span><span class="pg">05 / 21</span></div>
+</div>
+
+
+<div class="slide op" data-slide="bt_reveal">
+    <div class="bg-image" style="background-image: url('https://accucrazy.github.io/turncloud-presentation/img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-green">揭曉</div>
+            <h2 class="op-title mt-bigtitle">兩篇都是 AI 寫的,<span class="g">差在有沒有訓練過</span></h2>
+        </div>
+        <div class="bt-ab bt-ab-rev op-anim op-d2">
+            <div class="op-card bt-ab-post">
+                <div class="bt-ab-top"><i>A</i><span>Dcard · 美妝版</span></div><div class="bt-ab-who raw">Gemini 2.5 Pro · 沒訓練過</div>
+                <h3>第一次搶到演唱會門票！社畜去做了應援美甲✨</h3>
+                <p>24歲社畜人生第一場演唱會，搶到票時真的激動到手抖！<br>為了<mark class="x">盛裝出席</mark>，特地預約做了應援美甲。把應援色<mark class="x">揉進暈染裡</mark>，再點綴一點細閃碎鑽，低調又有<mark class="x">滿滿追星魂</mark>，日常上班看著也超療癒～<br>現在每天打字看著雙手都在倒數進場，太幸福了！<mark class="x">大家去看演唱會也會特地做指甲嗎？</mark></p>
+            </div>
+            <div class="op-card bt-ab-post">
+                <div class="bt-ab-top"><i>B</i><span>Dcard · 美妝版</span></div><div class="bt-ab-who tuned">Moana · 同一個模型,用台灣社群貼文訓練過</div>
+                <h3><mark class="y">#分享</mark> 第一次搶到票！做了演唱會應援美甲~</h3>
+                <p>24年來第一次搶到演唱會門票！真的太感動了<mark class="y">QQ</mark><br>為了這個特別的日子，決定去做應援美甲！<br>我跟美甲師說我想要閃閃發亮、有應援色的感覺<br>她幫我做了超美的漸層＋小鑽點綴，低調又華麗！<br>現在每天看著手都好開心，已經開始期待演唱會了！</p>
+            </div>
+        </div>
+        <div class="bt-ab-why op-anim op-d3">
+            <div><b>A</b>用詞漂亮,最後丟一個問題:<i>像文案</i></div>
+            <div><b>B</b>「#分享」開頭、「QQ」、句子短:<i>Dcard 上的人真的這樣寫</i></div>
+        </div>
+    </div>
+    <div class="meta op-meta"><span>同一句指令:「24 歲上班族第一次搶到演唱會門票,去做了應援美甲,150 字以內,不提團名店名」· 兩個模型各跑一次,第一次的結果原文照登 · 2026-12-14</span><span class="pg">06 / 21</span></div>
+</div>
+
+
+<div class="slide op" data-slide="bt_train">
+    <div class="bg-image" style="background-image: url('https://accucrazy.github.io/turncloud-presentation/img/anim_backdrop.jpg');"></div>
+    <div class="op-stage">
+        <div class="op-head op-anim op-d1">
+            <div class="tag tag-cyan">模型訓練 · Fine-tune</div>
+            <h2 class="op-title mt-bigtitle">剛剛大家舉手,<span class="c">就是在訓練模型</span></h2>
+        </div>
+        <div class="bt-three bt-train">
+            <div class="op-card bt-k op-anim op-d2"><span>1 · 精選 Curate</span><b>挑出寫得好的真人貼文</b><p>Moana 讀的,是台灣人<br>在 Dcard、Threads 上真的在講的話。</p></div>
+            <div class="op-card bt-k op-anim op-d3"><span>2 · 微調 Fine-tune</span><b>同一個模型,學說話</b><p>不是換一個更大的模型,<br>是讓它多讀對的東西。</p></div>
+            <div class="op-card bt-k op-anim op-d4"><span>3 · 評分 Evaluation</span><b>人來選,哪篇比較像</b><p>選中的那篇,下一輪再餵回去。<br>剛剛的舉手,就是這一步。</p></div>
+        </div>
+        <div class="bt-quote op-anim op-d5">模型訓練裡最珍貴的評分,在創意人的手上。<br><b>美甲師每天挑哪張作品發,其實就在做這件事。</b></div>
+    </div>
+    <div class="meta op-meta"><span>AI Talk — 湧現 Emergence:Curate 最重要的精華 · 讓創意 Drive 模型優化 · Moana = Gemini 2.5 Pro 以台灣社群語料微調</span><span class="pg">07 / 21</span></div>
 </div>
 
 
@@ -4355,7 +4465,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
             </div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Pandora 訂閱池關鍵字檢索 · 台灣 · 2026-09-14 → 12-13 · 美甲、美睫、霧眉、做臉、熱蠟、美容院、髮廊、美髮、醫美、皮秒、電波、音波 · 已排除手錶、牙刷等無關貼文 · 原文節錄、不列作者</span><span class="pg">04 / 17</span></div>
+    <div class="meta op-meta"><span>Pandora 訂閱池關鍵字檢索 · 台灣 · 2026-09-14 → 12-13 · 美甲、美睫、霧眉、做臉、熱蠟、美容院、髮廊、美髮、醫美、皮秒、電波、音波 · 已排除手錶、牙刷等無關貼文 · 原文節錄、不列作者</span><span class="pg">08 / 21</span></div>
 </div>
 
 
@@ -4381,7 +4491,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
             </div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Pandora 訂閱池 · Threads · 股市 × 醫美的貼文 · 讚數為 2026-12-13 抓取時 · 原文節錄、不列作者</span><span class="pg">05 / 17</span></div>
+    <div class="meta op-meta"><span>Pandora 訂閱池 · Threads · 股市 × 醫美的貼文 · 讚數為 2026-12-13 抓取時 · 原文節錄、不列作者</span><span class="pg">09 / 21</span></div>
 </div>
 
 
@@ -4440,7 +4550,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
 
     <div class="meta agent-meta">
         <span>Pandora — AI Native Social Listening Agent · quant → qual</span>
-        <span class="pg">06 / 17</span>
+        <span class="pg">10 / 21</span>
     </div>
 </div>
 
@@ -4511,7 +4621,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
 
     <div class="meta agent-meta">
         <span>Moana — Culture Listening × Fine-tuned Generation · MVP LIVE</span>
-        <span class="pg">07 / 17</span>
+        <span class="pg">11 / 21</span>
     </div>
 </div>
 
@@ -4581,7 +4691,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
             <div class="clp-replay" onclick="var s=this.closest('.slide');s.classList.remove('active');void s.offsetWidth;s.classList.add('active');event.stopPropagation();">↻ 重播</div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Pandora Culture Listening 報告「麥當勞品牌與台灣速食產業競品及文化洞察分析」2026-10-15 · 貼文、洞察、切角、Dcard 文皆為原文節錄 · 配圖由 Banana 依報告的圖片方向產生</span><span class="pg">08 / 17</span></div>
+    <div class="meta op-meta"><span>Pandora Culture Listening 報告「麥當勞品牌與台灣速食產業競品及文化洞察分析」2026-10-15 · 貼文、洞察、切角、Dcard 文皆為原文節錄 · 配圖由 Banana 依報告的圖片方向產生</span><span class="pg">12 / 21</span></div>
 </div>
 
 
@@ -4611,7 +4721,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
             </div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Pandora Trends — type:top · 2026-12-11 → 12-13 · 跟不跟由 Accucrazy 依美業品牌安全原則判斷</span><span class="pg">09 / 17</span></div>
+    <div class="meta op-meta"><span>Pandora Trends — type:top · 2026-12-11 → 12-13 · 跟不跟由 Accucrazy 依美業品牌安全原則判斷</span><span class="pg">13 / 21</span></div>
 </div>
 
 
@@ -4642,7 +4752,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
             </div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Pandora 訂閱池 · Instagram · 桃園一家美甲店 2026 年 11 月 Pandora 收到的全部貼文 · BTS 高雄世運主場館 11/19、11/21、11/22 三場 · 讚數為 2026-12-13 抓取時 · 不列店名</span><span class="pg">10 / 17</span></div>
+    <div class="meta op-meta"><span>Pandora 訂閱池 · Instagram · 桃園一家美甲店 2026 年 11 月 Pandora 收到的全部貼文 · BTS 高雄世運主場館 11/19、11/21、11/22 三場 · 讚數為 2026-12-13 抓取時 · 不列店名</span><span class="pg">14 / 21</span></div>
 </div>
 
 
@@ -4667,7 +4777,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
             </div>
         </div>
     </div>
-    <div class="meta op-meta"><span>Live example — 好肖嗎「點牛肉怪歧視，功德是肉汁口味？」· 32 s · 觀看數為 2026-12-14 20:25 抓取 · 原貼文讚數為選題當時</span><span class="pg">11 / 17</span></div>
+    <div class="meta op-meta"><span>Live example — 好肖嗎「點牛肉怪歧視，功德是肉汁口味？」· 32 s · 觀看數為 2026-12-14 20:25 抓取 · 原貼文讚數為選題當時</span><span class="pg">15 / 21</span></div>
 </div>
 
 
@@ -4696,7 +4806,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
 </div>
 </div>
 </div>
-<div class="meta op-meta"><span>One box, 24 hours — timers and services, zero hands on</span><span class="pg">12 / 17</span></div>
+<div class="meta op-meta"><span>One box, 24 hours — timers and services, zero hands on</span><span class="pg">16 / 21</span></div>
 </div>
 
 
@@ -4779,7 +4889,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
 </div>
 </div>
 </div>
-<div class="meta op-meta"><span>Views: platform APIs 2026-12-14 20:25 · CPM NT$300 assumed · Seedance 2.5 ≈ $0.23/s 720p (est.) · 60 W × 1,536 h = 92 kWh · 劇本文字由雲端模型撰寫,影片在地端算</span><span class="pg">13 / 17</span></div>
+<div class="meta op-meta"><span>Views: platform APIs 2026-12-14 20:25 · CPM NT$300 assumed · Seedance 2.5 ≈ $0.23/s 720p (est.) · 60 W × 1,536 h = 92 kWh · 劇本文字由雲端模型撰寫,影片在地端算</span><span class="pg">17 / 21</span></div>
 </div>
 
 
@@ -4815,7 +4925,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
     </div>
     <div class="meta demo-meta">
         <span>Stacey × Pandora — Dr.Wu Sentiment Analysis Live</span>
-        <span class="pg">14 / 17</span>
+        <span class="pg">18 / 21</span>
     </div>
 </div>
 
@@ -4832,7 +4942,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
             <figure class="op-anim op-d3"><img src="img/deal-relove-banner.jpg" alt="恭賀成交紅布條掛在新電腦螢幕上"><figcaption><b>美力 × 算力,全面升級</b>紅布條直接掛上新電腦</figcaption></figure>
         </div>
     </div>
-    <div class="meta op-meta"><span>Relove × Accucrazy · 每成交一台,我們都拍一張「賀成交」</span><span class="pg">15 / 17</span></div>
+    <div class="meta op-meta"><span>Relove × Accucrazy · 每成交一台,我們都拍一張「賀成交」</span><span class="pg">19 / 21</span></div>
 </div>
 
 
@@ -4854,7 +4964,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
             <div><i>3</i>你挑一篇,按下發佈</div>
         </div>
     </div>
-    <div class="meta op-meta"><span>The Pocket Company — Pandora 聽 · Moana 寫 · Banana 畫 · Stacey 統籌</span><span class="pg">16 / 17</span></div>
+    <div class="meta op-meta"><span>The Pocket Company — Pandora 聽 · Moana 寫 · Banana 畫 · Stacey 統籌</span><span class="pg">20 / 21</span></div>
 </div>
 
 
@@ -4876,7 +4986,7 @@ h3 { font-size: 3cqh; font-weight: 700; color: var(--text); }
     </div>
     <div class="meta op-meta">
         <span>Ian Wu · Accucrazy / The Pocket Company</span>
-        <span class="pg">17 / 17</span>
+        <span class="pg">21 / 21</span>
     </div>
 </div>
 
