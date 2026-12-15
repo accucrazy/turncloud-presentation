@@ -2,15 +2,15 @@
 
 美業論壇第 03 場（10:20–10:40，20 分鐘）· 講者 Ian Wu（Accucrazy / The Pocket Company 創辦人）· 活動主軸：留客｜效率｜曝光
 
-- 簡報：`index.html`（29 頁）。從 `meet-taipei/` 複製出來改的，版型相同；MEET TAIPEI 那份沒有動。
+- 簡報：`index.html`（31 頁）。從 `meet-taipei/` 複製出來改的，版型相同；MEET TAIPEI 那份沒有動。
 - 活動海報上的題目寫成「AI 與情」，簡報一律用「AI 輿情」。
 
 ## 檔案
 
-- `src/deck-body.html`：29 頁的內容，改字改這裡。`{B}` 會換成根目錄 `img/` 的 GitHub Pages 網址，頁碼由 build 自動重排。
+- `src/deck-body.html`：31 頁的內容，改字改這裡。`{B}` 會換成根目錄 `img/` 的 GitHub Pages 網址，頁碼由 build 自動重排。
 - `src/mt.css`：沿用 MEET TAIPEI 的版型。`src/bt.css`：這份新增的頁面（`bt-` 前綴）。
 - `src/build.py`：在 repo 根目錄跑 `python3 beauty-ai/src/build.py`，重建 `index.html`。
-- `img/`：從 MEET TAIPEI 帶過來的影片和截圖，加上 Relove 賀成交照片（已去除照片的拍攝資訊）、深色頁用的 Accucrazy logo，以及口袋公司團隊圖 `tpc-team.jpg`。
+- `img/`：從 MEET TAIPEI 帶過來的影片和截圖，加上 Relove 賀成交照片（已去除照片的拍攝資訊）、深色頁用的 Accucrazy logo，口袋公司團隊圖 `tpc-team.jpg`，以及 AI 膚況檢測的畫面 `sc-*.jpg`。
 - `src/tf-next-word.json`：第 11 頁接龍的原始數字（模型、前 6 名、每一步的機率）。
 
 ## 20 分鐘怎麼走
@@ -26,7 +26,7 @@
 | 11′ | 19–20 | 每天選題：前 20 名熱門只有 3 個能跟；一家美甲店跟著 BTS 高雄演唱會發演唱會美甲（應援甲） |
 | 12′30 | 21–23 | 「點牛肉怪歧視」案例（點影片開聲）、它的 24 小時、64 天成績單 |
 | 15′ | 24–25 | Stacey 一句話做出 DR.WU 熱門話題報告；留客／效率／曝光三件事 |
-| 16′30 | 26–29 | 結尾：內容飛輪 → 算力主權 → Relove 賀成交 → 兩種開始方式（口碑行銷合作、試用 Pandora，政府 AI 轉型補助）＋ IG QR |
+| 16′30 | 26–31 | 結尾：內容飛輪 → 算力主權 → AI 膚況檢測（一張自拍看 6 種光；檢測不是比準，是把對的人帶進店）→ Relove 賀成交 → 兩種開始方式（口碑行銷合作、試用 Pandora，政府 AI 轉型補助）＋ IG QR |
 
 時間不夠時，第 18 頁的動畫和第 24 頁可以跳過；再不夠，第 8 頁（Vtuber）和第 25 頁（三件事）也可以跳過。
 
@@ -47,8 +47,9 @@
 - 第 18、22、24 頁沿用 MEET TAIPEI 版，出處見 `meet-taipei/README.md`。
 - 第 26 頁：內容飛輪，數字同第 23 頁。
 - 第 27 頁：算力主權，概念沿用 MEET TAIPEI 版結尾；圖是根目錄的 `img/onprem_team.jpg`。
-- 第 28 頁：Relove 購入 NVIDIA DGX Spark 的「賀成交」照片，Ian 提供。
-- 第 29 頁：政府補助沿用其他場次的說法（「搭配政府 AI 轉型補助，現在導入，還能一起申請」），沒有寫方案名稱和金額；現場被問到細節再個別說明。
+- 第 28–29 頁：AI 膚況檢測的手機網頁畫面和分享卡。畫面裡的臉都是 AI 生成的示意臉，不是真實顧客；光譜影像是 AI 依同一張自拍模擬的，不是儀器拍攝；結果僅供保養參考，不是醫療診斷。
+- 第 30 頁：Relove 購入 NVIDIA DGX Spark 的「賀成交」照片，Ian 提供。
+- 第 31 頁：政府補助沿用其他場次的說法（「搭配政府 AI 轉型補助，現在導入，還能一起申請」），沒有寫方案名稱和金額；現場被問到細節再個別說明。
 - 已排除我們自己的帳號（Ian Wu、accucrazy.eth、accubabies、好肖嗎）。
 
 ## 操作
