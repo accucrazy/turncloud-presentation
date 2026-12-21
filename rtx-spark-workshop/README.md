@@ -6,7 +6,7 @@
 - 簡報：`index.html`（36 頁）── 線上 https://accucrazy.github.io/turncloud-presentation/rtx-spark-workshop/
 - 話術卡：`card.html`（簡報裡不再放話術卡的 QR，要給就直接傳連結） ── 算力主權（對三種客人各講一句）、書桌邊邊、示範公式、三支腳本＋可複製的 prompt、五句話術
 - 改內容：`src/new-slides.html`、`src/ian.css`、`src/build.py` 的 ORDER（排行榜和兩張月份長條圖的數字也在 build.py）；重建 `python3 rtx-spark-workshop/src/build.py`
-- 版型照 Ian 自己的 AI Talk 簡報：深色底、左上 ACCUCRAZY、紅色方塊標題、一頁一件事、用真實照片和截圖。第 3 頁直接用 AI Talk 的講者頁。倒數計時沿用 `brand-ai-workshop/src/workshop.css`、`workshop.js`。
+- 版型照 Ian 自己的 AI Talk 簡報：深色底、左上 ACCUCRAZY、紅色方塊標題、一頁一件事、用真實照片和截圖。第 3 頁講者頁的內容和照片沿用 The Pocket Company 官方簡報第 2 頁（beauty-ai、meet-taipei 同一份），改成這份的深色版型；底下一排是 Accucrazy／The Pocket Company 現為 TurnCloud 騰雲（TWSE: 6870）一員，用 `../brand/` 的 Accucrazy logo 和 `img/turncloud-mark.png`。倒數計時沿用 `brand-ai-workshop/src/workshop.css`、`workshop.js`。
 
 ## 這份在講什麼
 
