@@ -4674,36 +4674,28 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 
 /* 3: speaker — official intro content + Accucrazy / TPC / TurnCloud logo row */
 .ia-spk { flex: 1; min-height: 0; display: grid; grid-template-columns: 1.3fr 1fr; gap: 5cqh; }
-.ia-spk .tx { display: flex; flex-direction: column; justify-content: center; gap: 2.6cqh; min-width: 0; }
-.ia-spk .sub { font-size: 2.8cqh; color: var(--ia-dim); line-height: 1.5; }
-.ia-spk .sub b { color: var(--ia-ink); }
-.ia-spk .sub .r { color: var(--ia-red); font-weight: 900; }
-.ia-spk ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1.2cqh; }
-.ia-spk li { position: relative; padding-left: 2.6cqh; font-size: 2.9cqh; line-height: 1.45; color: var(--ia-dim); }
-.ia-spk li::before { content: ''; position: absolute; left: 0; top: 1.4cqh; width: 1cqh; height: 1cqh; background: var(--ia-red); }
+.ia-spk .tx { display: flex; flex-direction: column; justify-content: center; gap: 2.2cqh; min-width: 0; }
+.ia-spk .sub { font-size: 3.4cqh; font-weight: 900; letter-spacing: .02em; line-height: 1.2; }
+.ia-spk .sub .r { color: var(--ia-red); }
+.ia-spk .tl { display: flex; flex-direction: column; gap: .8cqh; padding: 1.4cqh 0 1.4cqh 2cqh; border-left: .5cqh solid var(--ia-red); }
+.ia-spk .tl div { display: flex; align-items: baseline; gap: 1.8cqh; }
+.ia-spk .tl b { font-size: 3.4cqh; font-weight: 900; color: var(--ia-red); letter-spacing: .02em; }
+.ia-spk .tl span { font-size: 2.9cqh; font-weight: 700; }
+.ia-spk ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1cqh; }
+.ia-spk li { position: relative; padding-left: 2.6cqh; font-size: 2.7cqh; line-height: 1.45; color: var(--ia-dim); }
+.ia-spk li::before { content: ''; position: absolute; left: 0; top: 1.3cqh; width: 1cqh; height: 1cqh; background: var(--ia-red); }
 .ia-spk li b { color: var(--ia-ink); }
 .ia-spk .chips { display: flex; flex-wrap: wrap; gap: 1.2cqh; }
-.ia-spk .chips span { font-size: 2.2cqh; font-weight: 700; border: .25cqh solid #4a4a4a; border-radius: 99px; padding: .5cqh 1.8cqh; }
+.ia-spk .chips span { font-size: 2.1cqh; font-weight: 700; border: .25cqh solid #4a4a4a; border-radius: 99px; padding: .4cqh 1.7cqh; }
 .ia-spk figure { margin: 0; position: relative; min-height: 0; border-radius: .8cqh; overflow: hidden; background: #222; }
 .ia-spk figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 25% 50%; }
 .ia-spk figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 3cqh 2cqh 1.6cqh; font-size: 1.8cqh; letter-spacing: .16em; color: #fff; background: linear-gradient(0deg, rgba(0, 0, 0, .8), transparent); }
-.ia-spk-logos { display: flex; align-items: center; gap: 2.2cqh; margin-top: 3.4cqh; padding-top: 2.8cqh; border-top: .3cqh solid var(--ia-line); }
-.ia-spk-logos .ac { height: 4.2cqh; width: auto; }
-.ia-spk-logos .tc { height: 6.4cqh; width: auto; margin-left: 1cqh; }
-.ia-spk-logos .sl { font-size: 3.4cqh; color: var(--ia-faint); }
-.ia-spk-logos .tpc { font-size: 3.1cqh; font-weight: 900; letter-spacing: .08em; }
-.ia-spk-logos .now { font-size: 2.6cqh; color: var(--ia-dim); }
-.ia-spk-logos .now:first-of-type { margin-left: 2cqh; }
-.ia-spk-logos .tcn { font-size: 3.4cqh; font-weight: 900; color: #1fc3e0; line-height: 1.1; }
-.ia-spk-logos .tcn small { display: block; font-size: 1.7cqh; font-weight: 700; color: var(--ia-dim); letter-spacing: .08em; }
-.ia-spk .sub { font-size: 3.6cqh; font-weight: 900; letter-spacing: .02em; }
-.ia-spk-logos { gap: 2.6cqh; }
-.ia-spk-logos .ac { height: 5cqh; }
-.ia-spk-logos .tc { height: 7.6cqh; }
-.ia-spk-logos .tpc { font-size: 3.6cqh; }
-.ia-spk-logos .now { font-size: 3cqh; }
-.ia-spk-logos .tcn { font-size: 4cqh; }
-.ia-spk-logos .tcn small { font-size: 1.9cqh; }
+.ia-spk-logos { display: grid; grid-template-columns: repeat(3, 1fr); align-items: center; margin-top: 3cqh; padding-top: 2.4cqh; border-top: .3cqh solid var(--ia-line); }
+.ia-spk-logos > div { display: flex; align-items: center; justify-content: center; height: 9cqh; }
+.ia-spk-logos > div + div { border-left: .25cqh solid var(--ia-line); }
+.ia-spk-logos .ac { width: 35cqh; height: auto; }
+.ia-spk-logos .tc { width: 25cqh; height: auto; }
+.ia-spk-logos .tpc { font-size: 3.5cqh; font-weight: 900; letter-spacing: .1em; line-height: 1.12; text-align: center; }
 </style>
 </head>
 <body>
@@ -4752,6 +4744,7 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
     <div class="ia-spk">
         <div class="tx">
             <p class="sub"><span class="r">Build for the NOW.</span></p>
+            <div class="tl"><div><b>2017</b><span>成立 Accucrazy、The Pocket Company</span></div><div><b>2026</b><span>加入騰雲集團（TurnCloud，TWSE: 6870）</span></div></div>
             <ul>
                 <li>談成 <b>Musical.ly（現 TikTok）在美第一筆合作</b></li>
                 <li><b>Meitu 美圖</b> 全球業務開發副總</li>
@@ -4764,13 +4757,9 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
         <figure><img src="../img/speaker_ian_google.jpg" alt="Ian Wu 在 Google Cloud Startup Taipei 演講，背後投影 Accucrazy 的公司歷程"><figcaption>GOOGLE CLOUD STARTUP · TAIPEI</figcaption></figure>
     </div>
     <div class="ia-spk-logos">
-        <img class="ac" src="../brand/accucrazy-logo-for-dark-background.png" alt="Accucrazy">
-        <span class="sl">／</span>
-        <span class="tpc">THE POCKET COMPANY</span>
-        <span class="now">現為</span>
-        <img class="tc" src="img/turncloud-mark.png" alt="TurnCloud">
-        <span class="tcn">騰雲<small>TWSE: 6870</small></span>
-        <span class="now">一員</span>
+        <div><img class="ac" src="../brand/accucrazy-logo-for-dark-background.png" alt="Accucrazy"></div>
+        <div><span class="tpc">THE POCKET<br>COMPANY</span></div>
+        <div><img class="tc" src="img/turncloud-mark.png" alt="TurnCloud 騰雲"></div>
     </div>
 </div>
 
