@@ -257,3 +257,22 @@ body { background: #0c0c0c; }
 .iac-agents span { font-size: 2.2cqh; color: #555; line-height: 1.45; }
 .iac-agents b { display: block; font-size: 2.8cqh; color: #111; font-weight: 900; }
 .iac-agents + .iac-by { margin-top: 4cqh; }
+
+/* 12: before → after questions */
+.ia-shift-q > div { grid-template-columns: 50cqh 7cqh 1fr; }
+.ia-shift-q s { font-size: 3.6cqh; }
+.ia-shift-q b { font-size: 4.2cqh; }
+.ia-shift-q .hd s, .ia-shift-q .hd b { font-size: 2.4cqh; color: var(--ia-red); font-weight: 900; letter-spacing: .1em; }
+.ia-shift-q .hd { margin-bottom: -1.4cqh; }
+
+/* 13: answer line */
+.ia-3 .r { font-size: 3.1cqh; font-weight: 700; line-height: 1.5; color: var(--ia-ink); border-top: 1px solid var(--ia-line); padding-top: 1.6cqh; }
+.ia-3 .r span { display: block; font-size: 2.2cqh; color: var(--ia-red); font-weight: 900; letter-spacing: .1em; margin-bottom: .4cqh; }
+
+/* 23: vertical video next to sovereignty */
+.ia-sov-vid { flex: none; margin: 0; height: 100%; display: flex; flex-direction: column; align-items: center; }
+.ia-sov-vid video { height: calc(100% - 7cqh); aspect-ratio: 9 / 16; object-fit: cover; background: #000; display: block; }
+.ia-sov-vid figcaption { font-size: 2.4cqh; font-weight: 700; margin-top: 1.2cqh; text-align: center; }
+.ia-sov-vid figcaption small { display: block; font-size: 1.9cqh; color: var(--ia-dim); font-weight: 400; }
+.ia-3-sub { grid-template-rows: auto auto auto; row-gap: 1.8cqh; }
+.ia-3-sub > div { display: grid; grid-row: span 3; grid-template-rows: subgrid; align-items: start; }
