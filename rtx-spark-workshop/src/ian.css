@@ -213,3 +213,26 @@ body { background: #0c0c0c; }
 .iac-by { margin-top: 9cqh; font-size: 2.4cqh; color: #333; }
 .iac-by img { height: 4cqh; vertical-align: middle; margin-left: 1cqh; }
 .ia-sov-img { flex: none; height: 74cqh; width: auto; align-self: center; }
+
+/* 03 the brand's AI hub: inputs → the desk-side computer → output */
+.ia-hub { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 7cqh 40cqh 7cqh 1fr; align-items: center; }
+.ia-hub-in { display: flex; flex-direction: column; gap: 4cqh; }
+.ia-hub-in > div, .ia-hub-out { border-left: .6cqh solid var(--ia-red); padding: .4cqh 0 .4cqh 2.4cqh; }
+.ia-hub b { display: block; font-size: 3.6cqh; font-weight: 700; line-height: 1.35; }
+.ia-hub small { display: block; font-size: 2.5cqh; color: var(--ia-dim); line-height: 1.6; margin-top: .8cqh; }
+.ia-hub-ar { text-align: center; font-size: 5.4cqh; color: var(--ia-red); font-weight: 900; }
+.ia-hub-core { border: .5cqh solid var(--ia-red); border-radius: 1.2cqh; padding: 5cqh 2cqh; text-align: center; display: flex; flex-direction: column; gap: 1.4cqh; }
+.ia-hub-core span { font-size: 2.4cqh; color: var(--ia-dim); }
+.ia-hub-core b { font-size: 6.4cqh; font-weight: 900; line-height: 1.2; }
+.ia-hub-core small { margin-top: 0; }
+.ia-hub-pics { display: flex; gap: 1cqh; height: 20cqh; margin-top: 2.4cqh; }
+.ia-hub-pics img { flex: 1; min-width: 0; height: 100%; object-fit: cover; display: block; }
+
+/* 03 software + hardware */
+.ia-eq { flex: 1; display: grid; grid-template-columns: 1fr 7cqh 1fr 7cqh 1fr; align-items: start; align-content: center; }
+.ia-eq > div { display: flex; flex-direction: column; gap: 1.6cqh; border-top: .5cqh solid #444; padding-top: 2.6cqh; }
+.ia-eq > div.on { border-top-color: var(--ia-red); }
+.ia-eq span { font-size: 2.6cqh; color: var(--ia-red); font-weight: 900; letter-spacing: .1em; }
+.ia-eq b { font-size: 5.4cqh; font-weight: 900; line-height: 1.25; }
+.ia-eq small { font-size: 2.7cqh; color: var(--ia-dim); line-height: 1.6; }
+.ia-eq i { align-self: center; font-style: normal; text-align: center; font-size: 6cqh; font-weight: 900; color: var(--ia-faint); }

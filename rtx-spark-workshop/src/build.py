@@ -20,7 +20,7 @@ ROOT = OUT_DIR.parent
 BASE = ROOT / "ai-training.html"
 SHARED = ROOT / "brand-ai-workshop" / "src"
 
-TITLE = "AI PC 到底能幹嘛？算力，正在走到書桌邊邊 — NVIDIA RTX Spark Workshop · Ian Wu"
+TITLE = "當算力走到辦公桌的邊緣 — NVIDIA RTX Spark Workshop · Ian Wu"
 CORNER = "<strong>THE POCKET COMPANY</strong> · NVIDIA RTX SPARK WORKSHOP"
 
 # ("new", key) = block from new-slides.html; ("orig", n) = slide n (1-based) of ai-training.html
@@ -32,8 +32,11 @@ ORDER = [("new", k) for k in (
     # the edge is the desk, cloud says NO, compute sovereignty, "does your agency have compute?"
     "ch_sell", "ace_board", "ace_mv", "os_volume", "music_voice", "content_mkt",
     "edge_desk", "imac", "blocked", "sovereignty", "three_customers", "agency",
-    # 03 work with Accucrazy
-    "ch_collab", "proof", "deal", "collab", "faq", "recap", "thanks",
+    # 03 how an ad agency started selling computers: the brand's AI hub, our own channel,
+    # software + hardware, the first deals
+    "ch_pc", "ai_hub", "proof", "bundle", "deal",
+    # 04 work with Accucrazy
+    "ch_collab", "collab", "faq", "recap", "thanks",
 )]
 
 # AA-Music-Vocal v1.1 (2026-12), top 10: rank, model, Elo, ±
