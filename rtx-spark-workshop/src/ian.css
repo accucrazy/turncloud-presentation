@@ -355,3 +355,16 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 .ia-script p { margin: 0 0 .9cqh; }
 .ia-script .sc { color: #8b2318; }
 .ia-script .cut { color: #aaa; margin: -.4cqh 0 .5cqh; }
+/* 19: music tile — small player bar so it reads as a song */
+.ia-row-c19 figure > div { position: relative; }
+.ia-play { position: absolute; left: 1.2cqh; right: 1.2cqh; bottom: 1.2cqh; display: flex; align-items: center; gap: 1.2cqh; padding: 1cqh 1.4cqh; border-radius: 1cqh; background: rgba(10, 10, 10, .72); backdrop-filter: blur(6px); }
+.ia-play span { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+.ia-play span b { font-size: 2cqh; color: #fff; }
+.ia-play span small { font-size: 1.4cqh; color: #bdbdbd; }
+.ia-play .eq { display: flex; align-items: flex-end; gap: .35cqh; height: 2.8cqh; flex: none; }
+.ia-play .eq b { width: .55cqh; height: 100%; background: var(--ia-green); border-radius: .2cqh; transform-origin: bottom; transform: scaleY(.4); }
+.slide.active .ia-play .eq b { animation: iaEq .9s ease-in-out infinite alternate; }
+.slide.active .ia-play .eq b:nth-child(2) { animation-duration: .7s; animation-delay: -.3s; }
+.slide.active .ia-play .eq b:nth-child(3) { animation-duration: 1.1s; animation-delay: -.6s; }
+.slide.active .ia-play .eq b:nth-child(4) { animation-duration: .8s; animation-delay: -.2s; }
+@keyframes iaEq { from { transform: scaleY(.25); } to { transform: scaleY(1); } }
