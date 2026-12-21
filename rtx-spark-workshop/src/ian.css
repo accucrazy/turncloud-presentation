@@ -229,3 +229,22 @@ body { background: #0c0c0c; }
 .ia-eq b { font-size: 5.4cqh; font-weight: 900; line-height: 1.25; }
 .ia-eq small { font-size: 2.7cqh; color: var(--ia-dim); line-height: 1.6; }
 .ia-eq i { align-self: center; font-style: normal; text-align: center; font-size: 6cqh; font-weight: 900; color: var(--ia-faint); }
+
+/* client wall (white panel so the logos keep their own colours) */
+.ia-wall { flex: 1; min-height: 0; background: #fff; border-radius: 1.2cqh; padding: 2.4cqh 4cqh; display: flex; align-items: center; justify-content: center; }
+.ia-wall img { max-width: 100%; max-height: 100%; display: block; }
+
+/* The Pocket Company agents */
+.ia-agents { flex: 1; display: grid; grid-template-columns: repeat(5, 1fr); gap: 3cqh; align-content: center; }
+.ia-agents > div { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1cqh; }
+.ia-agents img { width: 25cqh; height: 25cqh; border-radius: 50%; object-fit: cover; border: .5cqh solid #333; margin-bottom: 1.6cqh; }
+.ia-agents .lead img { border-color: var(--ia-red); }
+.ia-agents b { font-size: 4.2cqh; font-weight: 900; line-height: 1.2; }
+.ia-agents span { font-size: 2.6cqh; color: #ff4a2e; font-weight: 700; letter-spacing: .06em; }
+.ia-agents small { font-size: 2.4cqh; color: var(--ia-dim); line-height: 1.6; }
+.ia-agent { display: flex; align-items: center; gap: 2cqh; }
+.ia-agent img { width: 10cqh; height: 10cqh; border-radius: 50%; object-fit: cover; border: .4cqh solid #333; flex: none; }
+.ia-agent span { font-size: 2.3cqh; color: var(--ia-dim); line-height: 1.5; }
+.ia-agent b { display: block; font-size: 3.4cqh; color: var(--ia-ink); }
+.ia-ava-row { display: flex; gap: 1cqh; margin-top: 1.2cqh; }
+.ia-ava-row img { width: 7.4cqh; height: 7.4cqh; border-radius: 50%; object-fit: cover; border: .3cqh solid #333; }

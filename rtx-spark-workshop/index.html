@@ -4494,6 +4494,25 @@ body { background: #0c0c0c; }
 .ia-eq b { font-size: 5.4cqh; font-weight: 900; line-height: 1.25; }
 .ia-eq small { font-size: 2.7cqh; color: var(--ia-dim); line-height: 1.6; }
 .ia-eq i { align-self: center; font-style: normal; text-align: center; font-size: 6cqh; font-weight: 900; color: var(--ia-faint); }
+
+/* client wall (white panel so the logos keep their own colours) */
+.ia-wall { flex: 1; min-height: 0; background: #fff; border-radius: 1.2cqh; padding: 2.4cqh 4cqh; display: flex; align-items: center; justify-content: center; }
+.ia-wall img { max-width: 100%; max-height: 100%; display: block; }
+
+/* The Pocket Company agents */
+.ia-agents { flex: 1; display: grid; grid-template-columns: repeat(5, 1fr); gap: 3cqh; align-content: center; }
+.ia-agents > div { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1cqh; }
+.ia-agents img { width: 25cqh; height: 25cqh; border-radius: 50%; object-fit: cover; border: .5cqh solid #333; margin-bottom: 1.6cqh; }
+.ia-agents .lead img { border-color: var(--ia-red); }
+.ia-agents b { font-size: 4.2cqh; font-weight: 900; line-height: 1.2; }
+.ia-agents span { font-size: 2.6cqh; color: #ff4a2e; font-weight: 700; letter-spacing: .06em; }
+.ia-agents small { font-size: 2.4cqh; color: var(--ia-dim); line-height: 1.6; }
+.ia-agent { display: flex; align-items: center; gap: 2cqh; }
+.ia-agent img { width: 10cqh; height: 10cqh; border-radius: 50%; object-fit: cover; border: .4cqh solid #333; flex: none; }
+.ia-agent span { font-size: 2.3cqh; color: var(--ia-dim); line-height: 1.5; }
+.ia-agent b { display: block; font-size: 3.4cqh; color: var(--ia-ink); }
+.ia-ava-row { display: flex; gap: 1cqh; margin-top: 1.2cqh; }
+.ia-ava-row img { width: 7.4cqh; height: 7.4cqh; border-radius: 50%; object-fit: cover; border: .3cqh solid #333; }
 </style>
 </head>
 <body>
@@ -4550,6 +4569,30 @@ body { background: #0c0c0c; }
 </div>
 
 
+<div class="slide ia" data-slide="clients">
+    <img class="ia-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
+    <h2 class="ia-h">300+ 品牌，都跟 Accucrazy 一起做過行銷</h2>
+    <div class="ia-wall"><img src="img/clients-logos-v2.jpg" alt="Accucrazy 合作過的品牌：NVIDIA、新光三越、GAP、FamilyMart、LG、DR.WU、PUMA、全國電子、OPPO、Nestlé、MSI 等"></div>
+    <div class="ia-foot">2017 年在台北成立。從口碑、內容、廣告一路做到 AI：<b>美妝、零售、餐飲、科技，都是我們的客戶。</b></div>
+    <span class="ia-no">05</span>
+</div>
+
+
+<div class="slide ia" data-slide="tpc">
+    <img class="ia-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
+    <h2 class="ia-h">The Pocket Company：我們的五位 AI 員工</h2>
+    <div class="ia-agents">
+        <div><img src="img/agent-pandora.jpg" alt="Pandora"><b>Pandora</b><span>輿情洞察</span><small>讀完整個台灣社群，<br>告訴你客人在想什麼</small></div>
+        <div><img src="img/agent-moana.jpg" alt="Moana"><b>Moana</b><span>內容生成</span><small>寫文案，<br>說品牌故事</small></div>
+        <div><img src="img/agent-banaverse.jpg" alt="Banaverse"><b>Banaverse</b><span>視覺與影像</span><small>生圖、生影片，<br>做社群素材</small></div>
+        <div><img src="img/agent-adriana.jpg" alt="Adriana"><b>Adriana</b><span>廣告投放</span><small>分析成效，<br>優化投放</small></div>
+        <div class="lead"><img src="img/agent-stacey.jpg" alt="Stacey"><b>Stacey</b><span>總指揮</span><small>把工作分派給<br>其他 AI 員工</small></div>
+    </div>
+    <div class="ia-foot">The Pocket Company 是 Accucrazy 的 AI Agent 品牌，<b>現為 TurnCloud 騰雲（TWSE: 6870）一員。</b></div>
+    <span class="ia-no">06</span>
+</div>
+
+
 <div class="slide ia" data-slide="spark_me">
     <img class="ia-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
     <h2 class="ia-h">RTX Spark 一開賣，我自己就買了一台</h2>
@@ -4561,10 +4604,10 @@ body { background: #0c0c0c; }
         <div class="ia-col">
             <div class="ia-big">所以今天不講規格。</div>
             <div class="ia-p">規格，NVIDIA 跟品牌夥伴講得比我清楚。<br>我只講一件事：<b>買回家之後，拿它做什麼。</b></div>
-            <div class="ia-p">我每天用 AI 做內容。<br>我們自己的頻道「好肖嗎」，<b>兩個月超過 34 萬次觀看</b>，後面給你看。</div>
+            <div class="ia-p">我每天用 AI 做內容。<br>我們自己的頻道「好肖嗎」，<b>兩個月超過 42 萬次觀看</b>，後面給你看。</div>
         </div>
     </div>
-    <span class="ia-no">05</span>
+    <span class="ia-no">07</span>
 </div>
 
 
@@ -4578,7 +4621,7 @@ body { background: #0c0c0c; }
         <div><b>D</b>「這麼貴，值得嗎？」</div>
     </div>
     <div class="ia-foot">喊到你最常遇到的那個，手舉高 ✋ 今天四個都會回答。</div>
-    <span class="ia-no">06</span>
+    <span class="ia-no">08</span>
 </div>
 
 
@@ -4587,7 +4630,7 @@ body { background: #0c0c0c; }
     <div class="ia-sec-n">01</div>
     <div class="ia-sec-t">Pandora 聽到的客人</div>
     <div class="ia-sec-s">先讓 AI 讀完台灣社群，再決定怎麼賣</div>
-    <span class="ia-no">07</span>
+    <span class="ia-no">09</span>
 </div>
 
 
@@ -4596,6 +4639,7 @@ body { background: #0c0c0c; }
     <h2 class="ia-h">Pandora：幫你讀完整個台灣社群</h2>
     <div class="ia-body">
         <div class="ia-col" style="flex:.8">
+            <div class="ia-agent"><img src="img/agent-pandora.jpg" alt="Pandora"><span><b>Pandora</b>The Pocket Company 的輿情 AI 員工</span></div>
             <div class="ia-p">我只問了一句：</div>
             <div class="ia-big">「台灣人怎麼看 RTX AI PC？企業、創作者、AI 玩家各在意什麼？」</div>
             <div class="ia-nums">
@@ -4610,7 +4654,7 @@ body { background: #0c0c0c; }
             <figcaption class="ia-capt">Pandora 實際畫面</figcaption>
         </figure>
     </div>
-    <span class="ia-no">08</span>
+    <span class="ia-no">10</span>
 </div>
 
 
@@ -4628,7 +4672,7 @@ body { background: #0c0c0c; }
         </div>
     </div>
     <div class="ia-src">Pandora 訂閱池 · 台灣 · 關鍵字含 AI PC、AI 筆電、RTX Spark、地端 AI、本地模型、ComfyUI、Ollama 等 · 已排除通路、品牌、媒體、股市討論與我們自己的貼文 · 共 841 篇 · 平常月份＝1–5 月 vs 7–9 月與 11 月</div>
-    <span class="ia-no">09</span>
+    <span class="ia-no">11</span>
 </div>
 
 
@@ -4642,7 +4686,7 @@ body { background: #0c0c0c; }
         <div><s>沒人翻譯</s><i>→</i><b class="ia-g">這就是門市的位置</b><small>極客在算 token，網紅在玩梗，中間沒人講「對我的工作有什麼用」</small></div>
     </div>
     <div class="ia-src">Pandora Culture Listening「台灣市場 NVIDIA RTX AI PC 消費者心態與競品比較研究」· 2026-09-16 → 12-12 · 引用 329 篇</div>
-    <span class="ia-no">10</span>
+    <span class="ia-no">12</span>
 </div>
 
 
@@ -4656,7 +4700,7 @@ body { background: #0c0c0c; }
     </div>
     <div class="ia-foot">討論「地端 AI」的貼文，一年從每月 22 篇變 <b>218 篇</b>，三成在問做法。<b>客人要的是做法，不是規格。</b></div>
     <div class="ia-src">Pandora 社群聆聽 · 台灣 · 2025-11 → 2026-10 · 引號內為網友常見說法的整理</div>
-    <span class="ia-no">11</span>
+    <span class="ia-no">13</span>
 </div>
 
 
@@ -4665,7 +4709,7 @@ body { background: #0c0c0c; }
     <div class="ia-sec-n">02</div>
     <div class="ia-sec-t">算力，走到書桌邊邊</div>
     <div class="ia-sec-s">開源追上來了</div>
-    <span class="ia-no">12</span>
+    <span class="ia-no">14</span>
 </div>
 
 
@@ -4683,7 +4727,7 @@ body { background: #0c0c0c; }
         </div>
     </div>
     <div class="ia-src">Artificial Analysis · AA-Music-Vocal v1.1（2026-12，共 15 個模型）· ACE Music v1 1159±16、Suno v6 1147±15，誤差範圍重疊，排名區間 1–2 · ACE Music 為社群授權，年營收 50 萬美元以下可商用</div>
-    <span class="ia-no">13</span>
+    <span class="ia-no">15</span>
 </div>
 
 
@@ -4701,7 +4745,7 @@ body { background: #0c0c0c; }
             <div class="ia-p">好肖嗎這週上架三支 MV。<br>一首歌生好幾版再挑，<b>每一版都在自己桌上跑。</b></div>
         </div>
     </div>
-    <span class="ia-no">14</span>
+    <span class="ia-no">16</span>
 </div>
 
 
@@ -4720,7 +4764,7 @@ body { background: #0c0c0c; }
         </div>
     </div>
     <div class="ia-src">Pandora 訂閱池 · 台灣 · 關鍵字：開源模型、開源大模型、開放權重、open-weight 等 · 已排除股市、政治討論與我們自己的貼文 · 共 441 篇 · 7 月高峰多在談 Kimi K3 開源</div>
-    <span class="ia-no">15</span>
+    <span class="ia-no">17</span>
 </div>
 
 
@@ -4746,7 +4790,7 @@ body { background: #0c0c0c; }
         </div>
     </div>
     <div class="ia-src">Pandora 訂閱池 · 台灣 · 2025-12 → 2026-12 · 提到 Suno、AI 音樂、AI 作曲、AI 歌手等的貼文 314 篇（已排除我們自己的帳號）· 讚數為抓取當時</div>
-    <span class="ia-no">16</span>
+    <span class="ia-no">18</span>
 </div>
 
 
@@ -4761,7 +4805,7 @@ body { background: #0c0c0c; }
         <figure><div><div class="ia-dark-tile">建案 3D 賞屋<br>客戶專案<br>畫面不公開</div></div><figcaption>沉浸式<small>手機拍一圈，變成走得進去的 3D</small></figcaption></figure>
     </div>
     <div class="ia-foot">這五格，我們都在自己桌上跑過。<b>算力，會擴散到每一個文創產業。</b></div>
-    <span class="ia-no">17</span>
+    <span class="ia-no">19</span>
 </div>
 
 
@@ -4769,7 +4813,7 @@ body { background: #0c0c0c; }
     <img class="ia-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
     <div class="ia-quote">AI 邊緣運算的「邊緣」，很可能就是每一位內容創作者的書桌邊邊。</div>
     <div class="ia-by">Ian Wu</div>
-    <span class="ia-no">18</span>
+    <span class="ia-no">20</span>
 </div>
 
 
@@ -4784,7 +4828,7 @@ body { background: #0c0c0c; }
         <div><b>筆電，放包包</b>在客戶面前改稿、生圖；出差沒網路也能做。</div>
         <div><b>桌機，放書桌邊</b>下班丟一批，早上收；全公司共用，資料不出門。</div>
     </div>
-    <span class="ia-no">19</span>
+    <span class="ia-no">21</span>
 </div>
 
 
@@ -4803,7 +4847,7 @@ body { background: #0c0c0c; }
         </div>
     </div>
     <div class="ia-src">Accucrazy 實測，與 AI Training 簡報同一組素材</div>
-    <span class="ia-no">20</span>
+    <span class="ia-no">22</span>
 </div>
 
 
@@ -4821,7 +4865,7 @@ body { background: #0c0c0c; }
         </div>
         <img class="ia-sov-img" src="../img/onprem_sovereignty.jpg" alt="算力主權">
     </div>
-    <span class="ia-no">21</span>
+    <span class="ia-no">23</span>
 </div>
 
 
@@ -4834,7 +4878,7 @@ body { background: #0c0c0c; }
         <div><div class="k">AI 玩家 · 能力是我的</div><div class="q">「模型版本自己釘，沒人能一夕收回。」</div><div class="a">社群上：「未來下載開源 AI 得過 KYC，能接受嗎？」</div></div>
     </div>
     <div class="ia-src">Pandora Culture Listening 與訂閱池 · 台灣 · 2026 · 引號內為網友原文節錄</div>
-    <span class="ia-no">22</span>
+    <span class="ia-no">24</span>
 </div>
 
 
@@ -4844,7 +4888,7 @@ body { background: #0c0c0c; }
     <div class="ia-quote" style="margin-top:2cqh">你的 Agency 有算力嗎？</div>
     <div class="ia-punch">還是只有聚餐吃的牛排上，<b>有蒜粒</b>？</div>
     <div class="ia-foot" style="margin-top:7cqh">下一批客人就在你店附近：廣告代理商、設計與影像工作室、錄音室、品牌內容團隊、網紅經紀公司。</div>
-    <span class="ia-no">23</span>
+    <span class="ia-no">25</span>
 </div>
 
 
@@ -4853,7 +4897,7 @@ body { background: #0c0c0c; }
     <div class="ia-sec-n">03</div>
     <div class="ia-sec-t">一家廣告公司，<br>怎麼開始賣電腦</div>
     <div class="ia-sec-s">電腦不只是電腦，是品牌的 AI 中樞</div>
-    <span class="ia-no">24</span>
+    <span class="ia-no">26</span>
 </div>
 
 
@@ -4868,7 +4912,7 @@ body { background: #0c0c0c; }
         <div><b>一台用自然語言控制的電腦</b>不用寫程式，說一句話，它自己開檔案、跑模型、存成果。</div>
         <div><b>一邊控制，一邊累積</b>每做一次，成品和做法都存在硬碟裡，下一次更懂你。</div>
     </div>
-    <span class="ia-no">25</span>
+    <span class="ia-no">27</span>
 </div>
 
 
@@ -4880,6 +4924,7 @@ body { background: #0c0c0c; }
          aria-label="你用一句話下指令，Claude Code 或 Codex 負責指揮整台電腦（也可以換成地端模型）：透過 MCP 查 Pandora、開檔案、叫地端模型產出素材；讀取硬碟裡的品牌資料，也串接 ERP、CRM 等公司內部系統，再把成品與做法存回硬碟。">
         <defs>
             <marker id="iaAh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a8a8"/></marker>
+            <clipPath id="iaClipP"><circle cx="50" cy="301" r="34"/></clipPath>
             <marker id="iaAhR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff4a2e"/></marker>
         </defs>
         <!-- the computer -->
@@ -4900,8 +4945,10 @@ body { background: #0c0c0c; }
 
         <!-- Pandora, outside -->
         <rect x="0" y="246" width="280" height="110" rx="10" fill="none" stroke="#a8a8a8" stroke-width="1.5" stroke-dasharray="7 6"/>
-        <text x="22" y="292" font-size="28" font-weight="700" fill="#f2f2f2">Pandora</text>
-        <text x="22" y="328" font-size="20" fill="#a8a8a8">社群聲量・世界與文化</text>
+        <image href="img/agent-pandora.jpg" x="16" y="267" width="68" height="68" clip-path="url(#iaClipP)" preserveAspectRatio="xMidYMid slice"/>
+        <circle cx="50" cy="301" r="34" fill="none" stroke="#444" stroke-width="2"/>
+        <text x="98" y="292" font-size="28" font-weight="700" fill="#f2f2f2">Pandora</text>
+        <text x="98" y="328" font-size="19" fill="#a8a8a8">社群・世界・文化</text>
         <line x1="282" y1="301" x2="386" y2="301" stroke="#a8a8a8" stroke-width="2.5" marker-end="url(#iaAh)"/>
         <text x="333" y="288" font-size="18" fill="#a8a8a8" text-anchor="middle">MCP</text>
 
@@ -4953,7 +5000,7 @@ body { background: #0c0c0c; }
         <text x="0" y="522" font-size="21" fill="#a8a8a8">只有文化從外面接進來。</text>
     </svg>
     </figure>
-    <span class="ia-no">26</span>
+    <span class="ia-no">28</span>
 </div>
 
 
@@ -4976,7 +5023,7 @@ body { background: #0c0c0c; }
         </div>
     </div>
     <div class="ia-src">好肖嗎 @accubabies · 2026/10/12 開播 · 三個平台都是 12/14 用官方 API 抓取 · 我們自己的地端產線，不是 RTX Spark 實測</div>
-    <span class="ia-no">27</span>
+    <span class="ia-no">29</span>
 </div>
 
 
@@ -4986,12 +5033,12 @@ body { background: #0c0c0c; }
     <div class="ia-eq">
         <div><span>硬體</span><b>AI 工作站</b><small>放在辦公桌邊，資料存在自己硬碟。</small></div>
         <i>＋</i>
-        <div><span>軟體</span><b>Pandora MCP<br>＋ AI 員工</b><small>接上社群聲量、裝好產線、教團隊用。</small></div>
+        <div><span>軟體</span><b>Pandora MCP<br>＋ AI 員工</b><small>接上社群聲量、裝好產線、教團隊用。</small><div class="ia-ava-row"><img src="img/agent-pandora.jpg" alt="Pandora"><img src="img/agent-moana.jpg" alt="Moana"><img src="img/agent-banaverse.jpg" alt="Banaverse"><img src="img/agent-adriana.jpg" alt="Adriana"><img src="img/agent-stacey.jpg" alt="Stacey"></div></div>
         <i>＝</i>
         <div class="on"><span>客人買到的</span><b>品牌的<br>AI 中樞</b><small>一條每天都在產出素材的產線。</small></div>
     </div>
     <div class="ia-foot">單買一台高單價電腦，客人會猶豫。<b>軟體＋硬體一起買，買的是一條產線。</b></div>
-    <span class="ia-no">28</span>
+    <span class="ia-no">30</span>
 </div>
 
 
@@ -5003,7 +5050,7 @@ body { background: #0c0c0c; }
         <figure style="flex:.85"><div><img class="ia-pic" src="img/deal-relove-banner.jpg" alt="恭賀成交紅布條掛在新電腦螢幕上"></div><figcaption>紅布條直接掛上新電腦<small>美力 × 算力，全面升級！</small></figcaption></figure>
     </div>
     <div class="ia-foot">紅布條掛上新電腦，大家一起拍一張。<b>企業 AI 轉型，就從這天開跑。</b></div>
-    <span class="ia-no">29</span>
+    <span class="ia-no">31</span>
 </div>
 
 
@@ -5012,7 +5059,7 @@ body { background: #0c0c0c; }
     <div class="ia-sec-n">04</div>
     <div class="ia-sec-t">跟 Accucrazy 一起做</div>
     <div class="ia-sec-s">你把機器賣進去，我們讓它在客人手上動起來</div>
-    <span class="ia-no">30</span>
+    <span class="ia-no">32</span>
 </div>
 
 
@@ -5026,7 +5073,7 @@ body { background: #0c0c0c; }
         <div><span>企業客戶一起導入<small>你交付機器，我們把 AI 員工裝進去。</small></span></div>
     </div>
     <div class="ia-foot">從小地方開始：<b>今天掃 QR，帶走話術卡</b>，一個月內挑一家門市辦示範日。</div>
-    <span class="ia-no">31</span>
+    <span class="ia-no">33</span>
 </div>
 
 
@@ -5040,7 +5087,7 @@ body { background: #0c0c0c; }
         <div><q>這麼貴，值得嗎？</q><p><b>我們一起算。</b>你每個月花多少在 AI 訂閱、外包？</p></div>
         <div><q>筆電好，還是桌機好？</q><p><b>工作在哪，就放哪。</b>見客人帶筆電，整晚量產放桌機。</p></div>
     </div>
-    <span class="ia-no">32</span>
+    <span class="ia-no">34</span>
 </div>
 
 
@@ -5055,7 +5102,7 @@ body { background: #0c0c0c; }
         </div>
         <div class="ia-qr"><img src="img/qr-card.png" alt="話術卡 QR code"><b>掃描帶走話術卡</b><small>算力主權、五句話術、可複製的 prompt</small></div>
     </div>
-    <span class="ia-no">33</span>
+    <span class="ia-no">35</span>
 </div>
 
 
@@ -5070,7 +5117,7 @@ body { background: #0c0c0c; }
         </div>
         <div class="ia-qr"><img src="img/ig-qr.png" alt="Instagram @accucrazy.eth QR code"><b>ACCUCRAZY.ETH</b><small>Ian Wu 的 IG</small></div>
     </div>
-    <span class="ia-no">34</span>
+    <span class="ia-no">36</span>
 </div>
 
 </div>

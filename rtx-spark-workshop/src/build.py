@@ -25,7 +25,7 @@ CORNER = "<strong>THE POCKET COMPANY</strong> · NVIDIA RTX SPARK WORKSHOP"
 
 # ("new", key) = block from new-slides.html; ("orig", n) = slide n (1-based) of ai-training.html
 ORDER = [("new", k) for k in (
-    "cover", "agenda", "speaker", "nvidia", "spark_me", "warmup",
+    "cover", "agenda", "speaker", "nvidia", "clients", "tpc", "spark_me", "warmup",
     # 01 Pandora: what it is, a year of volume, how customers changed, their doubts
     "ch_mind", "pandora", "mind_volume", "mind_shift", "voices",
     # 02 Ian's own ideas: open source caught up, compute spreads to the creative trades,
