@@ -4633,6 +4633,25 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 .slide.active .ia-play .eq b:nth-child(3) { animation-duration: 1.1s; animation-delay: -.6s; }
 .slide.active .ia-play .eq b:nth-child(4) { animation-duration: .8s; animation-delay: -.2s; }
 @keyframes iaEq { from { transform: scaleY(.25); } to { transform: scaleY(1); } }
+
+/* 33: bundle selling — three steps with real photos + subsidy band */
+.ia-steps { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4.5cqh; align-content: center; }
+.ia-steps .st { display: flex; flex-direction: column; gap: 1.3cqh; min-width: 0; }
+.ia-steps .ph { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: .8cqh; background: #222; margin-bottom: .8cqh; }
+.ia-steps .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ia-steps .n { position: absolute; left: 0; top: 0; background: var(--ia-red); color: #fff; font-weight: 900; font-size: 3cqh; line-height: 1; padding: 1cqh 1.4cqh; }
+.ia-steps .ph em { position: absolute; right: 1cqh; bottom: 1cqh; font-style: normal; font-size: 1.6cqh; color: #e6e6e6; background: rgba(0, 0, 0, .66); padding: .3cqh 1cqh; border-radius: .4cqh; }
+.ia-steps .st > b { font-size: 4.2cqh; font-weight: 900; line-height: 1.2; }
+.ia-steps .st > small { font-size: 2.4cqh; color: var(--ia-dim); line-height: 1.55; }
+.ia-steps .sub { align-self: flex-start; margin-top: .4cqh; font-size: 2cqh; font-weight: 900; letter-spacing: .06em; color: var(--ia-green); border: .25cqh solid var(--ia-green); border-radius: .6cqh; padding: .3cqh 1.2cqh; }
+.ia-subsidy { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 3.4cqh; margin-top: 3.4cqh; padding: 2.2cqh 3cqh; border-left: .8cqh solid var(--ia-green); background: linear-gradient(90deg, rgba(118, 185, 0, .18), rgba(118, 185, 0, .03)); }
+.ia-subsidy .l { font-size: 3.6cqh; font-weight: 900; color: var(--ia-green); white-space: nowrap; }
+.ia-subsidy .m { font-size: 3cqh; font-weight: 700; line-height: 1.4; }
+.ia-subsidy .m small { display: block; font-size: 2.2cqh; font-weight: 400; color: var(--ia-dim); margin-top: .4cqh; }
+.ia-subsidy .r { text-align: right; font-size: 2.1cqh; color: var(--ia-dim); line-height: 1.4; white-space: nowrap; }
+.ia-subsidy .r b { display: block; font-size: 3cqh; color: var(--ia-ink); }
+.ia-steps .ph img { position: absolute; inset: 0; }
+.ia-steps .st > small { min-height: calc(2 * 1.55 * 2.4cqh); }
 </style>
 </head>
 <body>
@@ -5192,14 +5211,31 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 
 <div class="slide ia" data-slide="collab">
     <img class="ia-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
-    <h2 class="ia-h">通路與 SI，四種方式一起做</h2>
-    <div class="ia-list">
-        <div><span>Pandora 客人報告<small>你的區域、你的品類，客人最近在問什麼，就像今天這份。</small></span></div>
-        <div><span>銷售工具包<small>話術卡、示範腳本、短影音素材，用我們自己的地端產線做。</small></span></div>
-        <div><span>企業客戶工作坊<small>到你的企業客戶那裡，用他們自己的資料做出成品。</small></span></div>
-        <div><span>軟體＋硬體一起導入<small>你交付機器和系統整合，我們把 Pandora 和 AI 員工裝進去。</small></span></div>
+    <h2 class="ia-h">綁在一起賣：一起幫客人打造企業 AI</h2>
+    <div class="ia-steps">
+        <div class="st">
+            <div class="ph"><img src="img/c33-pandora.jpg" alt="Pandora 社群分析報告畫面"><span class="n">01</span></div>
+            <b>一起提案</b>
+            <small>帶一份 Pandora 報告見客戶：他的產業，社群最近在聊什麼。</small>
+        </div>
+        <div class="st">
+            <div class="ph"><img src="../img/onprem_team.jpg" alt="金色 AI 工作站放在辦公室，The Pocket Company 的 AI 員工圍著它一起工作" style="object-position: center 62%"><span class="n">02</span></div>
+            <b>軟硬體一起導入</b>
+            <small>你交付機器和系統整合，我們把 Pandora 和 AI 員工裝進去。</small>
+            <span class="sub">政府補助可搭配</span>
+        </div>
+        <div class="st">
+            <div class="ph"><img src="img/c33-train.jpg" alt="Ian 在台上講 The Pocket Company 的 AI 員工"><span class="n">03</span><em>Ian 上課現場</em></div>
+            <b>企業內訓</b>
+            <small>到客人公司上課，用他們自己的資料做出成品。</small>
+            <span class="sub">政府補助可搭配</span>
+        </div>
     </div>
-    <div class="ia-foot">從小地方開始：<b>今天掃 QR 帶走話術卡</b>，挑一個企業客戶，我們一起提案。</div>
+    <div class="ia-subsidy">
+        <b class="l">政府補助</b>
+        <div class="m">企業內訓、軟硬體導入，都有合適的政府補助可以搭配。<small>客人的預算更好過，案子更快成交。</small></div>
+        <div class="r">挑一個企業客戶<b>我們一起提案 →</b></div>
+    </div>
     <span class="ia-no">33</span>
 </div>
 

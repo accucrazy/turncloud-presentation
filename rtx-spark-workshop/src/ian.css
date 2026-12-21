@@ -368,3 +368,22 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 .slide.active .ia-play .eq b:nth-child(3) { animation-duration: 1.1s; animation-delay: -.6s; }
 .slide.active .ia-play .eq b:nth-child(4) { animation-duration: .8s; animation-delay: -.2s; }
 @keyframes iaEq { from { transform: scaleY(.25); } to { transform: scaleY(1); } }
+
+/* 33: bundle selling — three steps with real photos + subsidy band */
+.ia-steps { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4.5cqh; align-content: center; }
+.ia-steps .st { display: flex; flex-direction: column; gap: 1.3cqh; min-width: 0; }
+.ia-steps .ph { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: .8cqh; background: #222; margin-bottom: .8cqh; }
+.ia-steps .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ia-steps .n { position: absolute; left: 0; top: 0; background: var(--ia-red); color: #fff; font-weight: 900; font-size: 3cqh; line-height: 1; padding: 1cqh 1.4cqh; }
+.ia-steps .ph em { position: absolute; right: 1cqh; bottom: 1cqh; font-style: normal; font-size: 1.6cqh; color: #e6e6e6; background: rgba(0, 0, 0, .66); padding: .3cqh 1cqh; border-radius: .4cqh; }
+.ia-steps .st > b { font-size: 4.2cqh; font-weight: 900; line-height: 1.2; }
+.ia-steps .st > small { font-size: 2.4cqh; color: var(--ia-dim); line-height: 1.55; }
+.ia-steps .sub { align-self: flex-start; margin-top: .4cqh; font-size: 2cqh; font-weight: 900; letter-spacing: .06em; color: var(--ia-green); border: .25cqh solid var(--ia-green); border-radius: .6cqh; padding: .3cqh 1.2cqh; }
+.ia-subsidy { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 3.4cqh; margin-top: 3.4cqh; padding: 2.2cqh 3cqh; border-left: .8cqh solid var(--ia-green); background: linear-gradient(90deg, rgba(118, 185, 0, .18), rgba(118, 185, 0, .03)); }
+.ia-subsidy .l { font-size: 3.6cqh; font-weight: 900; color: var(--ia-green); white-space: nowrap; }
+.ia-subsidy .m { font-size: 3cqh; font-weight: 700; line-height: 1.4; }
+.ia-subsidy .m small { display: block; font-size: 2.2cqh; font-weight: 400; color: var(--ia-dim); margin-top: .4cqh; }
+.ia-subsidy .r { text-align: right; font-size: 2.1cqh; color: var(--ia-dim); line-height: 1.4; white-space: nowrap; }
+.ia-subsidy .r b { display: block; font-size: 3cqh; color: var(--ia-ink); }
+.ia-steps .ph img { position: absolute; inset: 0; }
+.ia-steps .st > small { min-height: calc(2 * 1.55 * 2.4cqh); }
