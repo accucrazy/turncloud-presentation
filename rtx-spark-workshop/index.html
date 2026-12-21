@@ -4652,6 +4652,25 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 .ia-subsidy .r b { display: block; font-size: 3cqh; color: var(--ia-ink); }
 .ia-steps .ph img { position: absolute; inset: 0; }
 .ia-steps .st > small { min-height: calc(2 * 1.55 * 2.4cqh); }
+
+/* 35: conclusion — e/acc */
+.ia-eacc { flex: 1; min-height: 0; display: grid; grid-template-columns: .9fr 1.1fr; gap: 5.5cqh; align-items: center; }
+.ia-eacc figure { margin: 0; min-width: 0; }
+.ia-eacc figure img { width: 100%; display: block; border-radius: .8cqh; filter: grayscale(1) contrast(1.06); }
+.ia-eacc figcaption { margin-top: 1.4cqh; font-size: 2.6cqh; font-weight: 900; }
+.ia-eacc figcaption small { margin-left: 1.2cqh; font-size: 2cqh; font-weight: 400; color: var(--ia-dim); letter-spacing: .04em; }
+.ia-eacc .pts { display: flex; flex-direction: column; gap: 2.6cqh; min-width: 0; }
+.ia-eacc .pts > div { display: grid; grid-template-columns: 13cqh 1fr; column-gap: 2.4cqh; row-gap: .8cqh; border-top: .3cqh solid var(--ia-line); padding-top: 2.2cqh; }
+.ia-eacc .pts span { grid-row: span 2; font-size: 2.4cqh; font-weight: 900; color: var(--ia-red); letter-spacing: .06em; padding-top: .8cqh; }
+.ia-eacc .pts b { font-size: 3.6cqh; font-weight: 900; line-height: 1.32; }
+.ia-eacc .pts small { font-size: 2.2cqh; color: var(--ia-dim); line-height: 1.5; }
+.ia-acc { display: flex; align-items: center; justify-content: space-between; gap: 4cqh; margin-top: 3.2cqh; padding: 1.8cqh 1.8cqh 1.8cqh 3.4cqh; background: var(--ia-red); border-radius: .6cqh; }
+.ia-acc .m small { display: block; font-size: 2.4cqh; color: rgba(255, 255, 255, .86); margin-bottom: .3cqh; }
+.ia-acc .m b { display: block; font-size: 5cqh; font-weight: 900; line-height: 1.25; color: #fff; }
+.ia-acc .q { flex: none; display: flex; align-items: center; gap: 1.6cqh; }
+.ia-acc .q img { width: 18cqh; height: 18cqh; background: #fff; padding: .8cqh; border-radius: .6cqh; }
+.ia-acc .q b { display: block; font-size: 2.4cqh; color: #fff; }
+.ia-acc .q small { display: block; font-size: 1.8cqh; color: rgba(255, 255, 255, .86); margin-top: .3cqh; }
 </style>
 </head>
 <body>
@@ -5256,14 +5275,18 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 
 <div class="slide ia" data-slide="recap">
     <img class="ia-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
-    <h2 class="ia-h">明天見客戶，就用這三件事</h2>
-    <div class="ia-body">
-        <div class="ia-list">
-            <div><span>算力主權<small>素材、算力、能力是我的。對企業、創作者、AI 玩家各講一句。</small></span></div>
-            <div><span>書桌邊邊<small>筆電放包包，桌機放書桌邊。工作在哪，就放哪。</small></span></div>
-            <div><span>五句話術<small>每一句，都把球丟回客人自己的工作。</small></span></div>
+    <h2 class="ia-h">結論：e/acc，讓 AI 加速，走到每個人手上</h2>
+    <div class="ia-eacc">
+        <figure><img src="img/c35-eacc.jpg" alt="一輛電車開在鐵軌上，旁邊寫著 There is no problem. You are travelling safely to your destination.，左下角寫 e/acc"><figcaption>e/acc 有效加速主義<small>Effective Accelerationism</small></figcaption></figure>
+        <div class="pts">
+            <div><span>加速是必然</span><b>開源模型已經追上來。<br>等下一代，就晚一代。</b><small>音樂排行榜第一名是開源的；聊開源模型的人，下半年變 3.5 倍。</small></div>
+            <div><span>支持創意</span><b>算力，會擴散到每一個文創產業。</b><small>劇本、短劇、音樂、視覺，我們桌上的機器每天在做。</small></div>
+            <div><span>不被獨占</span><b>AI 不該只鎖在少數人的機房。</b><small>算力走到辦公桌的邊緣：素材、算力、能力，是我的。</small></div>
         </div>
-        <div class="ia-qr"><img src="img/qr-card.png" alt="話術卡 QR code"><b>掃描帶走話術卡</b><small>算力主權、五句話術、可複製的 prompt</small></div>
+    </div>
+    <div class="ia-acc">
+        <div class="m"><small>明天見客戶，你賣的不只是一台電腦。</small><b>你賣出的每一台，都在加速。</b></div>
+        <div class="q"><img src="img/qr-card.png" alt="話術卡 QR code"><span><b>掃描帶走話術卡</b><small>算力主權、五句話術、prompt</small></span></div>
     </div>
     <span class="ia-no">35</span>
 </div>

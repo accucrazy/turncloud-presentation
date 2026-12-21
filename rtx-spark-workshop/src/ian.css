@@ -387,3 +387,22 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 .ia-subsidy .r b { display: block; font-size: 3cqh; color: var(--ia-ink); }
 .ia-steps .ph img { position: absolute; inset: 0; }
 .ia-steps .st > small { min-height: calc(2 * 1.55 * 2.4cqh); }
+
+/* 35: conclusion — e/acc */
+.ia-eacc { flex: 1; min-height: 0; display: grid; grid-template-columns: .9fr 1.1fr; gap: 5.5cqh; align-items: center; }
+.ia-eacc figure { margin: 0; min-width: 0; }
+.ia-eacc figure img { width: 100%; display: block; border-radius: .8cqh; filter: grayscale(1) contrast(1.06); }
+.ia-eacc figcaption { margin-top: 1.4cqh; font-size: 2.6cqh; font-weight: 900; }
+.ia-eacc figcaption small { margin-left: 1.2cqh; font-size: 2cqh; font-weight: 400; color: var(--ia-dim); letter-spacing: .04em; }
+.ia-eacc .pts { display: flex; flex-direction: column; gap: 2.6cqh; min-width: 0; }
+.ia-eacc .pts > div { display: grid; grid-template-columns: 13cqh 1fr; column-gap: 2.4cqh; row-gap: .8cqh; border-top: .3cqh solid var(--ia-line); padding-top: 2.2cqh; }
+.ia-eacc .pts span { grid-row: span 2; font-size: 2.4cqh; font-weight: 900; color: var(--ia-red); letter-spacing: .06em; padding-top: .8cqh; }
+.ia-eacc .pts b { font-size: 3.6cqh; font-weight: 900; line-height: 1.32; }
+.ia-eacc .pts small { font-size: 2.2cqh; color: var(--ia-dim); line-height: 1.5; }
+.ia-acc { display: flex; align-items: center; justify-content: space-between; gap: 4cqh; margin-top: 3.2cqh; padding: 1.8cqh 1.8cqh 1.8cqh 3.4cqh; background: var(--ia-red); border-radius: .6cqh; }
+.ia-acc .m small { display: block; font-size: 2.4cqh; color: rgba(255, 255, 255, .86); margin-bottom: .3cqh; }
+.ia-acc .m b { display: block; font-size: 5cqh; font-weight: 900; line-height: 1.25; color: #fff; }
+.ia-acc .q { flex: none; display: flex; align-items: center; gap: 1.6cqh; }
+.ia-acc .q img { width: 18cqh; height: 18cqh; background: #fff; padding: .8cqh; border-radius: .6cqh; }
+.ia-acc .q b { display: block; font-size: 2.4cqh; color: #fff; }
+.ia-acc .q small { display: block; font-size: 1.8cqh; color: rgba(255, 255, 255, .86); margin-top: .3cqh; }
