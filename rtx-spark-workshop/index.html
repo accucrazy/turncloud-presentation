@@ -4469,9 +4469,12 @@ body { background: #0c0c0c; }
 
 /* cover: light, like the speaker's RTX AI PC talk cover */
 .slide.cover[data-slide="cover"] { background: #fff; padding: 0; color: #111; }
-.iac-eye { position: absolute; right: -12cqh; top: 50%; transform: translateY(-50%); height: 100%; width: auto; }
-.iac { position: absolute; left: 8cqh; top: 0; bottom: 0; width: 62%; display: flex; flex-direction: column; justify-content: center; }
-.iac-nv { height: 5.4cqh; width: auto; align-self: flex-start; margin-bottom: 6cqh; }
+.iac-photo { position: absolute; right: 0; top: 0; width: 44%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; }
+.iac { position: absolute; left: 8cqh; top: 0; bottom: 0; width: 50%; display: flex; flex-direction: column; justify-content: center; }
+.iac-logos { display: flex; align-items: center; gap: 3cqh; margin-bottom: 6cqh; }
+.iac-logos img { height: 5cqh; width: auto; display: block; }
+.iac-logos img + i + img { height: 4.4cqh; }
+.iac-logos i { width: 2px; height: 5.6cqh; background: #d0d0d0; }
 .iac-ev { font-size: 2.4cqh; color: #555; letter-spacing: .06em; margin-bottom: 2cqh; }
 .iac h1 { font-size: 9cqh; font-weight: 900; line-height: 1.15; margin: 0; color: #111; }
 .iac p { font-size: 4.4cqh; margin: 2.4cqh 0 0; color: #333; font-weight: 500; }
@@ -4505,13 +4508,13 @@ body { background: #0c0c0c; }
 <div class="deck">
 
 <div class="slide cover active" data-slide="cover">
-    <img class="iac-eye" src="img/cover-eye.jpg" alt="">
+    <img class="iac-photo" src="img/deal-relove-banner.jpg" alt="辦公桌上的新電腦，掛著恭賀成交紅布條">
     <div class="iac">
-        <img class="iac-nv" src="img/nvidia-logo.png" alt="NVIDIA">
+        <div class="iac-logos"><img src="img/nvidia-logo.png" alt="NVIDIA"><i></i><img src="img/accucrazy-logo-light-bg.png" alt="Accucrazy"></div>
         <div class="iac-ev">RTX Spark Workshop · 通路夥伴場</div>
         <h1>當算力走到<br>辦公桌的邊緣</h1>
         <p>AI PC 到底能幹嘛？</p>
-        <div class="iac-by">Ian Wu , Accucrazy</div>
+        <div class="iac-by">Ian Wu · Accucrazy 肖準 / The Pocket Company</div>
     </div>
 </div>
 
