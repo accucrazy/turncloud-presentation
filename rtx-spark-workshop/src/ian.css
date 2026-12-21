@@ -340,3 +340,9 @@ body { background: #0c0c0c; }
 .ia-feed .ia-pi { display: grid; grid-row: span 2; grid-template-rows: subgrid; gap: 0; }
 .ia-feed .ia-pi > .pc { align-self: stretch; }
 .ia-feed .ia-pi:nth-of-type(-n+3) figcaption { margin-bottom: 2.4cqh; }
+/* post cards open the original post */
+a.pc { display: block; text-decoration: none; cursor: pointer; transition: border-color .15s; }
+a.pc.pc-th { display: grid; }
+a.pc:hover { border-color: #8a8a8a; }
+a.pc .pc-pf::after { content: '↗'; margin-left: .2cqh; font-weight: 400; }
+a.pc .pc-bar::after { content: '↗'; margin-left: auto; }

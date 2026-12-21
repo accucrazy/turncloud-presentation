@@ -40,7 +40,7 @@
 
 ## 數字與出處
 
-- **貼文畫面**：第 13、17、18、24 頁的貼文都做成 Threads（深色）、Instagram、PTT 的樣子，依原文重製，不是截圖。每張都有平台和發文時間（台北時間；PTT 用文章代碼裡的發文時間），帳號和頭像一律隱藏，讚數與留言數是抓取當時。原文過長的地方用「……」標出刪節，沒有改字。產生方式：scratchpad 的 `postcards.py` 把卡片 HTML 寫進 `src/new-slides.html`，之後直接改 HTML 即可。
+- **貼文畫面**：第 13、17、18、24 頁的貼文都做成 Threads（深色）、Instagram、PTT 的樣子，依原文重製，不是截圖。每張都有平台和發文時間（台北時間；PTT 用文章代碼裡的發文時間），帳號和頭像一律隱藏。每張卡片點下去會開原文（新分頁）。Threads 的讚數與留言數是 2026-12-21 用 Pandora 重新抓的，PTT 推文數同日在原文頁重數，Instagram 是 12 月研究時抓的；七則 Threads、四則 PTT 在 12-21 確認原文還在，內文一字不差。原文過長的地方用「……」標出刪節，沒有改字。產生方式：scratchpad 的 `postcards.py` 把卡片 HTML 寫進 `src/new-slides.html`，之後直接改 HTML 即可。
 
 - 第 5 頁客戶牆 `img/clients-logos-v2.jpg`（與 beauty-ai 同一張）；「300+ 品牌」出自 Ian 的講者頁。第 6 頁 AI 員工頭像 `img/agent-*.jpg` 從 The Pocket Company 五張角色圖裁切，Pandora 頭像也用在第 10 頁、第 28 頁架構圖，五個頭像一起放在第 30 頁「軟體」底下。
 - 第 10、12、24 頁：Pandora Culture Listening 報告「台灣市場 NVIDIA RTX AI PC 消費者心態與競品比較研究」，2026-12-13 用 Pandora MCP 產出（送出到完成 3 分 52 秒，先即時補爬 Threads 90 篇），貼文期間 2026-09-16 → 12-12，引用 329 篇。第 12 頁「算回本」另外用其他網友的貼文核對過（PTT、IG、Threads），所以只寫到「拿訂閱費跟電腦比」，不寫金額。報告連結等於報告本身，不放進公開檔案。第 10 頁的畫面是 Pandora 介面截圖（另一份報告），不是這份報告。
