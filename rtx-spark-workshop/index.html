@@ -4479,19 +4479,9 @@ body { background: #0c0c0c; }
 .iac-by img { height: 4cqh; vertical-align: middle; margin-left: 1cqh; }
 .ia-sov-img { flex: none; height: 74cqh; width: auto; align-self: center; }
 
-/* 03 the brand's AI hub: inputs → the desk-side computer → output */
-.ia-hub { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 7cqh 40cqh 7cqh 1fr; align-items: center; }
-.ia-hub-in { display: flex; flex-direction: column; gap: 4cqh; }
-.ia-hub-in > div, .ia-hub-out { border-left: .6cqh solid var(--ia-red); padding: .4cqh 0 .4cqh 2.4cqh; }
-.ia-hub b { display: block; font-size: 3.6cqh; font-weight: 700; line-height: 1.35; }
-.ia-hub small { display: block; font-size: 2.5cqh; color: var(--ia-dim); line-height: 1.6; margin-top: .8cqh; }
-.ia-hub-ar { text-align: center; font-size: 5.4cqh; color: var(--ia-red); font-weight: 900; }
-.ia-hub-core { border: .5cqh solid var(--ia-red); border-radius: 1.2cqh; padding: 5cqh 2cqh; text-align: center; display: flex; flex-direction: column; gap: 1.4cqh; }
-.ia-hub-core span { font-size: 2.4cqh; color: var(--ia-dim); }
-.ia-hub-core b { font-size: 6.4cqh; font-weight: 900; line-height: 1.2; }
-.ia-hub-core small { margin-top: 0; }
-.ia-hub-pics { display: flex; gap: 1cqh; height: 20cqh; margin-top: 2.4cqh; }
-.ia-hub-pics img { flex: 1; min-width: 0; height: 100%; object-fit: cover; display: block; }
+/* 03 the brand's AI hub: architecture diagram (inline SVG) */
+.ia-arch { flex: 1; min-height: 0; margin: 0; display: flex; align-items: center; justify-content: center; }
+.ia-arch-svg { display: block; width: 100%; height: 100%; }
 
 /* 03 software + hardware */
 .ia-eq { flex: 1; display: grid; grid-template-columns: 1fr 7cqh 1fr 7cqh 1fr; align-items: start; align-content: center; }
@@ -4864,28 +4854,94 @@ body { background: #0c0c0c; }
 </div>
 
 
+<div class="slide ia" data-slide="ai_chat">
+    <img class="ia-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
+    <h2 class="ia-h">AI 不再只是聊天機器人</h2>
+    <div class="ia-then">
+        <div class="old"><span>以前</span><p>AI 是一個對話框：問一句、回一句。</p></div>
+        <div><span>現在</span><p>Claude Code、Codex 拿到整台電腦的控制權。</p></div>
+    </div>
+    <div class="ia-pair">
+        <div><b>一台用自然語言控制的電腦</b>不用寫程式，說一句話，它自己開檔案、跑模型、存成果。</div>
+        <div><b>一邊控制，一邊累積</b>每做一次，成品和做法都存在硬碟裡，下一次更懂你。</div>
+    </div>
+    <span class="ia-no">25</span>
+</div>
+
+
 <div class="slide ia" data-slide="ai_hub">
     <img class="ia-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
-    <h2 class="ia-h">辦公桌邊的這台電腦，變成品牌的 AI 中樞</h2>
-    <div class="ia-hub">
-        <div class="ia-hub-in">
-            <div><b>品牌資料，累積在硬碟</b><small>商品照、文案、過去的廣告與成效、品牌規範。存得越多，越懂這個品牌。</small></div>
-            <div><b>Pandora MCP，接上 AI</b><small>社群每天在聊什麼、流行什麼話題。讓 AI 理解這個世界、這個文化。</small></div>
-        </div>
-        <div class="ia-hub-ar">→</div>
-        <div class="ia-hub-core"><span>辦公桌邊的那台電腦</span><b>品牌的<br>AI 中樞</b><small>資料不出公司</small></div>
-        <div class="ia-hub-ar">→</div>
-        <div class="ia-hub-out">
-            <b>地端 AI，產生素材</b><small>文案、圖、音樂、影片，每天量產。</small>
-            <div class="ia-hub-pics">
-                <img src="../img/haoxiao_fireworks.jpg" alt="好肖嗎的圖">
-                <img src="img/ace-mv-closing.jpg" alt="《打烊了啦》MV 畫面">
-                <img src="../img/haoxiao_hiking.jpg" alt="好肖嗎短影音畫面">
-            </div>
-        </div>
-    </div>
-    <div class="ia-foot">硬碟裡的資料越積越多，<b>這台電腦就越懂你的品牌。</b></div>
-    <span class="ia-no">25</span>
+    <h2 class="ia-h">品牌的 AI 中樞：一句話，整台電腦動起來</h2>
+    <figure class="ia-arch">
+    <svg class="ia-arch-svg" viewBox="0 0 1640 620" role="img" font-family="'Noto Sans TC', sans-serif"
+         aria-label="你用一句話下指令，Claude Code 或 Codex 控制整台電腦：叫地端模型、開檔案、透過 MCP 查 Pandora；讀取硬碟裡的品牌資料，再把成品與做法存回硬碟。">
+        <defs>
+            <marker id="iaAh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a8a8"/></marker>
+            <marker id="iaAhR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff4a2e"/></marker>
+        </defs>
+        <!-- you -->
+        <text x="0" y="52" font-size="22" fill="#a8a8a8" font-weight="700">你，說一句話</text>
+        <rect x="0" y="74" width="270" height="262" rx="18" fill="#f2f2f2"/>
+        <polygon points="270,108 296,125 270,142" fill="#f2f2f2"/>
+        <g font-size="24" fill="#1d1d1d">
+            <text x="26" y="120">看看這週社群</text><text x="26" y="156">在聊什麼，</text>
+            <text x="26" y="192">挑一個跟商品</text><text x="26" y="228">有關的話題，</text>
+            <text x="26" y="264">照上次成效最好的</text><text x="26" y="300">風格，做三張圖。</text>
+        </g>
+        <line x1="298" y1="125" x2="406" y2="125" stroke="#a8a8a8" stroke-width="2.5" marker-end="url(#iaAh)"/>
+        <text x="330" y="112" font-size="18" fill="#a8a8a8" text-anchor="middle">一句話</text>
+
+        <!-- the computer -->
+        <rect x="380" y="22" width="850" height="588" rx="20" fill="#1b1b1b" stroke="#d8231a" stroke-width="3"/>
+        <rect x="380" y="0" width="270" height="44" rx="8" fill="#d8231a"/>
+        <text x="515" y="31" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">辦公桌邊的 AI 工作站</text>
+
+        <!-- operator -->
+        <rect x="410" y="70" width="790" height="110" rx="10" fill="#262626" stroke="#3a3a3a"/>
+        <rect x="410" y="70" width="8" height="110" fill="#d8231a"/>
+        <text x="444" y="118" font-size="31" font-weight="700" fill="#f2f2f2">Claude Code · Codex</text>
+        <text x="444" y="157" font-size="21" fill="#a8a8a8">前沿模型，拿到整台電腦的控制權</text>
+
+        <!-- tools -->
+        <g stroke="#a8a8a8" stroke-width="2.5" marker-end="url(#iaAh)">
+            <line x1="532" y1="182" x2="532" y2="242"/><line x1="805" y1="182" x2="805" y2="242"/><line x1="1078" y1="182" x2="1078" y2="242"/>
+        </g>
+        <g font-size="18" fill="#a8a8a8"><text x="544" y="218">叫模型</text><text x="817" y="218">開檔案</text><text x="1090" y="218">查資料</text></g>
+        <g fill="#232323" stroke="#3a3a3a">
+            <rect x="410" y="246" width="244" height="110" rx="10"/><rect x="683" y="246" width="244" height="110" rx="10"/><rect x="956" y="246" width="244" height="110" rx="10"/>
+        </g>
+        <g font-size="26" font-weight="700" fill="#f2f2f2"><text x="434" y="292">地端模型</text><text x="707" y="292">檔案與程式</text><text x="980" y="292">MCP 接口</text></g>
+        <g font-size="20" fill="#a8a8a8"><text x="434" y="328">生圖・影片・音樂</text><text x="707" y="328">剪輯・排版・排程</text><text x="980" y="328">接上外部資料</text></g>
+
+        <!-- accumulate -->
+        <line x1="660" y1="438" x2="660" y2="360" stroke="#a8a8a8" stroke-width="2.5" marker-end="url(#iaAh)"/>
+        <line x1="950" y1="360" x2="950" y2="438" stroke="#ff4a2e" stroke-width="2.5" marker-end="url(#iaAhR)"/>
+        <text x="648" y="406" font-size="18" fill="#a8a8a8" text-anchor="end">讀取</text>
+        <text x="962" y="406" font-size="18" fill="#ff4a2e">存回</text>
+        <text x="805" y="406" font-size="22" font-weight="700" fill="#ff4a2e" text-anchor="middle">一邊控制，一邊累積</text>
+        <rect x="410" y="440" width="790" height="130" rx="10" fill="#262626" stroke="#3a3a3a"/>
+        <text x="444" y="486" font-size="28" font-weight="700" fill="#f2f2f2">硬碟 · 品牌資料</text>
+        <text x="444" y="522" font-size="21" fill="#a8a8a8">商品照、文案、過去廣告與成效、品牌規範</text>
+        <text x="444" y="554" font-size="21" fill="#ff4a2e">＋ 每一次的成品、做法與客人反應</text>
+
+        <!-- outside -->
+        <line x1="1202" y1="125" x2="1296" y2="125" stroke="#a8a8a8" stroke-width="2.5" marker-end="url(#iaAh)"/>
+        <text x="1265" y="112" font-size="18" fill="#a8a8a8" text-anchor="middle">產出</text>
+        <rect x="1300" y="70" width="340" height="110" rx="10" fill="none" stroke="#f2f2f2" stroke-width="1.5"/>
+        <text x="1324" y="116" font-size="28" font-weight="700" fill="#f2f2f2">素材</text>
+        <text x="1324" y="154" font-size="21" fill="#a8a8a8">文案・圖・音樂・影片</text>
+
+        <line x1="1298" y1="301" x2="1204" y2="301" stroke="#a8a8a8" stroke-width="2.5" marker-end="url(#iaAh)"/>
+        <text x="1265" y="288" font-size="18" fill="#a8a8a8" text-anchor="middle">MCP</text>
+        <rect x="1300" y="246" width="340" height="110" rx="10" fill="none" stroke="#a8a8a8" stroke-width="1.5" stroke-dasharray="7 6"/>
+        <text x="1324" y="292" font-size="28" font-weight="700" fill="#f2f2f2">Pandora</text>
+        <text x="1324" y="328" font-size="20" fill="#a8a8a8">社群聲量・世界與文化</text>
+
+        <text x="1300" y="486" font-size="21" fill="#a8a8a8">品牌資料留在公司裡，</text>
+        <text x="1300" y="520" font-size="21" fill="#a8a8a8">只有文化從外面接進來。</text>
+    </svg>
+    </figure>
+    <span class="ia-no">26</span>
 </div>
 
 
@@ -4908,7 +4964,7 @@ body { background: #0c0c0c; }
         </div>
     </div>
     <div class="ia-src">好肖嗎 @accubabies · 2026/10/12 開播 · 三個平台都是 12/14 用官方 API 抓取 · 我們自己的地端產線，不是 RTX Spark 實測</div>
-    <span class="ia-no">26</span>
+    <span class="ia-no">27</span>
 </div>
 
 
@@ -4923,7 +4979,7 @@ body { background: #0c0c0c; }
         <div class="on"><span>客人買到的</span><b>品牌的<br>AI 中樞</b><small>一條每天都在產出素材的產線。</small></div>
     </div>
     <div class="ia-foot">單買一台高單價電腦，客人會猶豫。<b>軟體＋硬體一起買，買的是一條產線。</b></div>
-    <span class="ia-no">27</span>
+    <span class="ia-no">28</span>
 </div>
 
 
@@ -4935,7 +4991,7 @@ body { background: #0c0c0c; }
         <figure style="flex:.85"><div><img class="ia-pic" src="img/deal-relove-banner.jpg" alt="恭賀成交紅布條掛在新電腦螢幕上"></div><figcaption>紅布條直接掛上新電腦<small>美力 × 算力，全面升級！</small></figcaption></figure>
     </div>
     <div class="ia-foot">紅布條掛上新電腦，大家一起拍一張。<b>企業 AI 轉型，就從這天開跑。</b></div>
-    <span class="ia-no">28</span>
+    <span class="ia-no">29</span>
 </div>
 
 
@@ -4944,7 +5000,7 @@ body { background: #0c0c0c; }
     <div class="ia-sec-n">04</div>
     <div class="ia-sec-t">跟 Accucrazy 一起做</div>
     <div class="ia-sec-s">你把機器賣進去，我們讓它在客人手上動起來</div>
-    <span class="ia-no">29</span>
+    <span class="ia-no">30</span>
 </div>
 
 
@@ -4958,7 +5014,7 @@ body { background: #0c0c0c; }
         <div><span>企業客戶一起導入<small>你交付機器，我們把 AI 員工裝進去。</small></span></div>
     </div>
     <div class="ia-foot">從小地方開始：<b>今天掃 QR，帶走話術卡</b>，一個月內挑一家門市辦示範日。</div>
-    <span class="ia-no">30</span>
+    <span class="ia-no">31</span>
 </div>
 
 
@@ -4972,7 +5028,7 @@ body { background: #0c0c0c; }
         <div><q>這麼貴，值得嗎？</q><p><b>我們一起算。</b>你每個月花多少在 AI 訂閱、外包？</p></div>
         <div><q>筆電好，還是桌機好？</q><p><b>工作在哪，就放哪。</b>見客人帶筆電，整晚量產放桌機。</p></div>
     </div>
-    <span class="ia-no">31</span>
+    <span class="ia-no">32</span>
 </div>
 
 
@@ -4987,7 +5043,7 @@ body { background: #0c0c0c; }
         </div>
         <div class="ia-qr"><img src="img/qr-card.png" alt="話術卡 QR code"><b>掃描帶走話術卡</b><small>算力主權、五句話術、可複製的 prompt</small></div>
     </div>
-    <span class="ia-no">32</span>
+    <span class="ia-no">33</span>
 </div>
 
 
@@ -5002,7 +5058,7 @@ body { background: #0c0c0c; }
         </div>
         <div class="ia-qr"><img src="img/ig-qr.png" alt="Instagram @accucrazy.eth QR code"><b>ACCUCRAZY.ETH</b><small>Ian Wu 的 IG</small></div>
     </div>
-    <span class="ia-no">33</span>
+    <span class="ia-no">34</span>
 </div>
 
 </div>
