@@ -401,7 +401,7 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 .ia-eacc .pts small { font-size: 2.2cqh; color: var(--ia-dim); line-height: 1.5; }
 .ia-acc { display: flex; align-items: center; justify-content: space-between; gap: 4cqh; margin-top: 3.2cqh; padding: 1.8cqh 1.8cqh 1.8cqh 3.4cqh; background: var(--ia-red); border-radius: .6cqh; }
 .ia-acc .m small { display: block; font-size: 2.4cqh; color: rgba(255, 255, 255, .86); margin-bottom: .3cqh; }
-.ia-acc .m b { display: block; font-size: 5cqh; font-weight: 900; line-height: 1.25; color: #fff; }
+.ia-acc .m b { display: block; font-size: 4.6cqh; font-weight: 900; line-height: 1.25; color: #fff; }
 .ia-acc .q { flex: none; display: flex; align-items: center; gap: 1.6cqh; }
 .ia-acc .q img { width: 18cqh; height: 18cqh; background: #fff; padding: .8cqh; border-radius: .6cqh; }
 .ia-acc .q b { display: block; font-size: 2.4cqh; color: #fff; }
