@@ -6,6 +6,7 @@
 - 簡報：`index.html`（36 頁）── 線上 https://accucrazy.github.io/turncloud-presentation/rtx-spark-workshop/
 - 話術卡：`card.html`（簡報裡不再放話術卡的 QR，要給就直接傳連結） ── 算力主權（對三種客人各講一句）、書桌邊邊、示範公式、三支腳本＋可複製的 prompt、五句話術
 - 改內容：`src/new-slides.html`、`src/ian.css`、`src/build.py` 的 ORDER（排行榜和兩張月份長條圖的數字也在 build.py）；重建 `python3 rtx-spark-workshop/src/build.py`
+- 品牌照官方規範（tpc-brand-guidelines.pages.dev）：左上角用官方 Accucrazy logo（`img/ac-logo-white.svg`，封面淺底用 `img/ac-logo-black.svg`；都是 `../brand/accucrazy/` 原檔只把留白裁掉），不帶中文名、不帶標語；紅色是 Scope Red `#FF4A1A`（`ian.css` 的 `--ia-red`）。
 - 版型照 Ian 自己的 AI Talk 簡報：深色底、左上 ACCUCRAZY、紅色方塊標題、一頁一件事、用真實照片和截圖。第 3 頁講者頁的內容和照片沿用 The Pocket Company 官方簡報第 2 頁（beauty-ai、meet-taipei 同一份），改成這份的深色版型；加了「2017 成立 Accucrazy、The Pocket Company／2026 加入騰雲集團（TurnCloud，TPEx: 6870）」兩行。底下三格排 Accucrazy、The Pocket Company、TurnCloud 三個 logo，照品牌規範：Accucrazy 在前、等高、中間一條細線。Accucrazy 和 The Pocket Company 用官方檔（`../brand/accucrazy/accucrazy-logo-deluxe.svg`、`../brand/the-pocket-company/svg/tpc-logo-stack-reverse.svg`），TurnCloud 用 `img/turncloud-mark.png`。倒數計時沿用 `brand-ai-workshop/src/workshop.css`、`workshop.js`。
 
 ## 這份在講什麼

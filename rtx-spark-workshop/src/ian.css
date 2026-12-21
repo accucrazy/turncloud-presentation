@@ -3,13 +3,13 @@
    charcoal background, ACCUCRAZY top-left, red block before the title,
    one idea per slide, real photos and screenshots, very little text.
    ═══════════════════════════════════════════════════════════════════ */
-:root { --ia-bg: #171717; --ia-ink: #f2f2f2; --ia-dim: #a8a8a8; --ia-faint: #6e6e6e; --ia-line: #2e2e2e; --ia-red: #d8231a; --ia-green: #76b900; }
+:root { --ia-bg: #171717; --ia-ink: #f2f2f2; --ia-dim: #a8a8a8; --ia-faint: #6e6e6e; --ia-line: #2e2e2e; --ia-red: #FF4A1A; --ia-green: #76b900; }
 body { background: #0c0c0c; }
 .brand-corner { display: none !important; }
 .arrow { background: transparent !important; border-color: transparent !important; box-shadow: none !important; color: rgba(255,255,255,.18) !important; }
 
 .slide.ia { background: var(--ia-bg); color: var(--ia-ink); padding: 11cqh 7cqh 7cqh; font-family: 'Noto Sans TC', -apple-system, sans-serif; }
-.ia-logo { position: absolute; top: 3.2cqh; left: 3.6cqh; height: 5.6cqh; width: auto; }
+.ia-logo { position: absolute; top: 4.4cqh; left: 7cqh; height: 3.2cqh; width: auto; }
 .ia-no { position: absolute; right: 4cqh; bottom: 2.8cqh; font-size: 1.7cqh; color: var(--ia-faint); letter-spacing: .1em; }
 .ia-src { position: absolute; left: 7cqh; right: 14cqh; bottom: 2.6cqh; font-size: 1.6cqh; line-height: 1.5; color: var(--ia-faint); }
 
