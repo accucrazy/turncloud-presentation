@@ -4541,6 +4541,70 @@ body { background: #0c0c0c; }
 .ia-sov-vid figcaption small { display: block; font-size: 1.9cqh; color: var(--ia-dim); font-weight: 400; }
 .ia-3-sub { grid-template-rows: auto auto auto; row-gap: 1.8cqh; }
 .ia-3-sub > div { display: grid; grid-row: span 3; grid-template-rows: subgrid; align-items: start; }
+
+/* ---------- post cards: Threads / Instagram / PTT look-alikes (accounts hidden) ---------- */
+.pc { margin: 0; text-align: left; font-family: 'Noto Sans TC', -apple-system, 'PingFang TC', sans-serif; font-size: 2.1cqh; line-height: 1.5; color: #f3f5f7; border-radius: 1.4cqh; letter-spacing: 0; }
+.pc svg { width: 2.3cqh; height: 2.3cqh; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pc p { margin: 0; }
+.pc-nm { display: inline-block; width: 8.5cqh; height: 1.5cqh; border-radius: .75cqh; background: #464646; vertical-align: middle; }
+.pc-av { width: 4.2cqh; height: 4.2cqh; border-radius: 50%; overflow: hidden; flex: none; }
+.pc-av svg { width: 100%; height: 100%; stroke: none; display: block; }
+.pc-pf { margin-left: auto; display: flex; align-items: center; gap: .6cqh; font-size: 1.7cqh; font-weight: 700; color: #9a9a9a; white-space: nowrap; }
+.pc-pf svg { width: 2cqh; height: 2cqh; }
+.pc-act { display: flex; align-items: center; gap: 2.4cqh; font-size: 1.7cqh; color: #9a9a9a; }
+.pc-act span { display: flex; align-items: center; gap: .5cqh; }
+/* Threads, dark mode */
+.pc-th { background: #101010; border: 1px solid #2c2c2c; padding: 1.7cqh 2cqh 1.5cqh; display: grid; grid-template-columns: 4.2cqh 1fr; column-gap: 1.3cqh; }
+.pc-th .pc-hd { display: flex; align-items: center; gap: 1cqh; min-height: 2.6cqh; }
+.pc-th time { font-size: 1.7cqh; color: #777; }
+.pc-th .pc-pf b { font-size: 2.1cqh; font-weight: 900; color: #f3f5f7; line-height: 1; }
+.pc-th p { margin: .5cqh 0 1.2cqh; }
+.pc-th.pc-lg { font-size: 2.9cqh; padding: 2.4cqh 2.6cqh 2cqh; }
+.pc-th.pc-lg p { margin: 1cqh 0 1.8cqh; line-height: 1.55; }
+/* Instagram, dark mode */
+.pc-ig { background: #000; border: 1px solid #262626; padding: 1.5cqh 2cqh 1.4cqh; }
+.pc-ig .pc-hd { display: flex; align-items: center; gap: 1.1cqh; margin-bottom: 1.3cqh; }
+.pc-ig .pc-av.ring { padding: .3cqh; background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); }
+.pc-ig .pc-av.ring svg { border-radius: 50%; border: .25cqh solid #000; box-sizing: border-box; }
+.pc-ig .pc-act { color: #f3f5f7; gap: 1.9cqh; }
+.pc-ig .pc-act svg { width: 2.6cqh; height: 2.6cqh; }
+.pc-ig .pc-act .r { margin-left: auto; }
+.pc-likes { display: block; font-size: 1.9cqh; font-weight: 700; margin: .9cqh 0 .4cqh; }
+.pc-ig p .pc-nm { width: 6.5cqh; margin-right: .8cqh; background: #5a5a5a; }
+.pc-more { font-size: 1.7cqh; color: #8e8e8e; margin-top: .4cqh; }
+.pc-ig time { display: block; font-size: 1.5cqh; color: #8e8e8e; margin-top: .3cqh; }
+/* PTT web */
+.pc-ptt { background: #000; border: 1px solid #333; border-radius: .6cqh; overflow: hidden; color: #ccc; font-family: 'MingLiU', 'PMingLiU', 'Noto Sans Mono CJK TC', 'Noto Sans TC', monospace; }
+.pc-bar { display: flex; gap: .8cqh; align-items: center; background: #333; color: #bbb; font-size: 1.7cqh; padding: .7cqh 1.5cqh; }
+.pc-bar b { color: #fff; }
+.pc-ptt dl { margin: 1.2cqh 1.5cqh 0; display: grid; grid-template-columns: auto 1fr; row-gap: .4cqh; font-size: 1.7cqh; line-height: 1.55; }
+.pc-ptt dt { background: #bbb; color: #000080; padding: 0 .8cqh; }
+.pc-ptt dd { margin: 0; background: #000080; color: #bbb; padding: 0 .8cqh; white-space: pre; overflow: hidden; text-overflow: ellipsis; }
+.pc-ptt dd .pc-nm { background: #5a5aa0; }
+.pc-ptt p { margin: 1.3cqh 1.5cqh 1cqh; color: #ccc; }
+.pc-ft { margin: 0 1.5cqh 1.2cqh; font-size: 1.7cqh; color: #bbb; }
+.pc-ft b { color: #fff; margin-right: .8cqh; }
+
+/* 13 / 24: cards inside the three columns */
+.ia-3-post { grid-template-rows: auto auto auto auto; row-gap: 1.6cqh; gap: 1.6cqh 4cqh; }
+.ia-3-post > div { grid-row: span 4; gap: 1.6cqh; padding-top: 2cqh; }
+.ia-3-post .k { color: var(--ia-ink); font-size: 2.6cqh; }
+.ia-3-post .a { font-size: 2.5cqh; line-height: 1.5; }
+.ia-3-post .r { padding-top: 1.2cqh; font-size: 2.8cqh; }
+.ia-3-cust { gap: 1.8cqh 4cqh; }
+.ia-3-cust .q { font-size: 3.6cqh; }
+
+/* 18: six posts, two rows */
+.ia-feed { flex: 1; min-height: 0; display: grid; grid-template-columns: 4.2cqh repeat(3, 1fr); grid-template-rows: auto auto; gap: 2.6cqh 3cqh; align-content: center; align-items: start; }
+.ia-feed-h { writing-mode: vertical-rl; font-size: 2.6cqh; font-weight: 900; letter-spacing: .3em; color: var(--ia-green); border-left: .4cqh solid currentColor; padding-left: .6cqh; align-self: stretch; }
+.ia-feed-h.no { color: var(--ia-red); }
+.ia-pi { margin: 0; display: flex; flex-direction: column; gap: 1cqh; }
+.ia-pi figcaption { font-size: 2.3cqh; font-weight: 700; color: var(--ia-ink); }
+.ia-feed { grid-template-rows: repeat(4, auto); row-gap: 1cqh; }
+.ia-feed-h { grid-row: span 2; }
+.ia-feed .ia-pi { display: grid; grid-row: span 2; grid-template-rows: subgrid; gap: 0; }
+.ia-feed .ia-pi > .pc { align-self: stretch; }
+.ia-feed .ia-pi:nth-of-type(-n+3) figcaption { margin-bottom: 2.4cqh; }
 </style>
 </head>
 <body>
@@ -4727,13 +4791,13 @@ body { background: #0c0c0c; }
 <div class="slide ia" data-slide="voices">
     <img class="ia-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
     <h2 class="ia-h">客人的三個懷疑，和三個回法</h2>
-    <div class="ia-3 ia-3-sub">
-        <div><div class="q">「三年過去，AI PC 到底能幹嘛？」</div><div class="a">聽了三年，還沒看過自己用得上的。</div><div class="r"><span>回法</span>拿他自己的工作，做一次給他看。</div></div>
-        <div><div class="q">「智商稅吧？」<br>「業配吧？」</div><div class="a">廣告看太多，先假設你在推銷。</div><div class="r"><span>回法</span>讓他自己出題。</div></div>
-        <div><div class="q">「驗貨，像在買中古車。」</div><div class="a">會查、會比，講錯一個數字就不信你。</div><div class="r"><span>回法</span>沒把握的數字不講，規格照官方。</div></div>
+    <div class="ia-3 ia-3-sub ia-3-post">
+        <div><div class="k">懷疑一　用不到</div><figure class="pc pc-ptt " aria-label="PTT C_Chat 板貼文，2026 年 5 月 18 日，帳號已隱藏"><div class="pc-bar"><b>批踢踢實業坊</b>› 看板 C_Chat</div><dl><dt>作者</dt><dd><i class="pc-nm" title="帳號已隱藏"></i></dd><dt>標題</dt><dd>Re: [閒聊] 現在5070ti跟9070xt有定奪了嗎？</dd><dt>時間</dt><dd>Mon May 18 18:38:50 2026</dd></dl><p>本地AI用起來還是蠻鳥的<br>……<br>其實我覺得一般人真的用不到本地AI欸</p><div class="pc-ft"><b>推</b>8 則推文</div></figure><div class="a">覺得自己用不到，雲端就夠了。</div><div class="r"><span>回法</span>拿他自己的工作，做一次給他看。</div></div>
+        <div><div class="k">懷疑二　太貴，像當盤子</div><figure class="pc pc-ptt " aria-label="PTT Stock 板貼文，2026 年 6 月 4 日，帳號已隱藏"><div class="pc-bar"><b>批踢踢實業坊</b>› 看板 Stock</div><dl><dt>作者</dt><dd><i class="pc-nm" title="帳號已隱藏"></i></dd><dt>標題</dt><dd>Re: [新聞] 黃仁勳強勢宣布「重塑個人電腦」…</dd><dt>時間</dt><dd>Thu Jun  4 06:12:47 2026</dd></dl><p>如果要能跑得動本地AI需求的電腦至少要十萬<br>……<br>老黃還是乖乖賣企業用戶就好了，至少他們有錢當盤子。</p><div class="pc-ft"><b>推</b>7 則推文</div></figure><div class="a">還沒用，先覺得自己被當盤子。</div><div class="r"><span>回法</span>讓他自己出題。</div></div>
+        <div><div class="k">懷疑三　要等實測</div><figure class="pc pc-ig " aria-label="Instagram 貼文，2026 年 10 月 10 日，帳號已隱藏"><div class="pc-hd"><div class="pc-av ring"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#3b3b3b"/><circle cx="20" cy="15.5" r="7" fill="#7a7a7a"/><path d="M5.5 40c1.4-8.6 7-13 14.5-13s13.1 4.4 14.5 13z" fill="#7a7a7a"/></svg></div><i class="pc-nm" title="帳號已隱藏"></i><span class="pc-pf"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>Instagram</span></div><div class="pc-act"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.1-9.1C1.7 7.7 4 4.6 7.3 4.6c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.3 0 5.6 3.1 4.4 6.6-1.7 4.6-9.1 9.1-9.1 9.1z"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 16.1A9 9 0 1 0 17 19.8L21.2 21z"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 2.5 10.2 13.8M21.5 2.5l-6.8 19-4.5-7.7-7.7-4.5z"/></svg></span><span class="r"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21l-7-6-7 6V3h14z"/></svg></span></div><b class="pc-likes">3,005 個讚</b><p><i class="pc-nm" title="帳號已隱藏"></i>雖然帳面數據超殺，但效能與續航的真實表現還要等實測。</p><div class="pc-more">查看全部 89 則留言</div><time>2026年10月10日</time></figure><div class="a">帳面數字不算數，講錯一個就不信你。</div><div class="r"><span>回法</span>沒把握的數字不講，規格照官方。</div></div>
     </div>
     <div class="ia-foot">討論「地端 AI」的貼文，一年從每月 22 篇變 <b>218 篇</b>，三成在問做法。<b>客人要的是做法，不是規格。</b></div>
-    <div class="ia-src">Pandora 社群聆聽 · 台灣 · 2025-11 → 2026-10 · 引號內為網友常見說法的整理</div>
+    <div class="ia-src">貼文：Pandora 訂閱池 · 台灣 · 貼文畫面依原文重製，帳號已隱藏，讚數與留言數為抓取當時 ｜ 地端 AI 篇數：Pandora 社群聆聽 · 2025-11 → 2026-10</div>
     <span class="ia-no">13</span>
 </div>
 
@@ -4793,11 +4857,10 @@ body { background: #0c0c0c; }
         </div>
         <div class="ia-col" style="flex:.8">
             <div class="ia-nums"><div><b>19 <span class="ia-dim" style="font-weight:400">→</span> 66</b><small>1–6 月 vs 7–11 月，每月平均篇數</small></div></div>
-            <div class="ia-big">「開源又落地的模型，哪來 token 要收費？用自己電腦的 GPU，你家電腦跟你算帳？」</div>
-            <div class="ia-p" style="font-size:2cqh">Threads 網友</div>
+            <figure class="pc pc-th pc-lg" aria-label="Threads 貼文，2026 年 7 月 24 日，帳號已隱藏"><div class="pc-av"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#3b3b3b"/><circle cx="20" cy="15.5" r="7" fill="#7a7a7a"/><path d="M5.5 40c1.4-8.6 7-13 14.5-13s13.1 4.4 14.5 13z" fill="#7a7a7a"/></svg></div><div class="pc-main"><div class="pc-hd"><i class="pc-nm" title="帳號已隱藏"></i><time>2026/07/24</time><span class="pc-pf"><b>@</b>Threads</span></div><p>開源且落地的模型，哪來token要收費。用自己電腦的GPU，你家電腦跟你算帳？</p><div class="pc-act"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.1-9.1C1.7 7.7 4 4.6 7.3 4.6c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.3 0 5.6 3.1 4.4 6.6-1.7 4.6-9.1 9.1-9.1 9.1z"/></svg>578</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 16.1A9 9 0 1 0 17 19.8L21.2 21z"/></svg>36</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V9.5A3.5 3.5 0 0 1 7.5 6H20M16.5 2.5 20 6l-3.5 3.5M20 13v1.5a3.5 3.5 0 0 1-3.5 3.5H4M7.5 21.5 4 18l3.5-3.5"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 2.5 10.2 13.8M21.5 2.5l-6.8 19-4.5-7.7-7.7-4.5z"/></svg></span></div></div></figure>
         </div>
     </div>
-    <div class="ia-src">Pandora 訂閱池 · 台灣 · 關鍵字：開源模型、開源大模型、開放權重、open-weight 等 · 已排除股市、政治討論與我們自己的貼文 · 共 441 篇 · 7 月高峰多在談 Kimi K3 開源</div>
+    <div class="ia-src">Pandora 訂閱池 · 台灣 · 關鍵字：開源模型、開源大模型、開放權重、open-weight 等 · 已排除股市、政治討論與我們自己的貼文 · 共 441 篇 · 7 月高峰多在談 Kimi K3 開源 · 貼文畫面依原文重製，帳號已隱藏，讚數與留言數為抓取當時</div>
     <span class="ia-no">17</span>
 </div>
 
@@ -4805,25 +4868,17 @@ body { background: #0c0c0c; }
 <div class="slide ia" data-slide="music_voice">
     <img class="ia-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
     <h2 class="ia-h">AI 做歌，台灣人已經拿來行銷了</h2>
-    <div class="ia-2">
-        <div>
-            <h3>已經在用</h3>
-            <ul>
-                <li>賣房的業務，把代銷人生寫成歌<span><b>2,699</b> 讚</span></li>
-                <li>粉絲幫速食聯名，自己做應援曲<span><b>1,469</b> 讚</span></li>
-                <li>AI 神曲「護國神山」<span><b>10,614</b> 讚</span></li>
-            </ul>
-        </div>
-        <div>
-            <h3>也有人不買單</h3>
-            <ul>
-                <li>「AI 音樂都該從世界上消失」<span><b>10,830</b> 讚</span></li>
-                <li>「哪些店放 AI 歌單？我要避雷」<span></span></li>
-                <li>YouTube：純 AI 歌不再分潤<span>12 月新聞</span></li>
-            </ul>
-        </div>
+    <div class="ia-feed">
+        <div class="ia-feed-h">已經在用</div>
+        <figure class="ia-pi"><figure class="pc pc-th " aria-label="Threads 貼文，2026 年 5 月 1 日，帳號已隱藏"><div class="pc-av"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#3b3b3b"/><circle cx="20" cy="15.5" r="7" fill="#7a7a7a"/><path d="M5.5 40c1.4-8.6 7-13 14.5-13s13.1 4.4 14.5 13z" fill="#7a7a7a"/></svg></div><div class="pc-main"><div class="pc-hd"><i class="pc-nm" title="帳號已隱藏"></i><time>2026/05/01</time><span class="pc-pf"><b>@</b>Threads</span></div><p>讓我們來「聽聽看」吧<br>…… 曲：Suno<br>#房地產行銷 #代銷人生</p><div class="pc-act"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.1-9.1C1.7 7.7 4 4.6 7.3 4.6c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.3 0 5.6 3.1 4.4 6.6-1.7 4.6-9.1 9.1-9.1 9.1z"/></svg>2,699</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 16.1A9 9 0 1 0 17 19.8L21.2 21z"/></svg>435</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V9.5A3.5 3.5 0 0 1 7.5 6H20M16.5 2.5 20 6l-3.5 3.5M20 13v1.5a3.5 3.5 0 0 1-3.5 3.5H4M7.5 21.5 4 18l3.5-3.5"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 2.5 10.2 13.8M21.5 2.5l-6.8 19-4.5-7.7-7.7-4.5z"/></svg></span></div></div></figure><figcaption>賣房的業務，把代銷人生寫成歌</figcaption></figure>
+        <figure class="ia-pi"><figure class="pc pc-ig " aria-label="Instagram 貼文，2026 年 9 月 12 日，帳號已隱藏"><div class="pc-hd"><div class="pc-av ring"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#3b3b3b"/><circle cx="20" cy="15.5" r="7" fill="#7a7a7a"/><path d="M5.5 40c1.4-8.6 7-13 14.5-13s13.1 4.4 14.5 13z" fill="#7a7a7a"/></svg></div><i class="pc-nm" title="帳號已隱藏"></i><span class="pc-pf"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>Instagram</span></div><div class="pc-act"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.1-9.1C1.7 7.7 4 4.6 7.3 4.6c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.3 0 5.6 3.1 4.4 6.6-1.7 4.6-9.1 9.1-9.1 9.1z"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 16.1A9 9 0 1 0 17 19.8L21.2 21z"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 2.5 10.2 13.8M21.5 2.5l-6.8 19-4.5-7.7-7.7-4.5z"/></svg></span><span class="r"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21l-7-6-7 6V3h14z"/></svg></span></div><b class="pc-likes">1,469 個讚</b><p><i class="pc-nm" title="帳號已隱藏"></i>為了止癢，乾脆自己作詞用 AI 產了一首 GD 版的「大俠愛吃漢堡包」來敲碗應援！</p><div class="pc-more">查看全部 67 則留言</div><time>2026年9月12日</time></figure><figcaption>粉絲幫速食聯名，自己做應援曲</figcaption></figure>
+        <figure class="ia-pi"><figure class="pc pc-th " aria-label="Threads 貼文，2026 年 4 月 25 日，帳號已隱藏"><div class="pc-av"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#3b3b3b"/><circle cx="20" cy="15.5" r="7" fill="#7a7a7a"/><path d="M5.5 40c1.4-8.6 7-13 14.5-13s13.1 4.4 14.5 13z" fill="#7a7a7a"/></svg></div><div class="pc-main"><div class="pc-hd"><i class="pc-nm" title="帳號已隱藏"></i><time>2026/04/25</time><span class="pc-pf"><b>@</b>Threads</span></div><p>台積電神曲來了！我用 AI 創作了一首《護國神山》聽完會直接想加碼買進<br>#AI音樂 #護國神山</p><div class="pc-act"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.1-9.1C1.7 7.7 4 4.6 7.3 4.6c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.3 0 5.6 3.1 4.4 6.6-1.7 4.6-9.1 9.1-9.1 9.1z"/></svg>10,614</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 16.1A9 9 0 1 0 17 19.8L21.2 21z"/></svg>825</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V9.5A3.5 3.5 0 0 1 7.5 6H20M16.5 2.5 20 6l-3.5 3.5M20 13v1.5a3.5 3.5 0 0 1-3.5 3.5H4M7.5 21.5 4 18l3.5-3.5"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 2.5 10.2 13.8M21.5 2.5l-6.8 19-4.5-7.7-7.7-4.5z"/></svg></span></div></div></figure><figcaption>AI 神曲，破萬人按讚</figcaption></figure>
+        <div class="ia-feed-h no">也有人不買單</div>
+        <figure class="ia-pi"><figure class="pc pc-th " aria-label="Threads 貼文，2026 年 7 月 14 日，帳號已隱藏"><div class="pc-av"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#3b3b3b"/><circle cx="20" cy="15.5" r="7" fill="#7a7a7a"/><path d="M5.5 40c1.4-8.6 7-13 14.5-13s13.1 4.4 14.5 13z" fill="#7a7a7a"/></svg></div><div class="pc-main"><div class="pc-hd"><i class="pc-nm" title="帳號已隱藏"></i><time>2026/07/14</time><span class="pc-pf"><b>@</b>Threads</span></div><p>AI音樂都該從世界上消失</p><div class="pc-act"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.1-9.1C1.7 7.7 4 4.6 7.3 4.6c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.3 0 5.6 3.1 4.4 6.6-1.7 4.6-9.1 9.1-9.1 9.1z"/></svg>10,830</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 16.1A9 9 0 1 0 17 19.8L21.2 21z"/></svg>152</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V9.5A3.5 3.5 0 0 1 7.5 6H20M16.5 2.5 20 6l-3.5 3.5M20 13v1.5a3.5 3.5 0 0 1-3.5 3.5H4M7.5 21.5 4 18l3.5-3.5"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 2.5 10.2 13.8M21.5 2.5l-6.8 19-4.5-7.7-7.7-4.5z"/></svg></span></div></div></figure><figcaption>反對的聲音，一樣破萬</figcaption></figure>
+        <figure class="ia-pi"><figure class="pc pc-th " aria-label="Threads 貼文，2026 年 12 月 13 日，帳號已隱藏"><div class="pc-av"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#3b3b3b"/><circle cx="20" cy="15.5" r="7" fill="#7a7a7a"/><path d="M5.5 40c1.4-8.6 7-13 14.5-13s13.1 4.4 14.5 13z" fill="#7a7a7a"/></svg></div><div class="pc-main"><div class="pc-hd"><i class="pc-nm" title="帳號已隱藏"></i><time>2026/12/13</time><span class="pc-pf"><b>@</b>Threads</span></div><p>我可以忍受店內播1.2 AI歌 但沒可能給我連續AI歌單欸！<br>……宜蘭店家哪些店內放AI音樂的麻煩提示一下，我要避雷！</p><div class="pc-act"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.1-9.1C1.7 7.7 4 4.6 7.3 4.6c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.3 0 5.6 3.1 4.4 6.6-1.7 4.6-9.1 9.1-9.1 9.1z"/></svg>635</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 16.1A9 9 0 1 0 17 19.8L21.2 21z"/></svg>114</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V9.5A3.5 3.5 0 0 1 7.5 6H20M16.5 2.5 20 6l-3.5 3.5M20 13v1.5a3.5 3.5 0 0 1-3.5 3.5H4M7.5 21.5 4 18l3.5-3.5"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 2.5 10.2 13.8M21.5 2.5l-6.8 19-4.5-7.7-7.7-4.5z"/></svg></span></div></div></figure><figcaption>店家放 AI 歌單，有人要避雷</figcaption></figure>
+        <figure class="ia-pi"><figure class="pc pc-ptt " aria-label="PTT Gossiping 板貼文，2026 年 12 月 5 日，帳號已隱藏"><div class="pc-bar"><b>批踢踢實業坊</b>› 看板 Gossiping</div><dl><dt>作者</dt><dd><i class="pc-nm" title="帳號已隱藏"></i></dd><dt>標題</dt><dd>[新聞] 近半歌曲竟不是真人創作 YouTube 祭鐵腕</dd><dt>時間</dt><dd>Sat Dec  5 21:57:50 2026</dd></dl><p>YouTube將停止支付訂閱權利金給純粹由人工智慧（AI）生成的音樂</p><div class="pc-ft"><b>推</b>19 則推文</div></figure><figcaption>YouTube：純 AI 歌不再分潤</figcaption></figure>
     </div>
-    <div class="ia-src">Pandora 訂閱池 · 台灣 · 2025-12 → 2026-12 · 提到 Suno、AI 音樂、AI 作曲、AI 歌手等的貼文 314 篇（已排除我們自己的帳號）· 讚數為抓取當時</div>
+    <div class="ia-src">Pandora 訂閱池 · 台灣 · 2025-12 → 2026-12 · 提到 Suno、AI 音樂、AI 作曲、AI 歌手等的貼文 314 篇（已排除我們自己的帳號）· 貼文畫面依原文重製，帳號已隱藏，讚數與留言數為抓取當時</div>
     <span class="ia-no">18</span>
 </div>
 
@@ -4906,12 +4961,12 @@ body { background: #0c0c0c; }
 <div class="slide ia" data-slide="three_customers">
     <img class="ia-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
     <h2 class="ia-h">對三種客人，各講一句</h2>
-    <div class="ia-3">
-        <div><div class="k">企業 · 素材是我的</div><div class="q">「客戶名單、合約、商品照，在這台處理，不出公司。」</div><div class="a">社群上：企業開始縮減外部 AI 的額度，改用本地、開源模型。</div></div>
-        <div><div class="k">創作者 · 算力是我的</div><div class="q">「一次買斷，跑越多越便宜。」</div><div class="a">社群上：付費雲端「明明沒要多難的指令，但一直被擋」。</div></div>
-        <div><div class="k">AI 玩家 · 能力是我的</div><div class="q">「模型版本自己釘，沒人能一夕收回。」</div><div class="a">社群上：「未來下載開源 AI 得過 KYC，能接受嗎？」</div></div>
+    <div class="ia-3 ia-3-sub ia-3-cust">
+        <div><div class="k">企業 · 素材是我的</div><div class="q">「客戶名單、合約、商品照，在這台處理，不出公司。」</div><figure class="pc pc-th " aria-label="Threads 貼文，2026 年 10 月 6 日，帳號已隱藏"><div class="pc-av"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#3b3b3b"/><circle cx="20" cy="15.5" r="7" fill="#7a7a7a"/><path d="M5.5 40c1.4-8.6 7-13 14.5-13s13.1 4.4 14.5 13z" fill="#7a7a7a"/></svg></div><div class="pc-main"><div class="pc-hd"><i class="pc-nm" title="帳號已隱藏"></i><time>2026/10/06</time><span class="pc-pf"><b>@</b>Threads</span></div><p>我知道現在企業縮減外部AI 的Token額度、改用本地或開源模型，是全球趨勢。</p><div class="pc-act"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.1-9.1C1.7 7.7 4 4.6 7.3 4.6c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.3 0 5.6 3.1 4.4 6.6-1.7 4.6-9.1 9.1-9.1 9.1z"/></svg>2,188</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 16.1A9 9 0 1 0 17 19.8L21.2 21z"/></svg>174</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V9.5A3.5 3.5 0 0 1 7.5 6H20M16.5 2.5 20 6l-3.5 3.5M20 13v1.5a3.5 3.5 0 0 1-3.5 3.5H4M7.5 21.5 4 18l3.5-3.5"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 2.5 10.2 13.8M21.5 2.5l-6.8 19-4.5-7.7-7.7-4.5z"/></svg></span></div></div></figure></div>
+        <div><div class="k">創作者 · 算力是我的</div><div class="q">「一次買斷，跑越多越便宜。」</div><figure class="pc pc-th " aria-label="Threads 貼文，2026 年 10 月 21 日，帳號已隱藏"><div class="pc-av"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#3b3b3b"/><circle cx="20" cy="15.5" r="7" fill="#7a7a7a"/><path d="M5.5 40c1.4-8.6 7-13 14.5-13s13.1 4.4 14.5 13z" fill="#7a7a7a"/></svg></div><div class="pc-main"><div class="pc-hd"><i class="pc-nm" title="帳號已隱藏"></i><time>2026/10/21</time><span class="pc-pf"><b>@</b>Threads</span></div><p>現在的Gemini付費版和ChatGPT 付費版（690/月），明明沒要多難的指令，但一直被擋啊…<br>我只是要生一些海報示意圖或簡報用的圖。</p><div class="pc-act"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.4-4.5-9.1-9.1C1.7 7.7 4 4.6 7.3 4.6c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.3 0 5.6 3.1 4.4 6.6-1.7 4.6-9.1 9.1-9.1 9.1z"/></svg>192</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 16.1A9 9 0 1 0 17 19.8L21.2 21z"/></svg>65</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V9.5A3.5 3.5 0 0 1 7.5 6H20M16.5 2.5 20 6l-3.5 3.5M20 13v1.5a3.5 3.5 0 0 1-3.5 3.5H4M7.5 21.5 4 18l3.5-3.5"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 2.5 10.2 13.8M21.5 2.5l-6.8 19-4.5-7.7-7.7-4.5z"/></svg></span></div></div></figure></div>
+        <div><div class="k">AI 玩家 · 能力是我的</div><div class="q">「模型版本自己釘，沒人能一夕收回。」</div><figure class="pc pc-ptt " aria-label="PTT Gossiping 板貼文，2026 年 12 月 12 日，帳號已隱藏"><div class="pc-bar"><b>批踢踢實業坊</b>› 看板 Gossiping</div><dl><dt>作者</dt><dd><i class="pc-nm" title="帳號已隱藏"></i></dd><dt>標題</dt><dd>[問卦] 未來下載開源AI得過KYC能接受嗎？</dd><dt>時間</dt><dd>Sat Dec 12 09:36:31 2026</dd></dl><p>如果臺灣跟進的話，以後下載開源AI模型跟銀行券商開戶一樣，都得通過KYC，這你們能接受嗎？</p><div class="pc-ft"><b>推</b>4 則推文</div></figure></div>
     </div>
-    <div class="ia-src">Pandora Culture Listening 與訂閱池 · 台灣 · 2026 · 引號內為網友原文節錄</div>
+    <div class="ia-src">Pandora Culture Listening 與訂閱池 · 台灣 · 2026 · 上排引號是給你用的說法；下方貼文畫面依原文重製，帳號已隱藏，讚數與留言數為抓取當時</div>
     <span class="ia-no">24</span>
 </div>
 
