@@ -428,6 +428,4 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 .ia-spk-logos { display: grid; grid-template-columns: repeat(3, 1fr); align-items: center; margin-top: 3cqh; padding-top: 2.4cqh; border-top: .3cqh solid var(--ia-line); }
 .ia-spk-logos > div { display: flex; align-items: center; justify-content: center; height: 9cqh; }
 .ia-spk-logos > div + div { border-left: .25cqh solid var(--ia-line); }
-.ia-spk-logos .ac { width: 35cqh; height: auto; }
-.ia-spk-logos .tc { width: 25cqh; height: auto; }
-.ia-spk-logos .tpc { font-size: 3.5cqh; font-weight: 900; letter-spacing: .1em; line-height: 1.12; text-align: center; }
+.ia-spk-logos img { height: 8.4cqh; width: auto; display: block; }

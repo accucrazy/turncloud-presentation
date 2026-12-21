@@ -3,46 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Accucrazy · Logo &amp; speaker photo</title>
+<title>Accucrazy · Brand files</title>
 <style>
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;background:#f4f4f4;color:#171717}
-  main{max-width:760px;margin:0 auto;padding:56px 24px}
-  h1{font-size:28px;margin:0 0 6px}
-  p.sub{margin:0 0 36px;color:#666;font-size:15px}
-  .item{background:#fff;border:1px solid #e2e2e2;border-radius:10px;overflow:hidden;margin-bottom:24px}
-  .tile{display:flex;align-items:center;justify-content:center;padding:48px 24px}
-  .tile.dark{background:#171717}
-  .tile img{max-width:100%;height:auto}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,"Noto Sans TC",sans-serif;background:#f4f4f4;color:#171717}
+  main{max-width:960px;margin:0 auto;padding:56px 24px 72px}
+  h1{font-size:30px;margin:0 0 6px}
+  h2{font-size:22px;margin:56px 0 4px}
+  p.sub{margin:0 0 8px;color:#666;font-size:15px;line-height:1.6}
+  p.sub a{color:#171717}
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 8px}
+  nav a{font-size:14px;color:#171717;text-decoration:none;border:1px solid #d6d6d6;border-radius:99px;padding:6px 14px;background:#fff}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:18px}
+  .grid.three{grid-template-columns:repeat(3,1fr)}
+  .grid.seven{grid-template-columns:repeat(7,1fr);gap:12px}
+  .item{background:#fff;border:1px solid #e2e2e2;border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+  .tile{display:flex;align-items:center;justify-content:center;padding:40px 28px;min-height:120px;flex:1}
+  .tile img{max-width:100%;max-height:150px;height:auto}
+  .tile.black{background:#000}
+  .tile.ink{background:#1d1b17}
+  .tile.paper{background:#fcfaf5}
   .tile.photo{padding:0;background:#eee}
-  .tile.photo img{display:block;width:100%}
-  .row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 20px;border-top:1px solid #e2e2e2;font-size:15px}
+  .tile.photo img{display:block;width:100%;max-height:none}
+  .tile.agent{padding:16px 8px 0;background:#f7f7f7;min-height:0}
+  .tile.agent img{max-height:220px}
+  .row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-top:1px solid #e2e2e2;font-size:14px}
   .row span{color:#666}
-  a.btn{background:#d8231a;color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:6px;white-space:nowrap}
+  .row .dl{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+  .agent-row{padding:10px 8px 12px;border-top:1px solid #e2e2e2;font-size:13px;text-align:center;line-height:1.4}
+  .agent-row b{display:block;font-size:14px}
+  .agent-row span{color:#666;display:block}
+  .agent-row a{font-size:12px;color:#d8231a}
+  a.btn{background:#d8231a;color:#fff;text-decoration:none;font-weight:600;font-size:13px;padding:8px 14px;border-radius:6px;white-space:nowrap}
   a.btn:hover{background:#b81d15}
+  a.btn.alt{background:#fff;color:#171717;border:1px solid #cfcfcf}
+  ul.rules{margin:10px 0 0;padding-left:20px;color:#555;font-size:14px;line-height:1.7}
+  .more{margin-top:14px;font-size:14px;color:#555;line-height:1.8}
+  .more a{color:#171717}
+  footer{margin-top:64px;padding-top:20px;border-top:1px solid #ddd;font-size:13px;color:#777;line-height:1.8}
+  footer a{color:#555}
+  @media (max-width:720px){.grid,.grid.three{grid-template-columns:1fr}.grid.seven{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
 <main>
-  <h1>Accucrazy logo &amp; speaker photo</h1>
-  <p class="sub">Files for event and promotional use.</p>
+  <h1>Accucrazy brand files</h1>
+  <p class="sub">Official logos and artwork for Accucrazy, The Pocket Company and Pandora, copied from the brand guidelines. SVG is the master file; PNGs are transparent. Please place these files as they are: don't retype, recolour or redraw a logo.</p>
+  <p class="sub">Full guidelines: <a href="https://tpc-brand-guidelines.pages.dev/">Accucrazy Brand Identity Guidelines 1.0</a> · <a href="https://tpc-brand-guidelines.pages.dev/the-pocket-company/">The Pocket Company Brand Identity Guidelines 2.0</a></p>
+  <nav><a href="#accucrazy">Accucrazy</a><a href="#tpc">The Pocket Company</a><a href="#pandora">Pandora</a><a href="#agents">AI Agents</a><a href="#photo">Speaker photo</a></nav>
 
-  <div class="item">
-    <div class="tile photo"><img src="ian-wu-speaker-photo.jpg" alt="Ian Wu speaking on stage"></div>
-    <div class="row"><div><b>Speaker photo</b> <span>· Ian Wu, Founder &amp; CEO · JPG</span></div>
-      <a class="btn" href="ian-wu-speaker-photo.jpg" download>Download</a></div>
+  <h2 id="accucrazy">Accucrazy</h2>
+  <p class="sub">One logo: the wordmark with the red scope. Two colours.</p>
+  <div class="grid">
+    <div class="item">
+      <div class="tile"><img src="accucrazy/accucrazy-logo-classic.svg" alt="Accucrazy logo, Classic: black wordmark with red scope"></div>
+      <div class="row"><div><b>Classic</b> <span>· white and light backgrounds</span></div>
+        <div class="dl"><a class="btn" href="accucrazy/accucrazy-logo-classic.svg" download>SVG</a><a class="btn alt" href="accucrazy/accucrazy-logo-classic.png" download>PNG</a></div></div>
+    </div>
+    <div class="item">
+      <div class="tile black"><img src="accucrazy/accucrazy-logo-deluxe.svg" alt="Accucrazy logo, Deluxe: white wordmark with red scope"></div>
+      <div class="row"><div><b>Deluxe</b> <span>· black and dark backgrounds</span></div>
+        <div class="dl"><a class="btn" href="accucrazy/accucrazy-logo-deluxe.svg" download>SVG</a><a class="btn alt" href="accucrazy/accucrazy-logo-deluxe.png" download>PNG</a></div></div>
+    </div>
+  </div>
+  <ul class="rules">
+    <li>Leave clear space equal to the capital height on every side. Minimum width 200 px on screen, 40 mm in print.</li>
+    <li>Don't add the Chinese name or a tagline, move or recolour the scope, or set the logo directly on red.</li>
+    <li>Next to a partner logo: Accucrazy first, the same height, one thin line between.</li>
+  </ul>
+
+  <h2 id="tpc">The Pocket Company</h2>
+  <p class="sub">Accucrazy's Enterprise AI OS, built with TurnCloud. The symbol is the O in POCKET; the dot is Ember.</p>
+  <div class="grid">
+    <div class="item">
+      <div class="tile paper"><img src="the-pocket-company/svg/tpc-logo-stack-positive.svg" alt="The Pocket Company primary logo, three lines, ink"></div>
+      <div class="row"><div><b>Primary</b> <span>· light grounds</span></div>
+        <div class="dl"><a class="btn" href="the-pocket-company/svg/tpc-logo-stack-positive.svg" download>SVG</a><a class="btn alt" href="the-pocket-company/png/tpc-logo-stack-positive.png" download>PNG</a></div></div>
+    </div>
+    <div class="item">
+      <div class="tile ink"><img src="the-pocket-company/svg/tpc-logo-stack-reverse.svg" alt="The Pocket Company primary logo, three lines, reversed"></div>
+      <div class="row"><div><b>Primary, reversed</b> <span>· dark grounds</span></div>
+        <div class="dl"><a class="btn" href="the-pocket-company/svg/tpc-logo-stack-reverse.svg" download>SVG</a><a class="btn alt" href="the-pocket-company/png/tpc-logo-stack-reverse.png" download>PNG</a></div></div>
+    </div>
+    <div class="item">
+      <div class="tile paper"><img src="the-pocket-company/svg/tpc-logo-line-positive.svg" alt="The Pocket Company one-line logo, ink"></div>
+      <div class="row"><div><b>One-line</b> <span>· wide spaces, light</span></div>
+        <div class="dl"><a class="btn" href="the-pocket-company/svg/tpc-logo-line-positive.svg" download>SVG</a><a class="btn alt" href="the-pocket-company/png/tpc-logo-line-positive.png" download>PNG</a></div></div>
+    </div>
+    <div class="item">
+      <div class="tile ink"><img src="the-pocket-company/svg/tpc-logo-line-reverse.svg" alt="The Pocket Company one-line logo, reversed"></div>
+      <div class="row"><div><b>One-line, reversed</b> <span>· wide spaces, dark</span></div>
+        <div class="dl"><a class="btn" href="the-pocket-company/svg/tpc-logo-line-reverse.svg" download>SVG</a><a class="btn alt" href="the-pocket-company/png/tpc-logo-line-reverse.png" download>PNG</a></div></div>
+    </div>
+    <div class="item">
+      <div class="tile paper"><img src="the-pocket-company/svg/tpc-symbol-positive.svg" alt="The Pocket Company symbol, ink" style="max-height:110px"></div>
+      <div class="row"><div><b>Symbol</b> <span>· icons, avatars, light</span></div>
+        <div class="dl"><a class="btn" href="the-pocket-company/svg/tpc-symbol-positive.svg" download>SVG</a><a class="btn alt" href="the-pocket-company/png/tpc-symbol-positive.png" download>PNG</a></div></div>
+    </div>
+    <div class="item">
+      <div class="tile ink"><img src="the-pocket-company/svg/tpc-symbol-reverse.svg" alt="The Pocket Company symbol, reversed" style="max-height:110px"></div>
+      <div class="row"><div><b>Symbol, reversed</b> <span>· icons, avatars, dark</span></div>
+        <div class="dl"><a class="btn" href="the-pocket-company/svg/tpc-symbol-reverse.svg" download>SVG</a><a class="btn alt" href="the-pocket-company/png/tpc-symbol-reverse.png" download>PNG</a></div></div>
+    </div>
+  </div>
+  <p class="more">One colour, for print, foil, deboss and thread (ink = dark, paper = light):<br>
+    Primary <a href="the-pocket-company/svg/mono/tpc-logo-stack-mono-ink.svg" download>ink SVG</a> · <a href="the-pocket-company/svg/mono/tpc-logo-stack-mono-paper.svg" download>paper SVG</a> · <a href="the-pocket-company/png/mono/tpc-logo-stack-mono-ink.png" download>ink PNG</a> · <a href="the-pocket-company/png/mono/tpc-logo-stack-mono-paper.png" download>paper PNG</a><br>
+    One-line <a href="the-pocket-company/svg/mono/tpc-logo-line-mono-ink.svg" download>ink SVG</a> · <a href="the-pocket-company/svg/mono/tpc-logo-line-mono-paper.svg" download>paper SVG</a> · <a href="the-pocket-company/png/mono/tpc-logo-line-mono-ink.png" download>ink PNG</a> · <a href="the-pocket-company/png/mono/tpc-logo-line-mono-paper.png" download>paper PNG</a><br>
+    Symbol <a href="the-pocket-company/svg/mono/tpc-symbol-mono-ink.svg" download>ink SVG</a> · <a href="the-pocket-company/svg/mono/tpc-symbol-mono-paper.svg" download>paper SVG</a> · <a href="the-pocket-company/png/mono/tpc-symbol-mono-ink.png" download>ink PNG</a> · <a href="the-pocket-company/png/mono/tpc-symbol-mono-paper.png" download>paper PNG</a><br>
+    All versions on one sheet: <a href="the-pocket-company/tpc-logo-preview.png">tpc-logo-preview.png</a></p>
+
+  <h2 id="pandora">Pandora</h2>
+  <p class="sub">The Pocket Company's social listening agent. The product logo always carries The Pocket Company underneath.</p>
+  <div class="grid three">
+    <div class="item">
+      <div class="tile"><img src="pandora/svg/pandora-logo.svg" alt="Pandora logo for light backgrounds"></div>
+      <div class="row"><div><b>Logo</b> <span>· light</span></div>
+        <div class="dl"><a class="btn" href="pandora/svg/pandora-logo.svg" download>SVG</a><a class="btn alt" href="pandora/png/pandora-logo-3000.png" download>PNG</a></div></div>
+    </div>
+    <div class="item">
+      <div class="tile ink"><img src="pandora/svg/pandora-logo-reverse.svg" alt="Pandora logo for dark backgrounds"></div>
+      <div class="row"><div><b>Reversed</b> <span>· dark</span></div>
+        <div class="dl"><a class="btn" href="pandora/svg/pandora-logo-reverse.svg" download>SVG</a><a class="btn alt" href="pandora/png/pandora-logo-reverse-3000.png" download>PNG</a></div></div>
+    </div>
+    <div class="item">
+      <div class="tile"><img src="pandora/svg/pandora-icon.svg" alt="Pandora rounded icon" style="max-height:96px"></div>
+      <div class="row"><div><b>Icon</b> <span>· tabs, avatars</span></div>
+        <div class="dl"><a class="btn" href="pandora/svg/pandora-icon.svg" download>SVG</a><a class="btn alt" href="pandora/png/pandora-icon-1024.png" download>PNG</a></div></div>
+    </div>
+  </div>
+  <p class="more">More sizes: logo PNG <a href="pandora/png/pandora-logo-600.png" download>600</a> · <a href="pandora/png/pandora-logo-1200.png" download>1200</a>; reversed <a href="pandora/png/pandora-logo-reverse-600.png" download>600</a> · <a href="pandora/png/pandora-logo-reverse-1200.png" download>1200</a>; icon <a href="pandora/png/pandora-icon-16.png" download>16</a> · <a href="pandora/png/pandora-icon-32.png" download>32</a> · <a href="pandora/png/pandora-icon-48.png" download>48</a> · <a href="pandora/png/pandora-icon-192.png" download>192</a> · <a href="pandora/png/pandora-icon-512.png" download>512</a> · <a href="pandora/png/pandora-icon-2048.png" download>2048</a>; square icon <a href="pandora/svg/pandora-icon-square.svg" download>SVG</a> · <a href="pandora/png/pandora-icon-square-180.png" download>180</a> · <a href="pandora/png/pandora-icon-square-1024.png" download>1024</a>; <a href="pandora/favicon.ico" download>favicon.ico</a></p>
+
+  <h2 id="agents">AI Agents</h2>
+  <p class="sub">The Pocket Company's agent team, as transparent full-body cutouts. Show them whole, in proportion, without recolouring.</p>
+  <div class="grid seven">
+    <div class="item"><div class="tile agent"><img src="agents/stacy.png" alt="Stacy"></div><div class="agent-row"><b>Stacy</b><span>個人帳號專家</span><a href="agents/stacy.png" download>PNG</a></div></div>
+    <div class="item"><div class="tile agent"><img src="agents/pandora.png" alt="Pandora"></div><div class="agent-row"><b>Pandora</b><span>輿情監測專家</span><a href="agents/pandora.png" download>PNG</a></div></div>
+    <div class="item"><div class="tile agent"><img src="agents/moana.png" alt="Moana"></div><div class="agent-row"><b>Moana</b><span>口碑宣傳大使</span><a href="agents/moana.png" download>PNG</a></div></div>
+    <div class="item"><div class="tile agent"><img src="agents/banana.png" alt="Banana"></div><div class="agent-row"><b>Banana</b><span>視覺專家</span><a href="agents/banana.png" download>PNG</a></div></div>
+    <div class="item"><div class="tile agent"><img src="agents/adriana.png" alt="Adriana"></div><div class="agent-row"><b>Adriana</b><span>廣告投放顧問</span><a href="agents/adriana.png" download>PNG</a></div></div>
+    <div class="item"><div class="tile agent"><img src="agents/leo.png" alt="Leo"></div><div class="agent-row"><b>Leo</b><span>GEO 專家</span><a href="agents/leo.png" download>PNG</a></div></div>
+    <div class="item"><div class="tile agent"><img src="agents/paul.png" alt="Paul"></div><div class="agent-row"><b>Paul</b><span>CRM 資料庫大使</span><a href="agents/paul.png" download>PNG</a></div></div>
   </div>
 
-  <div class="item">
-    <div class="tile"><img src="accucrazy-logo-for-light-background.png" alt="Accucrazy logo, dark lettering"></div>
-    <div class="row"><div><b>For light backgrounds</b> <span>· PNG, transparent</span></div>
-      <a class="btn" href="accucrazy-logo-for-light-background.png" download>Download</a></div>
+  <h2 id="photo">Speaker photo</h2>
+  <div class="grid">
+    <div class="item">
+      <div class="tile photo"><img src="ian-wu-speaker-photo.jpg" alt="Ian Wu speaking on stage"></div>
+      <div class="row"><div><b>Ian Wu</b> <span>· Founder &amp; CEO · JPG</span></div>
+        <div class="dl"><a class="btn" href="ian-wu-speaker-photo.jpg" download>Download</a></div></div>
+    </div>
   </div>
 
-  <div class="item">
-    <div class="tile dark"><img src="accucrazy-logo-for-dark-background.png" alt="Accucrazy logo, white lettering"></div>
-    <div class="row"><div><b>For dark backgrounds</b> <span>· PNG, transparent</span></div>
-      <a class="btn" href="accucrazy-logo-for-dark-background.png" download>Download</a></div>
-  </div>
+  <footer>
+    Earlier download links still work: <a href="accucrazy-logo-for-light-background.png">accucrazy-logo-for-light-background.png</a> · <a href="accucrazy-logo-for-dark-background.png">accucrazy-logo-for-dark-background.png</a><br>
+    © 2026 Accucrazy · A TurnCloud Company
+  </footer>
 </main>
 </body>
 </html>
