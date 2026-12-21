@@ -4611,6 +4611,15 @@ a.pc.pc-th { display: grid; }
 a.pc:hover { border-color: #8a8a8a; }
 a.pc .pc-pf::after { content: '↗'; margin-left: .2cqh; font-weight: 400; }
 a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
+
+/* 19: five real outputs, script page + loops */
+.ia-row-c19 figure > div { border-radius: .8cqh; }
+.ia-script { height: 100%; box-sizing: border-box; overflow: hidden; background: #f6f3ec; color: #222; padding: 2.4cqh 2.2cqh; font-size: 1.75cqh; line-height: 1.62; }
+.ia-script small { display: block; font-size: 1.45cqh; letter-spacing: .08em; color: #8a8a8a; font-weight: 700; }
+.ia-script h4 { margin: .6cqh 0 1.6cqh; padding-bottom: 1.2cqh; border-bottom: 1px solid #d8d2c4; font-size: 2.3cqh; font-weight: 900; color: #111; }
+.ia-script p { margin: 0 0 .9cqh; }
+.ia-script .sc { color: #8b2318; }
+.ia-script .cut { color: #aaa; margin: -.4cqh 0 .5cqh; }
 </style>
 </head>
 <body>
@@ -4892,14 +4901,24 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 <div class="slide ia" data-slide="content_mkt">
     <img class="ia-logo" src="img/ac-logo-dark.png" alt="Accucrazy">
     <h2 class="ia-h">AI 進入行銷產業的第一站，是 Content Marketing</h2>
-    <div class="ia-row">
-        <figure><div><div class="ia-txt"><small>巷口咖啡 · 新品貼文</small>下班路上，總要有一杯是只為自己點的。<br>聖誕肉桂拿鐵，今天開始。</div></div><figcaption>文字<small>寫貼文、讀社群報告</small></figcaption></figure>
-        <figure><div><img class="ia-pic" src="img/ace-mv-closing.jpg" alt="《打烊了啦》MV 畫面"></div><figcaption>音樂<small>三首歌、三支 MV</small></figcaption></figure>
-        <figure><div><img class="ia-pic" src="../img/haoxiao_fireworks.jpg" alt="好肖嗎跨年煙火圖"></div><figcaption>視覺<small>好肖嗎每天的圖</small></figcaption></figure>
-        <figure><div><img class="ia-pic" src="../img/haoxiao_hiking.jpg" alt="好肖嗎短影音畫面"></div><figcaption>影像<small>好肖嗎的短影音</small></figcaption></figure>
-        <figure><div><div class="ia-dark-tile">建案 3D 賞屋<br>客戶專案<br>畫面不公開</div></div><figcaption>沉浸式<small>手機拍一圈，變成走得進去的 3D</small></figcaption></figure>
+    <div class="ia-row ia-row-c19">
+        <figure><div><div class="ia-script">
+            <small>地端模型寫的劇本 · 第一集</small>
+            <h4>重生1988：一碗滷肉飯</h4>
+            <p class="sc">△ 林家麵館門口，清晨。混亂且壓抑。</p>
+            <p><b>林秀琴：</b>（歇斯底里）這門我退了！三十萬嫁妝一分不退，滾出去！</p>
+            <p><b>陳志成：</b>（平靜）好。</p>
+            <p class="cut">……</p>
+            <p class="sc">△ 陳志成站在人羣外，默默撿起地上的碗筷，眼神淡漠。</p>
+            <p class="sc">△ 街角麵攤，午後。喧鬧與冷清對比強烈。</p>
+            <p class="sc">△ 陳志成端出一盤熱騰騰的滷肉飯，香氣四溢。</p>
+        </div></div><figcaption>文字<small>地端模型寫短劇劇本</small></figcaption></figure>
+        <figure><div><video class="ia-pic" src="img/c19-drama.mp4" poster="img/c19-drama.jpg" muted loop playsinline preload="metadata" aria-label="短劇《重生1988：一碗滷肉飯》片段"></video></div><figcaption>影像<small>同一份劇本，算成短劇</small></figcaption></figure>
+        <figure><div><video class="ia-pic" src="img/c19-mv.mp4" poster="img/c19-mv.jpg" muted loop playsinline preload="metadata" aria-label="《寶特瓶王子》MV 片段"></video></div><figcaption>音樂<small>詞曲人聲＋MV，一首生好幾版</small></figcaption></figure>
+        <figure><div><img class="ia-pic" src="img/c19-cat.jpg" alt="機場行李轉盤旁，抱著保溫瓶的貓"></div><figcaption>視覺<small>一句話，生一張情境圖</small></figcaption></figure>
+        <figure><div><video class="ia-pic" src="img/c19-ian.mp4" poster="img/c19-ian.jpg" muted loop playsinline preload="metadata" aria-label="Ian 的 AI 分身在捷運站跳舞"></video></div><figcaption>分身<small>講者本人，AI 帶跳</small></figcaption></figure>
     </div>
-    <div class="ia-foot">這五格，我們都在自己桌上跑過。<b>算力，會擴散到每一個文創產業。</b></div>
+    <div class="ia-foot">這五格，都是我們自己桌上的機器做的。<b>算力，會擴散到每一個文創產業。</b></div>
     <span class="ia-no">19</span>
 </div>
 

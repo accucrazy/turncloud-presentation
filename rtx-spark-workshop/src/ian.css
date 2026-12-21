@@ -346,3 +346,12 @@ a.pc.pc-th { display: grid; }
 a.pc:hover { border-color: #8a8a8a; }
 a.pc .pc-pf::after { content: '↗'; margin-left: .2cqh; font-weight: 400; }
 a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
+
+/* 19: five real outputs, script page + loops */
+.ia-row-c19 figure > div { border-radius: .8cqh; }
+.ia-script { height: 100%; box-sizing: border-box; overflow: hidden; background: #f6f3ec; color: #222; padding: 2.4cqh 2.2cqh; font-size: 1.75cqh; line-height: 1.62; }
+.ia-script small { display: block; font-size: 1.45cqh; letter-spacing: .08em; color: #8a8a8a; font-weight: 700; }
+.ia-script h4 { margin: .6cqh 0 1.6cqh; padding-bottom: 1.2cqh; border-bottom: 1px solid #d8d2c4; font-size: 2.3cqh; font-weight: 900; color: #111; }
+.ia-script p { margin: 0 0 .9cqh; }
+.ia-script .sc { color: #8b2318; }
+.ia-script .cut { color: #aaa; margin: -.4cqh 0 .5cqh; }
