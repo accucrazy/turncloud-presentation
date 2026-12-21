@@ -4694,6 +4694,10 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 .ia-spk-logos > div { display: flex; align-items: center; justify-content: center; height: 9cqh; }
 .ia-spk-logos > div + div { border-left: .25cqh solid var(--ia-line); }
 .ia-spk-logos img { height: 8.4cqh; width: auto; display: block; }
+
+/* 29: playable short video with a sound hint that hides once audio is on */
+.ia-vbox { position: relative; }
+.ia-vhint { position: absolute; left: 1cqh; top: 1cqh; font-size: 1.8cqh; font-weight: 700; color: #fff; background: rgba(0, 0, 0, .66); padding: .5cqh 1.2cqh; border-radius: .5cqh; pointer-events: none; }
 </style>
 </head>
 <body>
@@ -5225,7 +5229,7 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
             <div class="ia-p">兩個月，三個平台發了 1,300 多則。<b>人只負責選題和按上架。</b></div>
         </div>
         <div class="ia-row" style="flex:1.2">
-            <figure><div><img class="ia-pic" src="../img/haoxiao_dudu.jpg" alt="好肖嗎短影音畫面"></div></figure>
+            <figure><div class="ia-vbox"><video class="ia-pic" src="img/c29-dudu.mp4" poster="../img/haoxiao_dudu.jpg" playsinline preload="metadata" controls aria-label="好肖嗎短影音《____很壞 嘟嘟嘟》"></video><span class="ia-vhint" data-audio-hint>♪ 點喇叭開聲</span></div></figure>
             <figure><div><img class="ia-pic" src="../img/haoxiao_wuling.jpg" alt="好肖嗎短影音畫面"></div></figure>
             <figure><div><img class="ia-pic" src="img/ace-mv-yearend.jpg" alt="《尾牙沒中》MV 畫面"></div></figure>
         </div>
