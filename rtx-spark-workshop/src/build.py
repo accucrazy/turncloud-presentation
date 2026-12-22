@@ -34,7 +34,7 @@ ORDER = [("new", k) for k in (
     "edge_desk", "imac", "blocked", "sovereignty", "three_customers", "agency",
     # 03 how an ad agency started selling computers: AI is now a computer you talk to, the brand's AI hub, our own channel,
     # software + hardware, the first deals
-    "ch_pc", "ai_chat", "ai_hub", "proof", "bundle", "deal",
+    "ch_pc", "ai_chat", "ai_hub", "proof", "cost", "bundle", "deal",
     # 04 work with Accucrazy
     "ch_collab", "collab", "faq", "recap", "thanks",
 )]

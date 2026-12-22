@@ -433,3 +433,17 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 /* 29: playable short video with a sound hint that hides once audio is on */
 .ia-vbox { position: relative; }
 .ia-vhint { position: absolute; left: 1cqh; top: 1cqh; font-size: 1.8cqh; font-weight: 700; color: #fff; background: rgba(0, 0, 0, .66); padding: .5cqh 1.2cqh; border-radius: .5cqh; pointer-events: none; }
+
+/* 30: media value vs cloud API vs local electricity (same numbers as beauty-ai p.23) */
+.ia-cmp { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 4.4cqh; }
+.ia-cmp .row { display: grid; grid-template-columns: 44cqh 1fr; align-items: center; gap: 4cqh; }
+.ia-cmp .lb { display: flex; flex-direction: column; gap: .6cqh; }
+.ia-cmp .lb b { font-size: 4.2cqh; font-weight: 900; color: var(--ia-ink); }
+.ia-cmp .lb small { font-size: 2.3cqh; color: var(--ia-dim); }
+.ia-cmp .bar { display: flex; align-items: center; gap: 2.4cqh; min-width: 0; }
+.ia-cmp .bar i { display: block; height: 9cqh; min-width: .8cqh; width: calc((100% - 34cqh) * var(--v)); background: #4a4a4a; border-radius: 0 .5cqh .5cqh 0; flex: none; }
+.ia-cmp + .ia-p { margin: 0 0 5.4cqh; }
+.ia-cmp .bar em { font-style: normal; font-size: 5.4cqh; font-weight: 900; color: var(--ia-ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ia-cmp .on .bar i { background: var(--ia-red); }
+.ia-cmp .on .bar em { color: var(--ia-red); font-size: 7cqh; }
+.ia-cmp .on .lb b { color: var(--ia-red); }
