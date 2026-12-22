@@ -4699,18 +4699,22 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
 .ia-vbox { position: relative; }
 .ia-vhint { position: absolute; left: 1cqh; top: 1cqh; font-size: 1.8cqh; font-weight: 700; color: #fff; background: rgba(0, 0, 0, .66); padding: .5cqh 1.2cqh; border-radius: .5cqh; pointer-events: none; }
 
-/* 30: media value vs cloud API vs local electricity (same numbers as beauty-ai p.23) */
-.ia-cmp { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 4.4cqh; }
-.ia-cmp .row { display: grid; grid-template-columns: 44cqh 1fr; align-items: center; gap: 4cqh; }
-.ia-cmp .lb { display: flex; flex-direction: column; gap: .6cqh; }
-.ia-cmp .lb b { font-size: 4.2cqh; font-weight: 900; color: var(--ia-ink); }
-.ia-cmp .lb small { font-size: 2.3cqh; color: var(--ia-dim); }
-.ia-cmp .bar { display: flex; align-items: center; gap: 2.4cqh; min-width: 0; }
-.ia-cmp .bar i { display: block; height: 9cqh; min-width: .8cqh; width: calc((100% - 34cqh) * var(--v)); background: #4a4a4a; border-radius: 0 .5cqh .5cqh 0; flex: none; }
-.ia-cmp + .ia-p { margin: 0 0 5.4cqh; }
-.ia-cmp .bar em { font-style: normal; font-size: 5.4cqh; font-weight: 900; color: var(--ia-ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* 29: traffic + what it cost (same numbers as beauty-ai p.23 / meet-taipei p.14) */
+.ia-proof { gap: 3.4cqh; }
+.ia-proof .ia-nums { gap: 3cqh; }
+.ia-proof .ia-nums b { font-size: 5.2cqh; }
+.ia-proof .ia-nums small { font-size: 2.2cqh; }
+.ia-proof .ia-p { font-size: 2.7cqh; padding-bottom: 2.6cqh; border-bottom: 1px solid var(--ia-line); }
+.ia-cmp { display: flex; flex-direction: column; gap: 2.4cqh; }
+.ia-cmp .row { display: grid; grid-template-columns: 24cqh 1fr; align-items: center; gap: 2.4cqh; }
+.ia-cmp .lb { display: flex; flex-direction: column; gap: .3cqh; }
+.ia-cmp .lb b { font-size: 3cqh; font-weight: 900; color: var(--ia-ink); }
+.ia-cmp .lb small { font-size: 1.8cqh; color: var(--ia-dim); white-space: nowrap; }
+.ia-cmp .bar { display: flex; align-items: center; gap: 1.6cqh; min-width: 0; }
+.ia-cmp .bar i { display: block; height: 5.6cqh; min-width: .7cqh; width: calc((100% - 25cqh) * var(--v)); background: #4a4a4a; border-radius: 0 .4cqh .4cqh 0; flex: none; }
+.ia-cmp .bar em { font-style: normal; font-size: 3.2cqh; font-weight: 900; color: var(--ia-ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .ia-cmp .on .bar i { background: var(--ia-red); }
-.ia-cmp .on .bar em { color: var(--ia-red); font-size: 7cqh; }
+.ia-cmp .on .bar em { color: var(--ia-red); font-size: 4.4cqh; }
 .ia-cmp .on .lb b { color: var(--ia-red); }
 </style>
 </head>
@@ -5234,36 +5238,27 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
     <img class="ia-logo" src="img/ac-logo-white.svg" alt="Accucrazy">
     <h2 class="ia-h">一台地端電腦，兩個月超過 42 萬次觀看</h2>
     <div class="ia-body">
-        <div class="ia-col">
-            <div class="ia-nums" style="flex-direction:column;gap:2.4cqh">
-                <div><b>160,598</b><small>YouTube 觀看 · 12/14</small></div>
-                <div><b>204,982</b><small>Instagram 觀看 · 12/14</small></div>
-                <div><b>58,105</b><small>Threads 觀看 · 12/14</small></div>
+        <div class="ia-col ia-proof">
+            <div class="ia-nums">
+                <div><b>160,598</b><small>YouTube 觀看</small></div>
+                <div><b>204,982</b><small>Instagram 觀看</small></div>
+                <div><b>58,105</b><small>Threads 觀看</small></div>
             </div>
             <div class="ia-p">兩個月，三個平台發了 1,300 多則。<b>人只負責選題和按上架。</b></div>
+            <div class="ia-cmp">
+                <div class="row"><div class="lb"><b>媒體價值</b><small>42 萬次觀看 × CPM NT$300</small></div><div class="bar"><i style="--v:1"></i><em>約 NT$12.7 萬</em></div></div>
+                <div class="row"><div class="lb"><b>雲端 API</b><small>Seedance 2.5 · 542 支 × 30 秒</small></div><div class="bar"><i style="--v:.94"></i><em>約 NT$12 萬</em></div></div>
+                <div class="row on"><div class="lb"><b>地端電費</b><small>60W × 64 天 × 每度 NT$5</small></div><div class="bar"><i style="--v:.004"></i><em>約 NT$460</em></div></div>
+            </div>
         </div>
-        <div class="ia-row" style="flex:1.2">
+        <div class="ia-row" style="flex:none;width:84cqh">
             <figure><div class="ia-vbox"><video class="ia-pic" src="img/c29-dudu.mp4" poster="../img/haoxiao_dudu.jpg" playsinline preload="metadata" controls aria-label="好肖嗎短影音《____很壞 嘟嘟嘟》"></video><span class="ia-vhint" data-audio-hint>♪ 點喇叭開聲</span></div></figure>
             <figure><div><img class="ia-pic" src="../img/haoxiao_wuling.jpg" alt="好肖嗎短影音畫面"></div></figure>
             <figure><div><img class="ia-pic" src="img/ace-mv-yearend.jpg" alt="《尾牙沒中》MV 畫面"></div></figure>
         </div>
     </div>
-    <div class="ia-src">好肖嗎 @accubabies · 2026/10/12 開播 · 三個平台都是 12/14 用官方 API 抓取 · 我們自己的地端產線，不是 RTX Spark 實測</div>
+    <div class="ia-src">好肖嗎 @accubabies · 10/12–12/14 · 觀看數：官方 API 12/14 · CPM NT$300 估 · Seedance 2.5 每秒 US$0.23（720p，估）共 US$3,740 · 60W × 1,536 小時＝92 度 · 劇本由雲端模型撰寫 · 非 RTX Spark 實測</div>
     <span class="ia-no">29</span>
-</div>
-
-
-<div class="slide ia" data-slide="cost">
-    <img class="ia-logo" src="img/ac-logo-white.svg" alt="Accucrazy">
-    <h2 class="ia-h">42 萬次觀看：雲端要 12 萬，地端電費 460 元</h2>
-    <div class="ia-cmp">
-        <div class="row"><div class="lb"><b>媒體價值</b><small>42 萬次觀看 × CPM NT$300</small></div><div class="bar"><i style="--v:1"></i><em>約 NT$12.7 萬</em></div></div>
-        <div class="row"><div class="lb"><b>雲端 API</b><small>Seedance 2.5 · 542 支 × 30 秒</small></div><div class="bar"><i style="--v:.94"></i><em>約 NT$12 萬</em></div></div>
-        <div class="row on"><div class="lb"><b>地端電費</b><small>60W × 64 天 × 每度 NT$5</small></div><div class="bar"><i style="--v:.004"></i><em>約 NT$460</em></div></div>
-    </div>
-    <div class="ia-p">同樣 542 支影片，用雲端生成要付 12 萬；在自己桌上算，<b>兩個月電費 460 元，換到值 12.7 萬的曝光。</b></div>
-    <div class="ia-src">觀看數：各平台官方 API 12/14 · CPM NT$300 估 · Seedance 2.5 每秒 US$0.23（720p，估），共 US$3,740 · 60W × 1,536 小時＝92 度 · 劇本文字由雲端模型撰寫 · 非 RTX Spark 實測</div>
-    <span class="ia-no">30</span>
 </div>
 
 
@@ -5278,7 +5273,7 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
         <div class="on"><span>客人買到的</span><b>品牌的<br>AI 中樞</b><small>一條每天都在產出素材的產線。</small></div>
     </div>
     <div class="ia-foot">單買一台高單價電腦，客人會猶豫。<b>軟體＋硬體一起買，買的是一條產線。</b></div>
-    <span class="ia-no">31</span>
+    <span class="ia-no">30</span>
 </div>
 
 
@@ -5290,7 +5285,7 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
         <figure style="flex:.85"><div><img class="ia-pic" src="img/deal-relove-banner.jpg" alt="恭賀成交紅布條掛在新電腦螢幕上"></div><figcaption>紅布條直接掛上新電腦<small>美力 × 算力，全面升級！</small></figcaption></figure>
     </div>
     <div class="ia-foot">紅布條掛上新電腦，大家一起拍一張。<b>企業 AI 轉型，就從這天開跑。</b></div>
-    <span class="ia-no">32</span>
+    <span class="ia-no">31</span>
 </div>
 
 
@@ -5299,7 +5294,7 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
     <div class="ia-sec-n">04</div>
     <div class="ia-sec-t">跟 Accucrazy 一起做</div>
     <div class="ia-sec-s">你把機器賣進去，我們讓它在客人手上動起來</div>
-    <span class="ia-no">33</span>
+    <span class="ia-no">32</span>
 </div>
 
 
@@ -5330,7 +5325,7 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
         <div class="m">企業內訓、軟硬體導入，都有合適的政府補助可以搭配。<small>客人的預算更好過，案子更快成交。</small></div>
         <div class="r">挑一個企業客戶<b>我們一起提案 →</b></div>
     </div>
-    <span class="ia-no">34</span>
+    <span class="ia-no">33</span>
 </div>
 
 
@@ -5344,7 +5339,7 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
         <div><q>這麼貴，值得嗎？</q><p><b>我們一起算。</b>你每個月花多少在 AI 訂閱、外包？</p></div>
         <div><q>筆電好，還是桌機好？</q><p><b>工作在哪，就放哪。</b>見客人帶筆電，整晚量產放桌機。</p></div>
     </div>
-    <span class="ia-no">35</span>
+    <span class="ia-no">34</span>
 </div>
 
 
@@ -5363,7 +5358,7 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
         <div class="m"><small>明天見客戶，你賣的不只是一台電腦。</small><b>我們每賣出一台電腦，就是用我們的方法，<br>加速全人類的 AI 發展。</b></div>
         <div class="q"><img src="img/ig-qr.png" alt="Instagram @accucrazy.eth QR code"><span><b>ACCUCRAZY.ETH</b><small>Ian Wu 的 IG</small></span></div>
     </div>
-    <span class="ia-no">36</span>
+    <span class="ia-no">35</span>
 </div>
 
 
@@ -5378,7 +5373,7 @@ a.pc .pc-bar::after { content: '↗'; margin-left: auto; }
         </div>
         <div class="ia-qr"><img src="img/ig-qr.png" alt="Instagram @accucrazy.eth QR code"><b>ACCUCRAZY.ETH</b><small>Ian Wu 的 IG</small></div>
     </div>
-    <span class="ia-no">37</span>
+    <span class="ia-no">36</span>
 </div>
 
 </div>
