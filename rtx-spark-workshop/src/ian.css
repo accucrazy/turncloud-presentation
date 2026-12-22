@@ -204,7 +204,7 @@ body { background: #0c0c0c; }
 
 /* cover: light, like the speaker's RTX AI PC talk cover */
 .slide.cover[data-slide="cover"] { background: #fff; padding: 0; color: #111; }
-.iac-photo { position: absolute; right: 0; top: 0; width: 44%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; }
+.iac-photo { position: absolute; right: 0; top: 0; width: 44%; height: 100%; object-fit: cover; object-position: 50% 60%; display: block; }
 .iac { position: absolute; left: 8cqh; top: 0; bottom: 0; width: 50%; display: flex; flex-direction: column; justify-content: center; }
 .iac-logos { display: flex; align-items: center; gap: 3cqh; margin-bottom: 6cqh; }
 .iac-logos img { height: 5cqh; width: auto; display: block; }
